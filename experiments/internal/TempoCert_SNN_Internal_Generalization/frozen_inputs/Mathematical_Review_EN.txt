@@ -1,0 +1,128 @@
+TempoCert-SNN — Internal Mathematical Review and Clarified Soundness Argument
+Date: 11 October 2026
+Reviewer: the same assistant that authored the verifier; not independent review.
+Scope: existing frozen single-hidden-layer verifier and matched count-cut pilot.
+
+Finding
+The restricted argument is mathematically valid under the explicit enclosure,
+finite-arithmetic and exact-objective assumptions below. Source inspection found
+no new counterexample invalidating the audited pilot certificates. This conclusion
+does not prove universal correctness of Python/NumPy, rounded deployment dynamics,
+arbitrary hidden stacks or nonzero parameter-radius verification. Finite checks and
+Colab reproduction are evidence within this scope, not external approval.
+
+1. Formal property
+Each unit event e retains its line and chooses a destination d_e in
+{max(0,t_e-epsilon),...,min(T-1,t_e+epsilon)}. No two events occupy the same
+(line,time) cell. All packets share the same epsilon within a case. The exact
+values represented by finite binary64 coefficients define real dynamics:
+ u[t]=beta*u[t-1]+W*x[t]+b-theta*s[t-1], s[t]=1[u[t]>=theta],
+ u[-1]=s[-1]=0, beta in [0,1], theta>0.
+Readout uses exact real sums of stored coefficients and spike counts. The target
+is fixed. All-rival strict positivity proves a unique invariant winner; it proves
+classification correctness only when this target is the actual class label.
+
+2. Transport and support proof
+A hard schedule maps to z[e,d_e]=1 and other assignment coordinates zero. Event
+equalities and cell capacities hold by construction. The common z variables are
+used in all hidden recurrences; they do not permit neurons to choose different
+hard schedules. Fractional assignments enlarge the relaxation.
+
+For t_i<=t_j but d_i>d_j, exchange the two destinations. For the earlier event,
+d_j>=t_j-epsilon>=t_i-epsilon and d_j<d_i<=t_i+epsilon. For the later event,
+d_i>d_j>=t_j-epsilon and d_i<=t_i+epsilon<=t_j+epsilon. Boundaries/capacity are
+unchanged. Repeated swaps remove crossings without changing any sum of
+identity-independent destination costs. Thus the sorted injective DP preserves
+support extrema. Its stage-i recurrence enumerates every valid increasing last
+destination with a strictly earlier stage-(i-1) destination. Induction proves
+completeness. The implementation retains infeasible infinities rather than
+rounding them into finite candidate values. This proof is restricted to common
+windows and destination-only costs; event-specific timing budgets are outside it.
+
+3. Clarified drive enclosure: why the two endpoint products suffice
+make_context.linear_range does not evaluate all four corners of a generic
+weight-interval/input-interval rectangle. Its soundness here instead relies on
+nonnegative TRUE occupancy/discounted input x. Let x_lo<=x<=x_hi, x>=0 and
+w_lo<=w<=w_hi. Then w_lo*x<=w*x<=w_hi*x. A linear function's minimum/maximum
+over [x_lo,x_hi] occur at endpoints, even if the outward x_lo is slightly negative.
+Consequently
+ min(w_lo*x_lo,w_lo*x_hi)<=w*x<=max(w_hi*x_lo,w_hi*x_hi).
+This proves the actual code's two-product enclosure for fixed stored weights,
+including signed weights. It does not justify this shortcut for signed true inputs.
+Each product and sequential addition must be outward enclosed; unverified BLAS
+reductions would not satisfy this premise. Bias bounds contain the stored bias.
+
+For filtered supports, beta>=0 and binary occupancy imply nonnegative actual
+discounted sums. Powers are built by enclosing multiplication. The sorted DP
+encloses their extrema. The reset trace R[t]=beta*R[t-1]+s[t-1] and bias trace
+B[t]=beta*B[t-1]+b yield the exact unfolding
+ u[t]=W*sum_(d<=t) beta^(t-d)*x[d]+B[t]-theta*R[t].
+Both this expression and the recurrent expression enclose the same u[t]. Their
+intersection therefore contains it. Inductively, l>=theta fixes s=1; u<theta
+fixes s=0; otherwise [0,1] encloses s. Finite endpoints and l<=u are required.
+
+4. Rounded hull rows
+For l<theta<=u, set A=up(u-theta), B=down(theta-l). When s=0, v<theta and
+v>=l imply v-A*s<=theta and -v+B*s<=-l. When s=1, v<=u and v>=theta imply
+v-A<=u-A<=theta and -v+B<=-theta+B<=-l. The hard graph is contained.
+The off boundary (theta,0) is an allowed extra relaxed point, not a hard state.
+Transport and recurrence rows use exact stored coefficients or unary negations;
+source inspection found no repeated row/column entries that could introduce a
+hidden rounded sum when converting those COO matrices to CSR.
+
+5. Corrected dual lower bounds
+For a feasible q with Aq<=b, Eq=d, l<=q<=u, choose any finite y<=0 and z.
+With r=c-A^T y-E^T z,
+ c^Tq+c0 = c0+y^TAq+z^TEq+r^Tq
+         >= c0+y^Tb+z^Td+sum_i min(r_i*l_i,r_i*u_i).
+The sign reversal follows from y<=0. Approximate solver duals need not satisfy
+stationarity. Clipping y before recomputing r is required; evaluating the entire
+expression using exact rationals avoids a rounded upward certificate error.
+Source exact_prefix_cuts.dual_bound satisfies this formula and includes every
+bounded residual coordinate. Independent_rational.corrected uses a different
+sparse traversal but was authored by the same assistant, so it is not independent
+mathematical review. Solver success or infeasibility alone is never a certificate.
+
+6. Continuous versus integer cuts
+Let P be the base outer LP. Corrected auxiliary bounds L<=min_P C and
+M<=min_P(-C) already imply L<=C<=-M for ALL q in P. Adding these continuous
+cuts changes neither P nor its exact optimum. Outward binary64 RHS conversion
+must apply to U and to -L separately, retaining both inequalities. This explains
+why B1 had the same reported mean gap as B0. Tiny bound differences arise from
+different approximate multipliers/residual corrections, not a stronger polytope.
+
+For a hard trajectory, C is an integer, so ceil(L)<=C<=floor(-M). These cuts may
+remove fractional points of P while retaining every embedded hard trajectory.
+Fallback bounds use valid original integer count endpoints. The min/max objectives
+are solved on the same uncut base LP and shared by both arms. This is the mechanism
+supported by the observed four extra certificates and 40.4% mean-gap reduction.
+It remains an application of integer rounding to OBBT, not a new general principle.
+
+7. Objective and final theorem
+For arbitrary stored readout values, rounded subtraction may differ from the exact
+real difference. Either assert equality or add the correction
+ (c0_true-c0_hat)+sum_i min((c_true-c_hat)_i*l_i,(c_true-c_hat)_i*u_i).
+The current dyadic pilot asserts equality for bias and each repeated per-neuron
+coefficient; np.tile repeats them over time. This argument does not endorse generic
+multiclass_lp.solve numerical margins as certificates for arbitrary readouts.
+
+By Sections 2-4, every legal hard trajectory embeds in P. Section 6 retains the
+embedding after integer cuts. Sections 5 and 7 bound each true rival margin on
+every embedding. Hence min_(k!=y) L_k>0 proves f_y>f_k for every legal retiming.
+Taking the maximum with another valid same-objective lower bound or a sound parent
+fallback preserves validity. A nonpositive bound is an abstention, not an attack.
+
+8. Review disposition and remaining assumptions
+Internally accept the restricted conditional argument with the explicit drive
+enclosure explanation and continuous-cut redundancy statement above. No new
+certificate-invalidating defect was identified. The original model docstring also
+discusses float64 simulation: it must not be cited as proving equivalence to the
+exact-real property, especially near threshold. IEEE arithmetic/serialization and
+finite enclosure behavior remain trusted assumptions when porting.
+No mechanized proof, external endorsement or new empirical outcome was obtained
+in this review. The previous 132 boundary trajectories and uploaded 1,741 pilot
+schedules remain finite evidence; they were not rerun just to repeat prose review.
+
+Proceed with the frozen INTERNAL generalization protocol in this packet. It tests
+new factors and a separately written case generator, but shares verifier code and
+assistant authorship. External review remains useful and must not be relabelled.

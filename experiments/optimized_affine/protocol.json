@@ -1,0 +1,23 @@
+{
+  "name": "Bounded slope-optimized soft-reset affine adaptation",
+  "frozen_at_utc": "2026-10-12T08:54:43.463144+00:00",
+  "cases": 32,
+  "cohort": "Previously exposed fresh-confirmation cohort, seeds 91411 and 91433",
+  "new_independent_models": 0,
+  "coordinate_order": "reverse time, increasing neuron, lower then upper",
+  "grid": [
+    "0",
+    "1/2",
+    "1"
+  ],
+  "sweeps": 1,
+  "candidate_selection": "strictly improve the exact raw transport lower bound; retain earlier choice on ties",
+  "per_rival_max_evaluations": "1 + 4*T*H (stable coordinates skipped)",
+  "optimization_parent_seconds": 600,
+  "audit_parent_seconds": 240,
+  "training": false,
+  "upstream_full_reproduction": false,
+  "oracle_in_optimizer": false,
+  "incomplete_policy": "retain all evaluated sound incumbents and label incomplete; no resampling or rerun",
+  "comparison": "Same input models, targets, membrane envelopes and transport support as fixed-slope adapter; common count-box fallback; compare against same-workflow R2"
+}

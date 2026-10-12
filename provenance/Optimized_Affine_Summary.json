@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "cases": 32,
+  "exact_schedules": 4353,
+  "invalid_bounds": 0,
+  "methods": {
+    "box": {
+      "certificates": 5,
+      "mean_true_gap": 4.880218318077126,
+      "total_standalone_seconds": 0.14019617703525,
+      "invalid_bounds": 0
+    },
+    "transport": {
+      "certificates": 6,
+      "mean_true_gap": 3.2182510363060497,
+      "total_standalone_seconds": 0.14096662103474955,
+      "invalid_bounds": 0
+    },
+    "R0": {
+      "certificates": 10,
+      "mean_true_gap": 2.316697963208897,
+      "total_standalone_seconds": 0.41796151400194503
+    },
+    "R1": {
+      "certificates": 10,
+      "mean_true_gap": 2.316697963208897,
+      "total_standalone_seconds": 3.2570556290047534
+    },
+    "R2": {
+      "certificates": 13,
+      "mean_true_gap": 1.63530231549451,
+      "total_standalone_seconds": 3.2562113590174704
+    },
+    "optimized_transport": {
+      "certificates": 10,
+      "mean_true_gap": 2.412377848747238,
+      "total_standalone_seconds": 5.167054494992044,
+      "invalid_bounds": 0
+    }
+  },
+  "optimization_complete": true,
+  "evaluations": 4536,
+  "new_independent_models": 0,
+  "published_full_SCROWN_reproduction": false,
+  "globally_optimal_slopes": false,
+  "training": false,
+  "audit_seconds": 7.819933755999955
+}

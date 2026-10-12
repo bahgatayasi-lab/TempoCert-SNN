@@ -1,0 +1,134 @@
+TempoCert-SNN — Restricted Verifier Soundness Draft and Code Correspondence
+Date: 11 October 2026
+Status: analytic manuscript draft under explicit assumptions; not a mechanized program proof or independently peer-reviewed theorem.
+
+1. Scope and semantics
+
+Fix a finite horizon T, L binary input lines, H hidden neurons and K>=2 classes. Each event e has original time t_e and line l_e. Its allowed destinations are D_e={d in {0,...,T-1}: |d-t_e|<=epsilon}. A legal schedule chooses d_e in D_e with no two events sharing a (line,destination) cell. Events are not created, deleted or moved between lines. No order constraint is added; event labels identify packets, while the network sees occupancy.
+
+The implemented experiment uses epsilon=1 and frozen parameters, although the transport lemmas cover nonnegative integer epsilon. It has one hidden LIF layer, not an arbitrary trained stack or recurrent graph. Let beta in [0,1], theta>0, and all parameters be finite. Set u[-1]=0 and s[-1]=0. Exact-real dynamics on the exact values represented by stored binary64 coefficients are:
+
+u_j[t] = beta*u_j[t-1] + sum_l W[j,l]*x_l[t] + b_j - theta*s_j[t-1],
+s_j[t] = 1 if u_j[t]>=theta, otherwise 0.
+
+C_j[p]=sum_(t=0)^(p-1) s_j[t].
+f_k = a_k + sum_j V[k,j]*C_j[T].
+
+A certificate for target y requires every margin f_y-f_k, k!=y, to be strictly positive. It proves a unique winner; ties are not certified. Supervised certified correctness additionally requires y to equal the true label. The finite suite's nominal-winner targets are an invariance convention, not labels.
+
+This theorem does not certify the actual sequence of rounded float64/GPU operations, parameter updates, nonzero-radius reuse, other resets, arbitrary event packet amplitudes, total-delay/tamper budgets, or hidden layers beyond this one. Those need distinct proofs.
+
+2. Lemma: legal schedules embed in shared transport
+
+Introduce z[e,d] in [0,1] for d in D_e, impose sum_d z[e,d]=1, and for each input cell impose sum_(e:l_e=l) z[e,d]<=1. Define x_l[d]=sum_(e:l_e=l) z[e,d].
+
+Proof. Set z[e,d]=1 at the schedule's selected destination and zero elsewhere. Every event equality holds because it selects exactly one destination. Capacity holds by legality. The resulting occupancy equals the hard input raster. Thus every legal schedule embeds in this relaxation. Fractional points need not correspond to schedules; their presence only enlarges the outer set.
+
+Code: multiclass_lp.make_context builds slots and capacities; assemble builds event equalities, capacity inequalities and uses the same assignments in all hidden-neuron recurrences. EventStream enforces capacity-one original data.
+
+3. Lemma: sorted support does not impose a hidden order restriction
+
+For one line, sort original times t_i<=t_j. Suppose a feasible assignment crosses, with destinations d_i>d_j. Swapping destinations remains feasible:
+d_j>=t_j-epsilon>=t_i-epsilon and d_j<d_i<=t_i+epsilon;
+d_i>d_j>=t_j-epsilon and d_i<=t_i+epsilon<=t_j+epsilon.
+The finite-horizon boundaries are already satisfied by the destinations. Capacity is unchanged.
+
+Repeated uncrossing yields increasing assigned destinations. Any objective that sums a slot-dependent cost over occupied slots is unchanged. Hence optimizing such support over sorted injective assignments has the same extrema as over all legal assignments. This relies on common symmetric jitter windows and costs independent of event identity; it is not a theorem for arbitrary event-specific costs or budgets.
+
+Dynamic program: for sorted event i and destination d, the best value equals its slot cost plus the best previous value at a strictly smaller destination. Prefix minima/maxima implement that recurrence. Induction on the number of events proves completeness of all sorted assignments. Minimum of lower-enclosed costs lower-bounds the exact minimum; maximum of upper-enclosed costs upper-bounds the exact maximum. Infeasible infinities must remain infeasible, as the implementation explicitly does.
+
+Code: bounds/polynomial_transport.ordered_support and transport_profiles. Discount costs beta^(t-d) for d<=t and instantaneous cell indicators depend only on destination, satisfying the lemma's assumptions.
+
+4. Lemma: interval recurrence envelopes contain all hard trajectories
+
+Assume each primitive interval operation encloses exact-real addition, subtraction and multiplication, and all required endpoints remain finite. Use correctly rounded binary64 basic operations followed by outward nextafter, under the declared arithmetic environment; unsupported exceptions must fail without certification.
+
+For each line, the preceding support lemma gives lower/upper enclosures for instantaneous occupancy and its discounted sum. Combining intervals with signed weight intervals containing the stored weights and bias intervals containing the stored biases gives sound drive enclosures. Sequential outward accumulation, rather than an unchecked reduction, encloses each sum.
+
+Define B[t]=beta*B[t-1]+b, R[t]=beta*R[t-1]+s[t-1], with B[-1]=R[-1]=0. By unfolding the exact recurrence:
+u[t] = sum_l W_l*sum_(d<=t) beta^(t-d)*x_l[d] + B[t] - theta*R[t].
+
+Inductively, prior u and s are enclosed. The recurrent form and the unfolded filtered-input/reset form each enclose the same exact u[t]. Their interval intersection therefore still contains it. If its lower bound is at least theta, every trajectory spikes; if its upper bound is below theta, none spikes; otherwise [0,1] encloses the spike. Propagating these endpoints preserves containment at the next time.
+
+At equality u=theta, the hard spike is one. The inclusive lower/upper tests in make_context preserve this case. An empty/nonfinite computed enclosure is a failure, never permission to certify.
+
+Code: polynomial_transport.down/up/add/sub/scale; multiclass_lp.make_context intersects recurrent and unfolded bounds, then propagates threshold-induced spike intervals. The code widens weights and biases even at radius zero, which remains sound for the fixed stored model. These widened envelopes do not imply that the assembled LP jointly verifies every parameter in a trust box; this draft covers the fixed parameters only.
+
+5. Lemma: the assembled spike relaxation contains the hard graph
+
+For one membrane interval [l,u]: if u<theta fix s=0; if l>=theta fix s=1. Otherwise l<theta<=u. With 0<=s<=1, the code adds
+v - A*s <= theta,
+-v + B*s <= -l,
+where A=up(u-theta)>=u-theta and B=down(theta-l)<=theta-l.
+
+If the hard neuron is off, v<theta and s=0: the first inequality follows from v<theta; the second from v>=l. If it is on, v>=theta and s=1: v-A<=u-A<=theta, and -v+B<=-theta+B<=-l. Thus both hard branches are contained, including the inclusive on case at equality. The closed off boundary may admit (theta,0), so exactness/completeness is not claimed.
+
+Transport equalities and the LIF recurrence use exact stored coefficients and unary negations. Together with the preceding envelope containment, every legal hard trajectory maps to an LP-feasible vector (z,v,s). The outward hull coefficients enlarge its feasible set rather than excluding trajectories.
+
+Code: multiclass_lp.assemble. independent_rational.rational_trace and exact_prefix_cuts.exact_feasible check finite embeddings against exact interpretations of the assembled matrices. Those tests are evidence, not this universal containment proof.
+
+6. Lemma: approximate duals yield a sound exact corrected bound
+
+For a nonempty bounded LP min c^T q+c0 subject to A q<=b, E q=d, and l<=q<=u, take any finite multipliers y<=0 and arbitrary finite z. They need not be optimal or stationary. Let r=c-A^T y-E^T z. Then
+
+L(y,z)=c0+b^T y+d^T z+sum_i min(r_i*l_i,r_i*u_i)
+
+lower-bounds the objective at every feasible q.
+
+Proof. c^T q = y^T A q+z^T E q+r^T q. Since y<=0 and A q<=b, y^T A q>=y^T b; E q=d; each bounded residual term satisfies r_i*q_i>=min(r_i*l_i,r_i*u_i). Sum these inequalities and add c0.
+
+Exact evaluation prevents an accumulated rounding error from turning the computed bound upward. Clipping an approximate inequality multiplier to min(0,y_i) restores the required sign; recompute its residual after clipping. No solver-reported tolerance, stationarity, primal value or infeasibility status is itself a proof.
+
+Code: exact_prefix_cuts.dual_bound uses Fraction(float(v)), clips signs, recomputes the residual using exact matrix values and includes every bounded residual contribution. The independent checker reconstructs via a different sparse iteration path. Python arithmetic, serialization and matrix construction remain part of the trusted implementation; this is not Lean kernel checking.
+
+7. Lemma: prefix-count cuts retain every hard trajectory
+
+For a prefix p and neuron j, solve the same outer LP with objective C_j[p] and separately -C_j[p]. If corrected bounds are L<=min C and M<=min(-C), every feasible hard trajectory has C>=L and C<=-M. Because C is an integer, ceil(L)<=C<=floor(-M). Intersecting with previously valid integer count bounds retains all hard trajectories. Add these inequalities to the LP without rounding their integer coefficients.
+
+Any valid auxiliary lower bound suffices; optimality is unnecessary. Unsolved or timed-out objectives retain valid original bounds. The selection policy may choose only some neurons/prefixes without affecting validity. Recompute objective bounds after adding cuts; fixed valid cuts never justify reusing a stale readout margin after its coefficients change.
+
+Code: prefix_problem, producer cut construction, add_cuts. The actual producer retains safe original count endpoints on failure. Fraction ceil/floor is exact. All cut objectives are readout-independent, though the resulting margin is not.
+
+8. Lemma: correct the original readout objective, not just the assembled surrogate
+
+Let c_true,c0_true be exact differences of stored readout coefficients and c_hat,c0_hat the rounded differences assembled by NumPy. An exact dual bound for the latter alone does not automatically bound the former. On the same variable bounds, define delta=c_true-c_hat. Then
+L_true = L_hat + (c0_true-c0_hat) + sum_i min(delta_i*l_i,delta_i*u_i)
+is a valid bound for the true objective, by decomposing it into the surrogate and bounded difference.
+
+For example, F(1.0)-F(0.1) differs from F(float(1.0-0.1)) by -1/36028797018963968. Ignoring that term can overstate the exact-real margin. For count-box support, compute the readout differences directly as Fractions and select the correct endpoints.
+
+Code scope:
+- Block A uses dyadic coefficients and asserts exact equality of the assembled and true differences in block_a_common.setup. Failed equality rejects the case; Block A does not implement this general correction for arbitrary non-dyadic objectives.
+- The SHD final diagnostic uses original_bound/objective correction for coupled margin LPs.
+- SHD CountCutCost uses cut_cost_common.support with exact differences and solves only auxiliary integer count objectives, so no rounded rival-margin LP objective enters its final support.
+- Generic multiclass_lp.solve/envelope_margin numerical outputs are diagnostic/training quantities. They are not automatically sound certificates. This draft does not bless every historical caller.
+
+9. Theorem: restricted all-rival certification is sound
+
+Under the model, threat, enclosure/arithmetic and implementation correspondence assumptions above, construct the outer LP, add only valid prefix-count cuts, and evaluate a corrected original-objective lower bound L_k for every rival k!=y. Then
+min_k L_k > 0
+implies f_y>f_k for all k!=y for every legal retiming.
+
+Proof. Lemmas 2–5 embed every legal hard trajectory in the outer LP. Lemma 7 preserves each embedding after cuts. Lemmas 6 and 8 bound each true original margin at every embedded point. Taking their minimum gives a lower bound for all margins. Strict positivity implies the target is the unique winner. If y is the true class, this additionally proves certified correctness.
+
+Any independent count-box support enclosing all feasible counts is another sound margin bound. Taking a maximum of sound same-objective lower bounds remains sound. Sound parent fallbacks preserve validity when an LP fails. A negative bound merely fails to certify; it is neither a hard counterexample nor evidence that the theorem is false.
+
+10. Optional covering partitions and partial execution
+
+An event partition fixes each possible destination of one event in turn; every legal schedule belongs to one child. A spike partition fixes a selected hard spike to zero/one. Its zero child may use v<=theta, while its one child uses v>=theta. Every hard parent trajectory is covered, even though the zero child includes an extra equality-boundary point.
+
+If each child has a valid lower bound, their minimum bounds the union. For an unresolved child use the parent bound, not an unsupported emptiness claim. The maximum with the sound parent lower bound is still sound. This coverage argument does not imply a useful tightening or the failed branching gate passing.
+
+If some examples are not processed, each certificate on a processed example remains valid. Dataset reporting must retain unprocessed examples as abstentions in the fixed denominator; a passed audit of a prefix is not a claim of full completion.
+
+11. Finite boundary checks completed in this step
+
+The companion JSON records 36 context cases and 132 exact full-trajectory embeddings. Cases include beta=0, beta=1, beta=.875, epsilon=0/1/2, signed/nonnegative drives and non-dyadic stored weights. There are 210 membrane entries exactly equal to the firing threshold. Eight support queries were checked against independently enumerated injective assignments allowing crossings. Twenty arbitrary dual-multiplier cases checked the corrected bound against independent feasible endpoints. A nonzero readout-rounding delta was checked with endpoint correction.
+
+No LP solves, training or new task benchmark ran. These are finite proof-oriented implementation checks, not independent model confirmation or a universal program proof. Existing source pins were not changed. The companion script runs against the frozen source package and writes its check summary.
+
+12. Remaining trust and review boundaries
+
+The analytic draft closes the stated mathematical route conditionally on the declared enclosures and coefficient/implementation correspondence. It is ready for independent mathematical review, not yet a formally mechanized result. Verify the assumed binary64 rounding environment, exception handling and deserialization contracts when porting. A deployment theorem needs explicit rounded execution semantics, particularly near thresholds. Larger architectures and other timing budgets need new containment arguments.
+
+No new novelty theorem follows from these elementary lemmas. The novelty review still has full-method comparison gaps. Therefore this draft does not itself launch a new confirmation experiment or reopen training/branching progression.

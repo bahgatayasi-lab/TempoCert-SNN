@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-12",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "replay_summary": {
+    "status": "FRESH_CONFIRMATION_UTILITY_PASS",
+    "stages_passed": true,
+    "expected_cases": 32,
+    "new_constructed_models": 32,
+    "external_replication": false,
+    "training": false,
+    "publication_ready": false,
+    "parameter_tuning": false,
+    "workflow_parent_seconds": 61.18281792800008,
+    "full_exact_coverage": true,
+    "validity_checks_passed": true,
+    "utility_screen_passed": true,
+    "exact_robust": 27,
+    "methods": {
+      "box": {
+        "certificates": 5,
+        "mean_true_gap": 4.880218318077126,
+        "total_standalone_seconds": 0.12520054800552316,
+        "invalid_bounds": 0
+      },
+      "transport": {
+        "certificates": 6,
+        "mean_true_gap": 3.2182510363060497,
+        "total_standalone_seconds": 0.12594992601225385,
+        "invalid_bounds": 0
+      },
+      "R0": {
+        "certificates": 10,
+        "mean_true_gap": 2.316697963208897,
+        "total_standalone_seconds": 0.4303228149892675
+      },
+      "R1": {
+        "certificates": 10,
+        "mean_true_gap": 2.316697963208897,
+        "total_standalone_seconds": 3.2945873759927053
+      },
+      "R2": {
+        "certificates": 13,
+        "mean_true_gap": 1.63530231549451,
+        "total_standalone_seconds": 3.2892151340074633
+      }
+    },
+    "R2_vs_R1_gap_reduction": 0.2941236443142438,
+    "R2_vs_R1_additional_certificates": 3,
+    "lp_completion_rate": 1.0,
+    "lp_calls": 704,
+    "lp_fallbacks": 0,
+    "exact_schedules": 4353,
+    "controls_schedules": 218,
+    "invalid_bounds": 0
+  },
+  "additional_independent_models": 0,
+  "full_training_rerun": false,
+  "replay_compared_with_original_colab": true,
+  "scope": "Frozen fresh study reexecution and artifact checks. Other studies retain their original archived audits; they were not all rerun for repository packaging."
+}

@@ -1,0 +1,13 @@
+{
+  "seeds": [81173, 81199],
+  "epsilon": 1,
+  "lp_seconds": 2,
+  "total_seconds": 180,
+  "max_lp_calls": 704,
+  "max_schedules": 10000,
+  "expected_cases": 32,
+  "minimum_completion": 0.9,
+  "minimum_gap_reduction": 0.1,
+  "minimum_additional_certificates": 2,
+  "scope": "Constructed dyadic matched OBBT pilot; no training, official test, branching, independent replication or publication-readiness claim."
+}

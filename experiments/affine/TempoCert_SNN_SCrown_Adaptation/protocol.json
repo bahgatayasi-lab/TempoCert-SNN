@@ -1,0 +1,15 @@
+{
+  "protocol_id": "soft_reset_scrown_style_v1",
+  "expected_cases": 32,
+  "producer_seconds": 120,
+  "audit_seconds": 120,
+  "slopes_rule": "Equation8 width choice; no optimized slopes",
+  "input_supports": [
+    "cell_box",
+    "exact_transport_DP"
+  ],
+  "combine_with_count_box": true,
+  "exposed_cases": true,
+  "published_code_reproduction": false,
+  "new_independent_cases": 0
+}

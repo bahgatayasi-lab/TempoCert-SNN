@@ -1,0 +1,1422 @@
+[
+  {
+    "path": "Phase 6/A/colab_6a_04a40b19.zip",
+    "bytes": 165305,
+    "sha256": "e87c166df8cdda470bfde1ca764498b11e714a519f45b6594df468094f073086",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/A/TempoCert_SNN_Phase6A.zip",
+    "bytes": 350215,
+    "sha256": "8d2f45ee68c6444691acf0c1accf13811fe2656e71d4e824115e7d2c8ac45b48",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/A/TempoCert_SNN_Phase6A_Colab.ipynb",
+    "bytes": 13870,
+    "sha256": "474a4d77edba13a59e336151dc652162584a012c6f7e8cdb99c38454fb612d29",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B/colab_6b_9491a717.zip",
+    "bytes": 1026356,
+    "sha256": "98aeccdd6a0ab24ada293c49aa5173a4cfa616f3918d34fd60a34840ec73c38e",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B/TempoCert_SNN_Phase6B.zip",
+    "bytes": 179153,
+    "sha256": "1e2cc2ed4eb5f4d604a8e775c9f73866086fbc3f54d5a2f62c23fd27655704d0",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B/TempoCert_SNN_Phase6B_Colab.ipynb",
+    "bytes": 16738,
+    "sha256": "ff52cbf1e709014161cef6ca9bd9b2feeb843a1db1b8757230830ea13c46dd7c",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.1/colab_6b_training_325e619c.zip",
+    "bytes": 2127277,
+    "sha256": "90b2c759ef8e30de1393fd80d974e4d5ea39489bd15b6219978600b1a5bf0032",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.1/TempoCert_SNN_Phase6B_Training_Review.zip",
+    "bytes": 2997944,
+    "sha256": "58715f61fe08e2b121a3f3756d15bb8a6369847322697469be20305db4dd28c4",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.1/TempoCert_SNN_Phase6B_Training_Review_EN.txt",
+    "bytes": 8758,
+    "sha256": "9ee85ddda1a80676bf8b194e9b4e95f021fe7b3f068e58a4ee31f2b29eb5ff07",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.1/TempoCert_SNN_Phase6B_Training_SelfContained_Colab.ipynb",
+    "bytes": 1469681,
+    "sha256": "f56112be4aea821adc10942be4413c11e84c39c7bb6412f0d11eb930e422ccf9",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.1/TempoCert_SNN_Phase6B_Training_Verified.zip",
+    "bytes": 959555,
+    "sha256": "48f5f065976f10b782024b508f6c53fce7693837dbf36e847f1ecd850b63cf2e",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.10/colab_6b_guarded_training_2c5d42b7.zip",
+    "bytes": 2316007,
+    "sha256": "9279043d81ea20f601ddc300f0faf2e66d2e674fca53e0fbc776a4c07923b6f7",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.10/TempoCert_SNN_Phase6B_GuardedTraining.zip",
+    "bytes": 2543991,
+    "sha256": "d4d46315cd0ca4337317790bc02acbc7f9dbf193712508caf06e5ff8ba2812d5",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.10/TempoCert_SNN_Phase6B_GuardedTraining_Colab.ipynb",
+    "bytes": 309018,
+    "sha256": "dd4c0e30291cdeb9d8d4cdc9b77fc8f4569eab0283d6b7a79d432c473f57fdcf",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.10/TempoCert_SNN_Phase6B_GuardedTraining_Notes_EN.txt",
+    "bytes": 5199,
+    "sha256": "d47c24762574ce890e62f506ecede8d5ae23c175752a41d9899ddaff4ca1eff5",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.11/colab_6b_refreshed_attacks_84497add.zip",
+    "bytes": 3185867,
+    "sha256": "43c9b820e494108ae315397a553da56daddedeca875f0ade5697123a99cdfdc4",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.11/TempoCert_SNN_Phase6B_RefreshedAttacks_Colab.ipynb",
+    "bytes": 314437,
+    "sha256": "629c4d2cb0e9657be15567e271fc0de117edcaf4141d504ee968761b1903a643",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.11/TempoCert_SNN_Phase6B_RefreshedAttacks_Notes_EN.txt",
+    "bytes": 5284,
+    "sha256": "6ce237f932f24a9977f45812f2a6e61e1ac4f9491d219b551aa6e9828ffa8b51",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.12/colab_6b_final_diagnostic_876c2750.zip",
+    "bytes": 3028269,
+    "sha256": "bf49ad4f1b2baac7a428a7d16705a1bdbbfd1e892b3d495b93e3672dabaa8cb9",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.12/TempoCert_SNN_Phase6B_FinalDiagnostic_Colab.ipynb",
+    "bytes": 371296,
+    "sha256": "92086678d4e2f1c97963af1f0eae08e2cbd0e23956a7dd5bdc7f9fcd360da8e8",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.12/TempoCert_SNN_Phase6B_FinalDiagnostic_Decision_EN.txt",
+    "bytes": 1494,
+    "sha256": "1628f60f98cfa6be39a7f87ac6bb0622e1c15bdbe46d248cd89e1ab7c38e51d8",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.12/TempoCert_SNN_Phase6B_FinalDiagnostic_Notes_EN.txt",
+    "bytes": 3168,
+    "sha256": "b3e1a22147f7874abfba5837d4ee649b59cbd2e0e0465683e16f1cab5e11eb32",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.12/TempoCert_SNN_Phase6B_FinalDiagnostic_Source.zip",
+    "bytes": 3305018,
+    "sha256": "d1dbcc95575407f09ca1aca007f0769326759fa1f3143e0c09f5610aaee38830",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/colab_6b_feasibility_fed07b4a.zip",
+    "bytes": 3209621,
+    "sha256": "883e35caa438e48adf4a3385faa08d79a51ab8e82b7d7e0c9bce39e4139e4040",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/colab_6b_structural_fd416821.zip",
+    "bytes": 72560,
+    "sha256": "1136f1a33905f7a489bb88fa83c3ba2645ea6f2840b042100acdc92bba7ad8ab",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_Feasibility.zip",
+    "bytes": 973241,
+    "sha256": "79de3ec91afb04a11acb8cbfeaf981200583b8fdad2e2f4436d7cd8539f93891",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_Feasibility_Review.zip",
+    "bytes": 4091310,
+    "sha256": "974d7addd4237ac52633d4027f3f86402762781a98a24d98082f199083ccecd8",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_Feasibility_Review_EN.txt",
+    "bytes": 7555,
+    "sha256": "e22a403e0a679941c7a896cb1cff89106b1428abefa78043090358a16f61cb74",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_Feasibility_SelfContained_Colab.ipynb",
+    "bytes": 1489768,
+    "sha256": "d0ffa6130ef3dea5655517dca1b26429a601c382ced84647c2f2220a1e0a4422",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_StructuralAnalysis.zip",
+    "bytes": 4161237,
+    "sha256": "8b0bfeae91e3801b6594bc62915f162b209bebeaee17b5d53738daa03ac83fca",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_StructuralAnalysis_Colab.ipynb",
+    "bytes": 6297559,
+    "sha256": "6315ce1dbb1357592ce081074cde9ede9eccde9344a4e24f0d0f1529b8f9505d",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.2/TempoCert_SNN_Phase6B_Structural_Review_EN.txt",
+    "bytes": 8712,
+    "sha256": "b6c031f12890f502e925a50a90a5615a4e57f8d26bcab6e617aa41ad70fc7b36",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.3/colab_6b_rival_coverage_756a784e.zip",
+    "bytes": 5342727,
+    "sha256": "f64bc0a69b72598eeb35ca45d23ea0e17c822e5ffa625a94d30477c2c20349d8",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.3/TempoCert_SNN_Phase6B_RivalCoverage_Colab.ipynb",
+    "bytes": 1592177,
+    "sha256": "7c82829acb724c85ec61d69cdd3018dd7cc369ebf7e3ecdeabab0c12fae48df9",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.4/colab_6b_lp_diagnostics_2dd45ecb.zip",
+    "bytes": 627380,
+    "sha256": "3389295c5e973cd739a9e9bee96a4849cea7b41b8fa256e929f8e815d96fcc2b",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.4/TempoCert_SNN_Phase6B_LPDiagnostics_Colab.ipynb",
+    "bytes": 2353589,
+    "sha256": "21eac2b0fc845153cd91d4d96b5f5e9f1370573caf4e50e0e0964c38994658c5",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.4/TempoCert_SNN_Phase6B_LPDiagnostics_Review_EN.txt",
+    "bytes": 4083,
+    "sha256": "0965e167ded5c710f5ed74cd903c9cb102e60f135716bf6cec4c1b47bd9302ff",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.5/colab_6b_exact_lp_034cde8f.zip",
+    "bytes": 90887,
+    "sha256": "b08e334a262d7c587ff23adba827a35080b82d0d7b8c2e8ab0b7c932bc4b26c8",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.5/TempoCert_SNN_Phase6B_ExactLPBenchmark_Colab.ipynb",
+    "bytes": 2520454,
+    "sha256": "8d848d05ef7797d9026f8ad5b48704d36569645f71ce7a829f019c3ea8046ff9",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.5/TempoCert_SNN_Phase6B_ExactLPBenchmark_Review_EN.txt",
+    "bytes": 3348,
+    "sha256": "e807e765c00f9469a5b19ce8e83b89b645ec382302c765ad841c39c6579d2d13",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.6/colab_6b_cut_scaling_c433d2f5.zip",
+    "bytes": 402205,
+    "sha256": "68a1881090b0126b423839ec7379d2bb1782097ec881088e5b61efea1632907a",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.6/TempoCert_SNN_Phase6B_CutScaling_Colab.ipynb",
+    "bytes": 201693,
+    "sha256": "94f59150546aa50ef6b6beaa42bfbd2ad33a16040a2d3fe324bc8605225e9312",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.6/TempoCert_SNN_Phase6B_CutScaling_Notes_EN.txt",
+    "bytes": 3298,
+    "sha256": "961ee3e52178779bef7bd42aa09c5bd2b55a805a6017fafa28788dde6fc0971a",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.7/colab_6b_shd_selective_c13727df.zip",
+    "bytes": 2821818,
+    "sha256": "882c291040e54a0f81b3b7ebc30fa360c1144cf5888e419ffe4bef4a172b71e2",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.7/TempoCert_SNN_Phase6B_SHDSelectiveCuts.zip",
+    "bytes": 3021714,
+    "sha256": "bf1ee633ad51b7e2e629a430586dc239f7d32ea4659b794001ed12f95e8ff8fd",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.7/TempoCert_SNN_Phase6B_SHDSelectiveCuts_Colab.ipynb",
+    "bytes": 271717,
+    "sha256": "739f590fb82725566f4fe4cd1143ee13217d02ce1e311ea1ef6b72b8edfd6226",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.8/colab_6b_uniform_cuts_22b06e4f.zip",
+    "bytes": 130029,
+    "sha256": "6adc59c6da644afa4cfc8abb005abc37a3e06c7a1cc1cd858daba5164d923595",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.8/TempoCert_SNN_Phase6B_UniformCuts.zip",
+    "bytes": 289118,
+    "sha256": "bbc502587512965f6c2347937e76bf63c08f92c129de3d04906b794d918fb8fe",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.8/TempoCert_SNN_Phase6B_UniformCuts_Colab.ipynb",
+    "bytes": 209138,
+    "sha256": "0a95b0fbad7ff28fa413333747cd5deacd4ad66b6f2232fd83f0c1f4b66fb6a6",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.8/TempoCert_SNN_Phase6B_UniformCuts_Notes_EN.txt",
+    "bytes": 4369,
+    "sha256": "c240e16b4e3574f0f71b8fba1c36b6f16af14671fb7bec594d82952809cb92e2",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 6/B1.9/colab_6b_shd_uniform_reuse_e19cb20c.zip",
+    "bytes": 2381064,
+    "sha256": "3afef737a8e94918893417b3d6a7f9283a2686acbb91f7668b30a6e5878ed74c",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.9/TempoCert_SNN_Phase6B_SHDUniformReuse.zip",
+    "bytes": 2595864,
+    "sha256": "8bf50422998111a16080d26bc4db748099c497d38b63d168d131de7e268fa869",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 6/B1.9/TempoCert_SNN_Phase6B_SHDUniformReuse_Colab.ipynb",
+    "bytes": 291480,
+    "sha256": "e65932f20ab9840f4da1205ef33554d39a82fb559aa5b86d5e91ab52ce272687",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 6/B1.9/TempoCert_SNN_Phase6B_SHDUniformReuse_Notes_EN.txt",
+    "bytes": 4791,
+    "sha256": "57673ec0f8ce60a4374d042b16819eee28ef6e5df2de15e01d962c10662d6e68",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 0/TempoCert_SNN_Phase0.zip",
+    "bytes": 32492,
+    "sha256": "8e4389d96b34a51afcc5bc098b31ea8d07d18ea82a2d117b11887d3d96050641",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 0/TempoCert_SNN_Phase0_Colab.ipynb",
+    "bytes": 4144,
+    "sha256": "88b36db8027be269581d8eddf028fece2cbbfb2c083b6c5e992723a4a63c9355",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1A/PHASE1A_TORCH_REFERENCE_CONTRACT.md",
+    "bytes": 2186,
+    "sha256": "254f4590416d9df69eea814e8f478e9598de2e89acd0edaaad7e217afb77b9d9",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1A/TempoCert_SNN_Phase1A.zip",
+    "bytes": 42851,
+    "sha256": "f4bd3624ac917f99f1a14989e669f38a5901f98abba9c80adc27d69b9d7d91df",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1A/TempoCert_SNN_Phase1A_Colab.ipynb",
+    "bytes": 3708,
+    "sha256": "0f2926110aa74fa5b8ac52fe51fc235b86ee0635bf4a96a694f219d968026379",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1B/PHASE1B_EVENT_TRANSPORT_IBP.md",
+    "bytes": 6511,
+    "sha256": "0842c5d988efdcb765120f79d4c4e64998e62b6e1faee062bbbb0a42f1acdcec",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1B/TempoCert_SNN_Phase1B.zip",
+    "bytes": 57394,
+    "sha256": "457e1cef3f803d389f3098b0a7bdb68a7ed5d977b8d77ef09ea2b928087d2ed5",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1B/TempoCert_SNN_Phase1B_Colab.ipynb",
+    "bytes": 3565,
+    "sha256": "ce37e0726773aba0910669ef32bcf0c636f232bdc2ea7c454e57d065b5a668de",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1C/PHASE1C_PYTORCH_ET_IBP.md",
+    "bytes": 5282,
+    "sha256": "bd4d802b3b76e0143648ad97c0200110e41f9ab8cb4879ba171e3f6ba68eb0b6",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1C/TempoCert_SNN_Phase1C.zip",
+    "bytes": 73993,
+    "sha256": "40cce30beebf8c8c1a89c903a06d348a610d51a6e9a6e00998b2d4c6d6642d0a",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1C/TempoCert_SNN_Phase1C_Colab.ipynb",
+    "bytes": 3809,
+    "sha256": "0abc959f50f8253ded2fee1204ee9a14f6430ff0dc91c8f7e60b6d40d2a13ce6",
+    "in_prior_evidence_ledger": false
+  },
+  {
+    "path": "Phase 1/Phase 1D/colab_d1cdf835.zip",
+    "bytes": 21447,
+    "sha256": "f51023ded902c7d5a1f652c7cd254608461aa9c9497aa5a32ae91b98ef2c0391",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1D/TempoCert_SNN_Phase1D.zip",
+    "bytes": 103800,
+    "sha256": "6a0b9b40dc5b165262d064c31e2e774cbb715331738b7c1a6e81b4e1fa90c297",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1D/TempoCert_SNN_Phase1D_Colab.ipynb",
+    "bytes": 7245,
+    "sha256": "2e3d72a49f232f53f563ea2120d49cf00961d85ac1896929691dfc5330d2cba3",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1E/colab_1e_8ce83957.zip",
+    "bytes": 69697,
+    "sha256": "5cc9bb0df305f0d2fce6ad0765d57891508697fc9d8a29f3d079e96751fabb31",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1E/TempoCert_SNN_Phase1E.zip",
+    "bytes": 185194,
+    "sha256": "8c8bda9d1f59f98c05ccd7d293db4f9a8a94518e5f154cf950895048e8bb2dc0",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1E/TempoCert_SNN_Phase1E_Colab.ipynb",
+    "bytes": 8307,
+    "sha256": "c698cebfba811aedb314a170c4fcc91804570d8c264d6cb05fa2a89018e1619c",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1F/colab_1f_d3d2bba1.zip",
+    "bytes": 49878,
+    "sha256": "3f4e1fdf3247c201fca26a2ddb7007c7c7c80136f0d4b876764ec11edc6e92e8",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1F/TempoCert_SNN_Phase1F.zip",
+    "bytes": 322793,
+    "sha256": "4f8d34cd2c6617faa3794cfba179038de878283dcb10ca1f6a66724ea9b0b939",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1F/TempoCert_SNN_Phase1F_Colab.ipynb",
+    "bytes": 7553,
+    "sha256": "89008f9f704af3e298d2bc4411c66c998c654a4ed1972ee836162bc1106e35e3",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1G/colab_1g_4d3da497.zip",
+    "bytes": 8610,
+    "sha256": "9af2621971a0f86b90d0e587302e6b2780f765daaeba5a1a98339a47a4ecbe22",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1G/TempoCert_SNN_Phase1G.zip",
+    "bytes": 345693,
+    "sha256": "4772487c422ffd8cb2bc7e02d60f6ae33465f4fa4cb26c623ae59627ccd60517",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1G/TempoCert_SNN_Phase1G_Colab.ipynb",
+    "bytes": 6988,
+    "sha256": "16acaa0f3d6db826b5c8fc382a77125f4ebb271cd28440de2d3fe66f05448677",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1H/colab_1h_a59831be.zip",
+    "bytes": 6628,
+    "sha256": "4d037843a9fcaacc4721b395b3e7c1dd29d37bbaff726a79bebd16e14039d548",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1H/TempoCert_SNN_Phase1H.zip",
+    "bytes": 371969,
+    "sha256": "34af500f722bb91b19cb0128e2b71c2a51d0db8e1fc9926c49214628173238b5",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1H/TempoCert_SNN_Phase1H_Colab.ipynb",
+    "bytes": 7153,
+    "sha256": "dba0ec8966523f052c1e44e17e461f9bc31169e7d5362486c4254942d5f4d344",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1I/colab_1i_53ee4199.zip",
+    "bytes": 65021,
+    "sha256": "efc689f4eba5ec1eeeb25208c87800a7f308bd59faad36b38b1d4e2ff7c03e27",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1I/TempoCert_SNN_Phase1I.zip",
+    "bytes": 459500,
+    "sha256": "0d20a0716128f6f44769343ccb09762fe439ed6f5559280dabe2911d10417209",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1I/TempoCert_SNN_Phase1I_Colab.ipynb",
+    "bytes": 7331,
+    "sha256": "58e39f7e4e9965ae567c15dda44d67f2bd7fb4a7cae7f430cb50e16e58e33943",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 1/Phase 1J/colab_1j_118a129c.zip",
+    "bytes": 60161,
+    "sha256": "8666fe46c8a283f4a7c1bee278a5357d9632264b1f5f0294e37676a44847272c",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1J/TempoCert_SNN_Phase1J.zip",
+    "bytes": 611826,
+    "sha256": "e0d937d67b69743da7bee5208a86b8f79a85581963263fa44e6066dc013ebd63",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 1/Phase 1J/TempoCert_SNN_Phase1J_Colab.ipynb",
+    "bytes": 8596,
+    "sha256": "b60666f6c7b817e18ada4a453253d74b14cb01c552508b3ce68cb01a280ae661",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 2/A/colab_2a_b233bd4f.zip",
+    "bytes": 63660,
+    "sha256": "f62cb1579df7ccef3336adb4c02a550b1e184cc6653dd7b02e4cddf2be043d32",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/A/TempoCert_SNN_Phase2A.zip",
+    "bytes": 755653,
+    "sha256": "75710e8097260e14d2845fea4afb7b30400a31548126792b37712076f87700ff",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/A/TempoCert_SNN_Phase2A_Colab.ipynb",
+    "bytes": 8540,
+    "sha256": "38b28b578cfa3a0f4010440b8a92223ce2bd9b115b238e26edf302fc3733fdc6",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 2/B/colab_2b_d1579150.zip",
+    "bytes": 217609,
+    "sha256": "7a0cd8b1c085ed1c90807e7e06c57ddc01f7a48d5f9fc4cc987e0b38dd7b7431",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/B/TempoCert_SNN_Phase2B.zip",
+    "bytes": 1044288,
+    "sha256": "b58edea526acf77c0c7f6b24a29a8adc67a72067c66dc323bd8a06a127ca13d1",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/B/TempoCert_SNN_Phase2B_Colab.ipynb",
+    "bytes": 9194,
+    "sha256": "3641ee84cbfe9dd272194732aaff2d57a7a80075e8887564e3d9fe48187749bb",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 2/C/colab_2c_41705a7f.zip",
+    "bytes": 36934,
+    "sha256": "427154c557c8119bd89cc5e3b1e56ac5f7f3df0d33fcb2d49dfbc0d1612ed060",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/C/TempoCert_SNN_Phase2C.zip",
+    "bytes": 1311218,
+    "sha256": "08e8daf295e777baf0b57e91e6f1d0d7f13e0ac0dc3118acb7e060122805c49d",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 2/C/TempoCert_SNN_Phase2C_Colab.ipynb",
+    "bytes": 8870,
+    "sha256": "caffb86946cb043d238499401b10c2c8bd226b85de5a7a948326de808d785c13",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/A/colab_3a_630479d3.zip",
+    "bytes": 400412,
+    "sha256": "6915829add9cf27064470b13738515da63ec0bb4a78a2a392f52c18817d05bb1",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/A/TempoCert_SNN_Phase3A.zip",
+    "bytes": 1759642,
+    "sha256": "2058c8644bda9a549df08f739e10a76bca67c0f9e93925de875456e6bf939225",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/A/TempoCert_SNN_Phase3A_Colab.ipynb",
+    "bytes": 12032,
+    "sha256": "9e48d3495fac54ba219811dae4e87f324ca28ac6904858239ab7f3211e81b5ac",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/B/colab_3b_1bf65554.zip",
+    "bytes": 620595,
+    "sha256": "28eac323f838b495c947a16ba39527932eeb04acb87d632814527a8fb295d6ce",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/B/TempoCert_SNN_Phase3B.zip",
+    "bytes": 2807276,
+    "sha256": "cbd0023034e93918224049df9c8a4e5f7fc41fe7d1b886e032771d705f0edec2",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/B/TempoCert_SNN_Phase3B_Colab.ipynb",
+    "bytes": 13709,
+    "sha256": "4752cf2267c30bc58ad32386de751cce8e385bd2091e4bfda2b8f85e385633c8",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/C/colab_3c_f8103aee.zip",
+    "bytes": 422462,
+    "sha256": "29a8d529f919d219062f54f229b8e9baaf6025485d5cadaaa84ffc380b0a4a41",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/C/TempoCert_SNN_Phase3C.zip",
+    "bytes": 3877787,
+    "sha256": "43976e93d2dd41e386fb73f19eebd82c04e03438586afbc983a2bdc208374bf8",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/C/TempoCert_SNN_Phase3C_Colab.ipynb",
+    "bytes": 13731,
+    "sha256": "b2f9fd8cf43b434068565a7fc6c119d4330f0ff0ac47679d266a8f4dd14073e8",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/D/colab_3d_246a2fa9.zip",
+    "bytes": 2028427,
+    "sha256": "200af2c428c03feefd30a0f10907e87018e8e5b1e96377c0ab85ca223ed28f1e",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/D/TempoCert_SNN_Phase3D.zip",
+    "bytes": 6390171,
+    "sha256": "1f9f96dee0686ec7cb6c177fedb12c6d571171496b919779b1eefb94e28efe44",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/D/TempoCert_SNN_Phase3D_Colab.ipynb",
+    "bytes": 16700,
+    "sha256": "387c543b8b74271e518257a5eaed441cfa4e04969afa825b7ad5bb62c182f059",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/E/colab_3e_00eaf12e.zip",
+    "bytes": 2971259,
+    "sha256": "b5e6d266c1f88f36042feb90a6d4ae3c0fc2e92bb359d200731c86e5133563ae",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/E/TempoCert_SNN_Phase3E (1).zip",
+    "bytes": 11095262,
+    "sha256": "36b54c46c221da2393db7930501abe727dc67a3f871261e669eeccc6a070edba",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/E/TempoCert_SNN_Phase3E_Colab.ipynb",
+    "bytes": 18805,
+    "sha256": "f8c7465237006cae58418e547cc027984614cb396a10a8da2cb8e7bc6ba9ed68",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/F/colab_3f_395c3643.zip",
+    "bytes": 4006643,
+    "sha256": "34fbdb9713354b91f055793e8c46e663e36da134cb7835e0b331714d5af2db7c",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/F/TempoCert_SNN_Phase3F.zip",
+    "bytes": 17536364,
+    "sha256": "63199c1d0bfc9ff3effef67af7159fcc216bbb5ee7fa04e0cb18b961567544ad",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/F/TempoCert_SNN_Phase3F_Colab.ipynb",
+    "bytes": 26696,
+    "sha256": "efd7fa64c0dd88ed82ea33042ca4fe1f4cf30682f85435f6372b19e324844fb3",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/G/colab_3g_be352b90.zip",
+    "bytes": 355390,
+    "sha256": "e967fd83656403409d7e373d1a89eb92da773561e90f4e60264d12984c88af3a",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/G/TempoCert_SNN_Phase3G.zip",
+    "bytes": 9132110,
+    "sha256": "3bde42399814dfbab69cb786fe21d25f02cea53284e969f5831b3a36aa6a277f",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/G/TempoCert_SNN_Phase3G_Colab.ipynb",
+    "bytes": 15908,
+    "sha256": "2531c402ef462981802fc4e4a57cc4e234cfa83576339fffd660e7a750d897fe",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/H/colab_3h_0c8e05e3.zip",
+    "bytes": 1076770,
+    "sha256": "114326f18afd591a9c5e6dbf06b2c3cf11f8c6dcc3befdc40e66d4b3f580c763",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/H/TempoCert_SNN_Phase3H.zip",
+    "bytes": 10170981,
+    "sha256": "9650da31589614b8cb5b3a66bd41f1d77d259210f7293dd3af3ca03bc0358667",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/H/TempoCert_SNN_Phase3H_Colab.ipynb",
+    "bytes": 15196,
+    "sha256": "0d7d3942ac3a48b0cf3a157419935a81b2a4ff4e4af0bf6f902e98d58b5c1b92",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/I/colab_3i_81c4da45.zip",
+    "bytes": 1068987,
+    "sha256": "a3af960e02954aca7c41e0fdff9dac1e4ed945a4808a63af4716db83becfc102",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/I/TempoCert_SNN_Phase3I.zip",
+    "bytes": 5246116,
+    "sha256": "e945b873f69f332e3d5aa2ebb17d6e8713f2fac1447afc68dfb5acb9bca958a0",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/I/TempoCert_SNN_Phase3I_Colab.ipynb",
+    "bytes": 16457,
+    "sha256": "40972f544ad088cd5c1784b61f2afb979c97968ec7cd4d3b4502191db82fe942",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/J/colab_3j_bac0c1a9.zip",
+    "bytes": 1266999,
+    "sha256": "05dbeedb3b758ef2e87a13ee1ade11206ab2d62023b87bf339236ffeec6d6b29",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/J/TempoCert_SNN_Phase3J.zip",
+    "bytes": 5166772,
+    "sha256": "33552ae2961f096e1077b340bed71000b92e4e0f0fc47a9f288f66275408c181",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/J/TempoCert_SNN_Phase3J_Colab.ipynb",
+    "bytes": 15718,
+    "sha256": "9adef519d6722f44ec9d825c771a715bb8caf501c138fc06d072a6fa26735ecb",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/K/colab_3k_5def8215.zip",
+    "bytes": 2448461,
+    "sha256": "2051742ebde3f8f299c3ad00b6d184fcecdd03a9fc4f2719be6ff110ef8db1fb",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/K/TempoCert_SNN_Phase3K.zip",
+    "bytes": 6430039,
+    "sha256": "e6e93d030c1870507d67a208396758a52cc7d91899ad08ac047e10afb47b3646",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/K/TempoCert_SNN_Phase3K_Colab.ipynb",
+    "bytes": 19566,
+    "sha256": "06912c544a11ddbe1d20a30e9b89179ebe182fedc9ad817b0ec43a25da8ad009",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 3/L/colab_3l_dbc22638.zip",
+    "bytes": 2584597,
+    "sha256": "5c906b4f373863ad9d217b668c1a6425dc0414478fb172e4706894850cb70249",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/L/TempoCert_SNN_Phase3L.zip",
+    "bytes": 4928158,
+    "sha256": "6db2983864e03f04f2b17c1d02403ecee89a758928539a22346b0ac937b0a93f",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 3/L/TempoCert_SNN_Phase3L_Colab.ipynb",
+    "bytes": 24041,
+    "sha256": "8491b07477f11dbd7481f4433d3f87e3c8b0c900c319a64289189a1ddfb6e2d9",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 4/A/colab_4_0053fde5.zip",
+    "bytes": 5195910,
+    "sha256": "794c47597445ab4760daa63d03ee1f46f54d8fa8135fef42bcc9a27fe2ef6b7b",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/A/TempoCert_SNN_Phase4.zip",
+    "bytes": 7491193,
+    "sha256": "0e66ba4ad369b7fef4611b662c9ff262f5c02dbaeee2073e815471253c16d3ef",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/A/TempoCert_SNN_Phase4_Colab.ipynb",
+    "bytes": 21607,
+    "sha256": "3711bb0d88e51a58da7d029da92db1ddfc5657ad1f835359fdbd5fc907e2cc2a",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 4/B/colab_4b_fdb67b9d.zip",
+    "bytes": 275738,
+    "sha256": "543cb81336c52aeaa99198c6846d121027aee9b8d05d0e56f3f64501eeff0f61",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/B/TempoCert_SNN_Phase4B.zip",
+    "bytes": 5449324,
+    "sha256": "15d5128dd4a107e34addeb7c22f24b1a3e2aecb47d8964d38445ab3f5343be85",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/B/TempoCert_SNN_Phase4B_Colab.ipynb",
+    "bytes": 17991,
+    "sha256": "c6cd6d83b88533eebf99f0a68a76f8132cbeacc02ac702a6f030b1db358c8f44",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 4/C/colab_4c_30e9156f.zip",
+    "bytes": 890852,
+    "sha256": "504e489d84f4e5e2eb93951e845974b97d72eae44e5f9ba91e957453f167ca90",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/C/TempoCert_SNN_Phase4C.zip",
+    "bytes": 1757223,
+    "sha256": "3af968a8c06e9acde914844e27cc7ff057ef87784e47be4dc1733e55e2acfd1d",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 4/C/TempoCert_SNN_Phase4C_Colab.ipynb",
+    "bytes": 19481,
+    "sha256": "9a4bdd02284af453e589364987cd27814ee626faa96fe9be2e09baeb9af384ad",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/A/colab_5a_1fb7146e.zip",
+    "bytes": 1295149,
+    "sha256": "d07b7a37a01cb133682de93a70c4a2bf465edcf2144d4c957b8915e08de8cb7b",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/A/TempoCert_SNN_Phase5A.zip",
+    "bytes": 1714419,
+    "sha256": "ebded76874fad7dc6284e2bf057abc31011ca1c5973ded2cb66d8adaf23111b9",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/A/TempoCert_SNN_Phase5A_Colab.ipynb",
+    "bytes": 11923,
+    "sha256": "8c8efe141ad3c28d4fd7d4922eee2966cedec30a290608adc23349ac5015d8db",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/B/colab_5b_b0997347.zip",
+    "bytes": 2139550,
+    "sha256": "c2bfbfc6c9e0dcd36fa7fe93db81ce1f43fd3d8ba44e73cd35350ce93dd981ec",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/B/TempoCert_SNN_Phase5B.zip",
+    "bytes": 2708472,
+    "sha256": "082a215fedb95bcd930032bc83c2fec6dc095362afd9af1329083ab5bb03c040",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/B/TempoCert_SNN_Phase5B_Colab.ipynb",
+    "bytes": 11448,
+    "sha256": "804b63bfe9bc01be2a5f2ebf12b5038f6e6df68d1b7e7c3e9a8e6f8f4809730f",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/C/colab_5c_f95ad78b.zip",
+    "bytes": 3011512,
+    "sha256": "956a1d8a6e1c7d52b132ccb133db174d05cd367b58c5bc8bef4bd838fe945813",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/C/TempoCert_SNN_Phase5C.zip",
+    "bytes": 5659389,
+    "sha256": "c9d36727375a0452b09da970375a69a1af4d94fc890a608732f397277442fab8",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/C/TempoCert_SNN_Phase5C_Colab.ipynb",
+    "bytes": 12821,
+    "sha256": "c53abc3e6c808cca25dfd90ac0d14d34670a54f4b584cdc5ee9177806d398c42",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/D/colab_5d_ab2d543f.zip",
+    "bytes": 1426905,
+    "sha256": "3087445461c0ad82957a0a231b0532ef317d08edab49e5d90f3d796176f3465c",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/D/TempoCert_SNN_Phase5D.zip",
+    "bytes": 6816471,
+    "sha256": "85c6b0034c5a58f4691d57b6dc91fe084c37bb06304618afe68d314eeabae431",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/D/TempoCert_SNN_Phase5D_Colab.ipynb",
+    "bytes": 12803,
+    "sha256": "a4429aeeb13a3db427a5836d9c5204400c5c8f044fed7d4e2cc72841366d89e9",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/E/colab_5e_c5ef9557.zip",
+    "bytes": 3000442,
+    "sha256": "5bef936a40814f19b0d06f9f8991d422443131bf2d0208236199ddb6db59afab",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/E/TempoCert_SNN_Phase5E.zip",
+    "bytes": 9840705,
+    "sha256": "58995a256ee7581b5f9ffa010bdadee1820294e80b2031cd0f8ab710e72658e9",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/E/TempoCert_SNN_Phase5E_Colab.ipynb",
+    "bytes": 15034,
+    "sha256": "d8ef5091e33a4fea8b5221367ef4787e2494ff3014c414a33f0502d70efe565a",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/F/colab_5f_4c473496.zip",
+    "bytes": 9417597,
+    "sha256": "b2aae5f3bf2884716f5f378bd3641e675d1ac706bbe67aef9b4c8756869fff20",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/F/TempoCert_SNN_Phase5F.zip",
+    "bytes": 13294857,
+    "sha256": "d8ad16d6f51cb494b1cb6f04d45add1374ff04f997a3daaf91987cc1147e7dba",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/F/TempoCert_SNN_Phase5F_Colab.ipynb",
+    "bytes": 16830,
+    "sha256": "f9915bcf4fd81a6fbe9fdf74edeb508f74f12b6448d7334b070f11ed2b4522df",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/G/colab_5g_21d19064.zip",
+    "bytes": 9724424,
+    "sha256": "92acd76d07db217dc0d229aa3139cbfec3e938f09ba7e62f462492abf5a832c7",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/G/TempoCert_SNN_Phase5G.zip",
+    "bytes": 10355092,
+    "sha256": "8f13664c74aba02adffc4d3e9014a9e831d05863fe2df872de0a331da0f4775f",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/G/TempoCert_SNN_Phase5G_Colab.ipynb",
+    "bytes": 18668,
+    "sha256": "7493cc4cff49a51a047d4a2f29fbba6c49cc59645df92ce26ecae5d5c1846016",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/H/colab_5h_75162871.zip",
+    "bytes": 1010833,
+    "sha256": "6d7515d4414e1c344ea367144639465e803de02500cc0ecd18489c81eaa63e88",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/H/TempoCert_SNN_Phase5H.zip",
+    "bytes": 4610617,
+    "sha256": "03f1f1403b625b4dd60ff39109c5ffa16c8c375d0d95fc91c137c44a798ba905",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/H/TempoCert_SNN_Phase5H_Colab.ipynb",
+    "bytes": 16578,
+    "sha256": "52421ec15cc6edcfa16eddac5e2fd782c65e8a75ffd7559ab6f5b11e8fbbea20",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/I/colab_5i_9ff53762.zip",
+    "bytes": 554175,
+    "sha256": "3af9752623a38afc8f84d4d6f7ed1bd23213c8c10f80e85eb8a1a8f8bd216330",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/I/TempoCert_SNN_Phase5I.zip",
+    "bytes": 5005483,
+    "sha256": "e8338bb92ed51d97e99e3c29edf4e402e1b09fbe17973fb15c844adf9025f383",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/I/TempoCert_SNN_Phase5I_Colab.ipynb",
+    "bytes": 13715,
+    "sha256": "3cbe46a12fa7be35a9bdcf6554fb79f4fac3ed3f316d98ca886fac433566ccc0",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/J/colab_5j_c090cb79.zip",
+    "bytes": 883643,
+    "sha256": "869fd42e387469ed81845e6240b76c9af17165d8ffe98624044ba2844c1a428a",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/J/TempoCert_SNN_Phase5J.zip",
+    "bytes": 5959759,
+    "sha256": "1833bba325db1ff419b0a26ba97c6f76c665056b32f975db7ac70abc0a09bd77",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/J/TempoCert_SNN_Phase5J_Colab.ipynb",
+    "bytes": 13669,
+    "sha256": "4dc50ed22006b2979a42a9dfd3264486e9dc6df55bb18ac09280c77749521482",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/K/colab_5k_250ae656.zip",
+    "bytes": 838667,
+    "sha256": "4563a44d84b6ddf41e1ab5862843c891cc964720a50f98a6f72c6c54285b8623",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/K/TempoCert_SNN_Phase5K.zip",
+    "bytes": 6536150,
+    "sha256": "5cef54ec54ae839852b736a59314e1213d26dd03a9a21874552174a70ff7f199",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/K/TempoCert_SNN_Phase5K_Colab.ipynb",
+    "bytes": 16951,
+    "sha256": "0246bd2469a89d448d27d1b6e091d0063c3803c308014f5fe0589df80428e99e",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/L/colab_5l_71e8d5bb.zip",
+    "bytes": 233854,
+    "sha256": "bdadfc67c994886c4e351e1e84b60028f99c3e98da4b786f8ca9dc91d5564349",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/L/TempoCert_SNN_Phase5L.zip",
+    "bytes": 6675120,
+    "sha256": "3fb5e3a1d093bb80310d58511ecea4aac7a7038d162ae321dc413cdc343d7cca",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/L/TempoCert_SNN_Phase5L_Colab.ipynb",
+    "bytes": 17931,
+    "sha256": "8825c5ad1627415aaf86751d1e3a3832ec3a763b36e4efeb8af358117dcdc976",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/M/colab_5m_c2df299e.zip",
+    "bytes": 234287,
+    "sha256": "28410d97fc10cdeb7b0558bff165520a52c91f0e4901fadaf2fd6eafb6b75373",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/M/TempoCert_SNN_Phase5M.zip",
+    "bytes": 6920177,
+    "sha256": "5de804ff20a950ccd4d0bf4f2d8006c83f767888c670de58ea4a89fa8e7bcab9",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/M/TempoCert_SNN_Phase5M_Colab.ipynb",
+    "bytes": 19865,
+    "sha256": "040171d91c7685b9a88077f38480e6fd083d26e4413ae0904b86ffe749bcc3b8",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/N/colab_5n_0d19fdcf.zip",
+    "bytes": 8601180,
+    "sha256": "da6a1737b0461ade6a56422eaa66ad903f7dd8c951a79cf9dd54ae164fccee40",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/N/TempoCert_SNN_Phase5N.zip",
+    "bytes": 14941630,
+    "sha256": "26fe28de6d8fa48892d9f2896c6b08d10f8a7a90cb04aedfcb407aa8973158ca",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/N/TempoCert_SNN_Phase5N_Colab.ipynb",
+    "bytes": 19573,
+    "sha256": "9727237857722a736dad7ec41098c25e0ba911fc9cfcb2095079019e2256f843",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/O/colab_5o_98985ec1.zip",
+    "bytes": 1513668,
+    "sha256": "1c2e4e6a64670a9c4052c973373592714704ba9041350f171ced47df13bea438",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/O/TempoCert_SNN_Phase5O.zip",
+    "bytes": 8598898,
+    "sha256": "008ccb6c47a592105ef3225914c39b8a6b908a58121d6183d27ad26a53c13099",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/O/TempoCert_SNN_Phase5O_Colab.ipynb",
+    "bytes": 18964,
+    "sha256": "223fbe8b7ee18f70d6c87a694b030c1397cad547a5a139908ca345a362b6d4f7",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/P/colab_5p_44823d01.zip",
+    "bytes": 2210549,
+    "sha256": "4f4380e8a669b9e0d6537343c7f5f1c5b0b2ec677e38d7aebb0d23bcdac227b0",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/P/TempoCert_SNN_Phase5P.zip",
+    "bytes": 10042927,
+    "sha256": "3db7363cc1064f0b2fc7e8515d93b55cd4f10c7cd57526da339ca60d36f22b82",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/P/TempoCert_SNN_Phase5P_Colab.ipynb",
+    "bytes": 18616,
+    "sha256": "9429169a131782e75e8e859dab91111c0b5bba9a6dd0c4ccf9375d830e235189",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/Q/colab_5q_d0decb00.zip",
+    "bytes": 1517086,
+    "sha256": "956af87b71a6b1ad1edd4f9381f170afd640ad87eeda461d7fe72223bc6684b1",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/Q/TempoCert_SNN_Phase5Q.zip",
+    "bytes": 7950902,
+    "sha256": "6a1bb025624af480758c332d7ed0ca1c9d0f76505a0f5990a5a7010b9ae10c77",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/Q/TempoCert_SNN_Phase5Q_Colab.ipynb",
+    "bytes": 15740,
+    "sha256": "6135188f643a2a8c277620e0e37ff968b8fd46eda84c8af12dd8ba9d4ca75d6f",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/R/colab_5r_fb66a781.zip",
+    "bytes": 3052265,
+    "sha256": "652f7462b1a40e8cae1686dda443f60adb7e037a0b633d9ca4ce4518a55b1a9e",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/R/TempoCert_SNN_Phase5R.zip",
+    "bytes": 12375110,
+    "sha256": "209c211e518230feab5410d04498d20ee02a742d565bb182b69c237023dce627",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/R/TempoCert_SNN_Phase5R_Colab.ipynb",
+    "bytes": 19725,
+    "sha256": "2ddea2c486d10ad3d01c708688d3648d763c0e2146aba4833036caca245b9c07",
+    "in_prior_evidence_ledger": true
+  },
+  {
+    "path": "Phase 5/S/colab_5s_f7265665.zip",
+    "bytes": 712647,
+    "sha256": "3d20be5307dbe0116aba4d9e3f4457e4cdd30a2467ca28395c20034f069a3967",
+    "in_prior_evidence_ledger": true,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/S/TempoCert_SNN_Phase5S.zip",
+    "bytes": 9429013,
+    "sha256": "5c60965c60d0c318304461f26832c5bcfe14362d10824c2bf46d757db7cf726c",
+    "in_prior_evidence_ledger": false,
+    "zip_valid": true,
+    "crc_passed": true
+  },
+  {
+    "path": "Phase 5/S/TempoCert_SNN_Phase5S_Colab.ipynb",
+    "bytes": 18168,
+    "sha256": "82cbbd1de85473783012f6fcb15c7ec3618b047b39fb4fb4a85809bf69fc15b9",
+    "in_prior_evidence_ledger": true
+  }
+]

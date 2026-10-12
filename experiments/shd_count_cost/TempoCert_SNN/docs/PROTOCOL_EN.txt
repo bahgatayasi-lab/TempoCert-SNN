@@ -1,0 +1,13 @@
+SHD count-cut cost and validity study — frozen before new LP outcomes
+
+Use all 20 prior exposed development examples, one per class, and the frozen matched clean-continuation model. Keep nominal errors, verified attack failures and unresolved examples. This is descriptive engineering evidence, not holdout, supervised-training superiority, or the failed branching Block B.
+
+Baseline S0 is exact readout support over the uncut polynomial count envelope. S1 is exact support over that same envelope with four target-free selected final-count intervals tightened by LP-derived integer cuts. Every one of 19 rivals is aggregated, but no rival margin LP is solved. Thus S1 is a count-box verifier, not Block A's A2 coupled LP.
+
+Select four hidden neurons by descending envelope final-count uncertainty, ties by neuron index, before auxiliary outcomes. Solve min C and min -C at prefix 128; clamp exact ceil/floor to envelope endpoints. Failed, skipped or numerically infeasible solves use valid envelope endpoints. At most 160 actual LP calls, ten seconds each, shared 900-second producer ceiling. No automatic expansion. A timeout retains safe bounds and is reported; missing cases cannot be silently dropped.
+
+Replay every nominal and every supplied historical attack using exact integer arithmetic. Check each against both count intervals, original exact readout support, every auxiliary corrected dual, and full rational LP/cut feasibility. All model parameters remain fixed. Historical witnesses are replayed against this exact checkpoint; finite survival is not a proof. For witnessed failures, neither bound may exceed the witnessed margin.
+
+Report baseline/tightened per-rival and global lower bounds, interval shrinkage, auxiliary calls, LP statuses/fallbacks, construction time, nominal-correct and certified-correct counts over all 20 examples, and witnessed/unresolved outcomes. This study cannot yield more than one robust-correct example on this panel because of the known failures; do not use an impossible two-certificate target as a gate.
+
+No statistical or positive-certificate progression gate is applied to a descriptive study. Independent audit is required for reporting valid bounds. Block B and training gates remain closed regardless of margin improvement. Improvements in negative bounds are not positive certificates and are not exact SHD relaxation gaps. Common-context LP assembly is charged to setup for both methods; cumulative S1 adds cut construction, exact-dual correction and readout-support cost. Audit, installation and export are additional.

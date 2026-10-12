@@ -1,0 +1,11 @@
+{
+  "independent_replication": false,
+  "new_cases": 32,
+  "protocol_id": "count_obbt_fresh_confirmation_v1",
+  "source_and_input_sha256": {
+    "frozen_cases.json": "34374e20cf5d234ce14946b78b0cf847d0a0ed26e3d226291eb490046e9c69ec",
+    "frozen_configuration.json": "a640b7f9da810025c546789cacd3e3708ebb8e85fd437e1999e67c02e70d8e06",
+    "frozen_controls.json": "80ba1cf3b0b691864fee249983d1e728d4e8ad093773ac9479f03337b1817ee2"
+  },
+  "status": "FROZEN_FRESH_INPUTS_BEFORE_OUTCOMES"
+}

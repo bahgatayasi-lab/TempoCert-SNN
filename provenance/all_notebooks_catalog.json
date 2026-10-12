@@ -1,0 +1,440 @@
+[
+  {
+    "path": "TempoCert_SNN_Fresh_Confirmation_Colab.ipynb",
+    "sha256": "e0a76c07166b2dae161a8e1d214f1e1050e9474fd2a689ef670af2ff45190abd",
+    "bytes": 276387,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1I_Colab.ipynb",
+    "sha256": "05076d02d6a21b6937525828bbdf2f37cd0340f1b735baa586ae968f8de66c5b",
+    "bytes": 17188,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_UniformCuts_Colab.ipynb",
+    "sha256": "b056cd0b6c06edd710d11dd2fd3432fcd83bb6fa0233216f48644c42631e9365",
+    "bytes": 218703,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5P_Colab.ipynb",
+    "sha256": "2bae6fd00667bba3bd093b4e98ee4e335fcf4d1c81e28f566f78f7f698d1de51",
+    "bytes": 72075,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1B_Colab.ipynb",
+    "sha256": "6f9188c20de1ce7471721b1b22c88eb823ae1a7c95886f19744d29ecfb09d22e",
+    "bytes": 11301,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5S_Colab(1).ipynb",
+    "sha256": "82cbbd1de85473783012f6fcb15c7ec3618b047b39fb4fb4a85809bf69fc15b9",
+    "bytes": 18168,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_GuardedTraining_Colab.ipynb",
+    "sha256": "babcf487ce580238589a233df4a627ba637a6e9d23bd519f92509ad8e6d37ffd",
+    "bytes": 315896,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5D_Colab.ipynb",
+    "sha256": "1c8b15f2596e1d27127b69f47a67d5c28d096a85261eb41c7629fcbe68691bc0",
+    "bytes": 35040,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1H_Colab.ipynb",
+    "sha256": "1d7212542c9cdc33e55161dcf49ad9d08e9b201f5038e3358c4725f0983e37df",
+    "bytes": 17001,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5J_Colab.ipynb",
+    "sha256": "ed5f5d1bb25b6bcc41376b206f5266c369894471460cefbd79664d46d0272bae",
+    "bytes": 44810,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5M_Colab.ipynb",
+    "sha256": "9729eb74ca86c113382643b631e8c9ad0286a76f7ff09c2d31f80855cd010f6b",
+    "bytes": 54363,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1G_Colab.ipynb",
+    "sha256": "fb2b44a21b09049337f34cbf0653e9bebf6f1a2e7bf0a40f67a70d08fe9735cc",
+    "bytes": 17661,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5S_Colab.ipynb",
+    "sha256": "ffe69b1ee00ab7000c59ce7a250b716281ccded2fb155ee7644d63636ab251e4",
+    "bytes": 75798,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_SHDUniformReuse_Colab.ipynb",
+    "sha256": "fe3c87de10aea071568decb458dabcd612820e860bbafbb2339df93d97dc5840",
+    "bytes": 298392,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_RefreshedAttacks_Colab.ipynb",
+    "sha256": "907094b78522159d1c0b5c41d8d1d9b9e5f7c0792515850b659efa36e46a4cbc",
+    "bytes": 321686,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5O_Colab.ipynb",
+    "sha256": "be1dd6fed88cce733d41ab51c3144c45bbc3a83d6dbb52b718ae5a3e8e769e98",
+    "bytes": 59607,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_SHDSelectiveCuts_Colab.ipynb",
+    "sha256": "71481197f067e46a0dd21cdbd0999643ba843c22fd9004635d7e989ce1279568",
+    "bytes": 278311,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3L_Colab.ipynb",
+    "sha256": "9380a80f3f36f54d73b41e92e74e190a1730b4678ebf582fc66ed4f479e0c5b4",
+    "bytes": 171722,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5K_Colab.ipynb",
+    "sha256": "0ef22486f5a1dc2e30c32a7956c4c85ed2640e62a2fb13c1955074360e22f79e",
+    "bytes": 46739,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_FinalDiagnostic_Colab.ipynb",
+    "sha256": "e1a2ed9c9782d2e43a32595f1fff3f271082cb56d0d9e9615f10b7d1ee707d5b",
+    "bytes": 378824,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3B_Colab.ipynb",
+    "sha256": "0b62edf702cc5a87833904b8d5c1a495c156085a7e79813014a4c8dbfe253f95",
+    "bytes": 212631,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Internal_Generalization_Colab.ipynb",
+    "sha256": "4eb6ee4af7c91cfd7ff258cc79b29900e181d9d282e8267abc42f0362fa46030",
+    "bytes": 261115,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5F_Colab.ipynb",
+    "sha256": "b697167032bae3442799e91fad5f9da75a994c9e27566d8ac0accb2f2d1b71e8",
+    "bytes": 47372,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5B_Colab.ipynb",
+    "sha256": "85031b5406953d3bae7d24f659dbd20becd2fc668f42f8ea1d7766a6cd7c2ae6",
+    "bytes": 33589,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5E_Colab.ipynb",
+    "sha256": "8bfe8c9835daf64f16df1393defd786d482d0a8fb09bdc77806287c1991b615b",
+    "bytes": 33225,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1C_Colab.ipynb",
+    "sha256": "b979c0315b7db6d2ca65197f60d8894623b552c340835a8c5745ca48a6c59aff",
+    "bytes": 11598,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6A_Colab.ipynb",
+    "sha256": "8caa027eb7fa222da2c320e346af341c762c9a27b31eeff9a30f6815f2988123",
+    "bytes": 56566,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_SHD_CountCutCost_Colab.ipynb",
+    "sha256": "daf25980a4d4b82d10b1bfb7850beebfe75edd62e358d6c1d02760f3e07a7227",
+    "bytes": 327504,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5N_Colab(1).ipynb",
+    "sha256": "9727237857722a736dad7ec41098c25e0ba911fc9cfcb2095079019e2256f843",
+    "bytes": 19573,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_CountOBBT_Colab.ipynb",
+    "sha256": "ca96495c8a0e54175e11bdda2c716fc91470b47a9de9682fabf04839d534aea6",
+    "bytes": 230583,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase4B_Colab.ipynb",
+    "sha256": "441779cd3e4ba4b4483fd69733bb40e46692745eebf2da1c90eb1fa127643efb",
+    "bytes": 51258,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3A_Colab.ipynb",
+    "sha256": "2acefc505e4c37bbc960884508c3f4d349848d582c231bdbc2d7cf34f5c4a7a8",
+    "bytes": 250718,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_CutScaling_Colab.ipynb",
+    "sha256": "d7eb25e0ab2a23c8bf6cb8f629b85acb8a6e32b333133b1d50145f4576fb895a",
+    "bytes": 211149,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3J_Colab.ipynb",
+    "sha256": "c9a53fa81926198df85a02375f13dd0b1aad688a32e4782634e8726476686d5f",
+    "bytes": 173539,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3D_Colab.ipynb",
+    "sha256": "e751c2d27e069794b6f4b1db19a954d01492d415ee5b3962bc17dab6d1766bee",
+    "bytes": 236461,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5H_Colab.ipynb",
+    "sha256": "25a14c4a752844f3594a33f2a7d9d1077d55b12924b596c4994173b239a353f1",
+    "bytes": 53233,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5A_Colab.ipynb",
+    "sha256": "5161ba114c5bce49aa1bfc686a96c32d563d39d22ceb5a0f7099960529dc553c",
+    "bytes": 29129,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1J_Colab.ipynb",
+    "sha256": "3cb0842464cdd1d16f7d9545a0af618424e21189df4ee5cd269889c483303aeb",
+    "bytes": 56025,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3G_Colab.ipynb",
+    "sha256": "96b2e1ec159747eb34c0a1f59d30ca338a4923b49a6844e19e8acab847ede1b0",
+    "bytes": 150130,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5N_Colab.ipynb",
+    "sha256": "9a784bdfae09d99f62c49ec57181d6bdd96c341a482efe3e3522303b642c91da",
+    "bytes": 61380,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3H_Colab.ipynb",
+    "sha256": "4305127750e6a39ae0e5a384c41acf1c0aec405c344c34ec64cd05db42dd7eb7",
+    "bytes": 150751,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3K_Colab.ipynb",
+    "sha256": "76464e1010238f60070cbecead95a8cfe59eaa73f473fd2ced7c7db65ca85488",
+    "bytes": 153224,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3F_Colab.ipynb",
+    "sha256": "625845dc312ffafa303c2679504c9c15be24c0712ef9c0b37c91cc5d55398d8a",
+    "bytes": 163720,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase4_Colab.ipynb",
+    "sha256": "640c2783d9319e815127ac3576d39fbb58113c775f0acc8f132f66de0be76606",
+    "bytes": 160924,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase2A_Colab.ipynb",
+    "sha256": "606668b11c4f59cd081f62403a1647f72fe7783f15b4f13265fdd582f76848b4",
+    "bytes": 36790,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Symbolic_Comparison_Colab.ipynb",
+    "sha256": "e9e0edcd1a87db0fd67ef99b03d18cdd3220f4d6658accaa8686507aeda454c7",
+    "bytes": 290051,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1F_Colab.ipynb",
+    "sha256": "314136af971a6d63f3a6b6b19779b222101910cb9bf1f2fb97a10706396e4331",
+    "bytes": 18401,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1D_Colab.ipynb",
+    "sha256": "8af5a6f77f48530633e19bc279d5120eeadd2597f8d20691ce2e6ec5498dccfb",
+    "bytes": 16966,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase4C_Colab.ipynb",
+    "sha256": "df1f73de1f393154555c6394f46dd7ae1486c3f9456f5d6e5a637ec1e1daf05a",
+    "bytes": 50161,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_Training_Colab.ipynb",
+    "sha256": "7c05eba4bc0bfa09933e50b8d48f4e4e85bd031a840041d02595ec7ed0b43bab",
+    "bytes": 27301,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5R_Colab.ipynb",
+    "sha256": "fbb430031030f82aadb240241007489a31be61fd44b678cccf6624bc408b6284",
+    "bytes": 77043,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase2B_Colab.ipynb",
+    "sha256": "9b853a6c2b454344d9e679dda9fdb77fc1abc84368e7c90b5e2817d86026e026",
+    "bytes": 39974,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5I_Colab.ipynb",
+    "sha256": "b6642ed08e5d114180adc573365804e3e6e9093d357fda690607643c272ea37f",
+    "bytes": 45731,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3E_Colab.ipynb",
+    "sha256": "14c2b7fe3e160284b3c0d6e27fad6c653b777181b378fab051683f5d16e25d96",
+    "bytes": 157822,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5C_Colab.ipynb",
+    "sha256": "e3691f1fc87b53937827cdc18be6aa5420256910c509a347eda69d25d8cb2090",
+    "bytes": 27217,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_BlockA_Colab.ipynb",
+    "sha256": "0e488b0c37b55e33663140c4ef255c28f1ddedadd1026fc9f7f29151b7a30e91",
+    "bytes": 286374,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase2C_Colab.ipynb",
+    "sha256": "1a2abe22589de5a46a3b47ed5d46045c4d10767633c29ebe134402908d9abf1d",
+    "bytes": 49297,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1E_Colab.ipynb",
+    "sha256": "401b9b845cc1a867184bef7a697002d509abb81752bca78bf5e6e0b3f1bdfae2",
+    "bytes": 17832,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase0_Colab.ipynb",
+    "sha256": "b574387df7a2e568de319e458cd9de41030e285ec7910c9771e9ddf9e1570f72",
+    "bytes": 11133,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3C_Colab.ipynb",
+    "sha256": "ad5e1c52e910bea7f0790bb29cfcfa18a1f63f7333b6cc5109c726ddc32a4663",
+    "bytes": 226726,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_SCrown_Adaptation_Colab.ipynb",
+    "sha256": "2fab688f4c41e682748608f438428e54d5edc5b2ffcd7e5814fffdf99ee81b46",
+    "bytes": 281157,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5G_Colab.ipynb",
+    "sha256": "9aa444a4e68e659d007ad668b8e5f885e19a99f14f17801b416dc9c5fe2232b8",
+    "bytes": 51439,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5L_Colab.ipynb",
+    "sha256": "fb9f4b490feafe3937dec202696ab64009c8b8523cd15f52f5a8061f3677ccbf",
+    "bytes": 70625,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_ExactLPBenchmark_Colab.ipynb",
+    "sha256": "3b7fd1f734eb7687dd1d325051c5432b64b4a7cee83904d1688707c59402146c",
+    "bytes": 2465978,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase1A_Colab.ipynb",
+    "sha256": "47a103ec27212d2c5b1bef2e39a8cc3c64eea06f7dee454e88e31170bad95de4",
+    "bytes": 10875,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_Colab.ipynb",
+    "sha256": "793392209949c33a831582115e718918b3819fc5196c6e465d31848c60fb71dd",
+    "bytes": 24117,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase3I_Colab.ipynb",
+    "sha256": "44a61fe1bf101176066316b471656bf740acf89a2d52488546107fa3ed0fbfa0",
+    "bytes": 161074,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_RivalCoverage_Colab.ipynb",
+    "sha256": "a030618abac30906753c83deb72806949be01995d3ad8c288756cfa1de0bcd7a",
+    "bytes": 1594787,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase5Q_Colab.ipynb",
+    "sha256": "8daa803bc029cf2356ab719fb713e22c263d4758caba63b3b96c333b3a1cf708",
+    "bytes": 56637,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_Feasibility_SelfContained_Colab.ipynb",
+    "sha256": "a7ec6aabea94bce0721c39a29aa3d070d7cfec2fe6b2e9382e1129f45dfc6a86",
+    "bytes": 1491371,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_LPDiagnostics_Colab.ipynb",
+    "sha256": "408cc2d380967dd0b4f7050d2175d1ee96d85c32b52f14560c4c5581de670db6",
+    "bytes": 2297264,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_Training_SelfContained_Colab.ipynb",
+    "sha256": "b09096110cca9e1aaeafeeb75872f13d3b908f4b5426d4ae7f59d439432d652a",
+    "bytes": 1435542,
+    "duplicate_of": null
+  },
+  {
+    "path": "TempoCert_SNN_Phase6B_StructuralAnalysis_Colab.ipynb",
+    "sha256": "9dfc2552dfe9f9479875b4df804932a8e1c1d347ad5c0f22b0c62da8bbd218d8",
+    "bytes": 6084061,
+    "duplicate_of": null
+  }
+]

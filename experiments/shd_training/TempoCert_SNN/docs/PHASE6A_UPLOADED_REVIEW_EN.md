@@ -1,0 +1,5 @@
+# Review of uploaded Phase 6A run colab_6a_04a40b19
+
+The archive passed ZIP integrity and safe-path checks. The result audit was rerun independently and passed: 90 exact tiny queries, 1,422 Fraction support checks, 1,824 legal replay checks, three frozen models and 32 previously observed validation examples, with zero observed violations. All numerical outputs in 32 corresponding JSON files matched the reference after removing runtime/environment fields (including Python version and CPU count). User Colab experiment time was 1,152.6264 seconds, about 19.21 minutes; the largest synthetic capacity probe took 26.35 seconds.
+
+On the old validation subset, both transport methods certified 28/96 model/example pairs at radius one (29.17%), 4/96 at radius two (4.17%), and 0/96 at radius four. Capacity improved 179 of 288 nonzero-radius exact margins but added no certificates relative to independent-event transport. The 96 denominator consists of 32 shared examples evaluated under three models, not 96 independent examples. The results support the implementation audit and the bounded Phase 6B entry gate; they do not establish Q1 readiness or broad empirical superiority.

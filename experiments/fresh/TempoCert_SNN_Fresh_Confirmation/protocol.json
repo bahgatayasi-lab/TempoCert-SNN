@@ -1,0 +1,17 @@
+{
+  "audit_seconds": 120,
+  "combine_with_count_box": true,
+  "expected_cases": 32,
+  "exposed_cases": false,
+  "external_replication": false,
+  "input_supports": [
+    "cell_box",
+    "exact_transport_DP"
+  ],
+  "new_constructed_models": 32,
+  "new_independent_cases": 0,
+  "producer_seconds": 120,
+  "protocol_id": "fresh_confirmation_fixed_slope_affine_v1",
+  "published_code_reproduction": false,
+  "slopes_rule": "Equation8 width choice; no optimized slopes"
+}

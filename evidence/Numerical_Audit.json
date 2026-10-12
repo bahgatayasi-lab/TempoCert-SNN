@@ -1,0 +1,273 @@
+{
+  "status": "passed",
+  "evidence_files_hashed": 63,
+  "numerical_rows_checked": 28,
+  "tables_checked": 6,
+  "rows": [
+    {
+      "table": 1,
+      "row": [
+        "A0 Count support",
+        "16/64",
+        "2.285156",
+        "3.03"
+      ]
+    },
+    {
+      "table": 1,
+      "row": [
+        "A1 Coupled LP",
+        "38/64",
+        "0.983350",
+        "13.18"
+      ]
+    },
+    {
+      "table": 1,
+      "row": [
+        "A2 Integer counts",
+        "45/64",
+        "0.474129",
+        "81.41"
+      ]
+    },
+    {
+      "table": 1,
+      "row": [
+        "A3 Event partition",
+        "45/64",
+        "0.470850",
+        "109.98"
+      ]
+    },
+    {
+      "table": 1,
+      "row": [
+        "A4 Spike partition",
+        "45/64",
+        "0.465187",
+        "100.17"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Matched pilot",
+        "B0",
+        "11/32",
+        "2.258572"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Matched pilot",
+        "B1",
+        "11/32",
+        "2.258572"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Matched pilot",
+        "B2",
+        "15/32",
+        "1.346638"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Internal generalization",
+        "R0",
+        "7/32",
+        "2.481242"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Internal generalization",
+        "R1",
+        "7/32",
+        "2.481242"
+      ]
+    },
+    {
+      "table": 2,
+      "row": [
+        "Internal generalization",
+        "R2",
+        "9/32",
+        "1.729137"
+      ]
+    },
+    {
+      "table": 3,
+      "row": [
+        "R0 Coupled LP",
+        "7/32",
+        "Not searched",
+        "25/32"
+      ]
+    },
+    {
+      "table": 3,
+      "row": [
+        "R1 Continuous counts",
+        "7/32",
+        "Not searched",
+        "25/32"
+      ]
+    },
+    {
+      "table": 3,
+      "row": [
+        "R2 Integer counts",
+        "9/32",
+        "Not searched",
+        "23/32"
+      ]
+    },
+    {
+      "table": 3,
+      "row": [
+        "Matched SMT adapter",
+        "25/32",
+        "7/32",
+        "0/32"
+      ]
+    },
+    {
+      "table": 4,
+      "row": [
+        "Affine cell box",
+        "1/32",
+        "4.336175",
+        "0.509"
+      ]
+    },
+    {
+      "table": 4,
+      "row": [
+        "Affine transport",
+        "2/32",
+        "3.251718",
+        "0.517"
+      ]
+    },
+    {
+      "table": 4,
+      "row": [
+        "R0 Coupled LP",
+        "7/32",
+        "2.481242",
+        "1.062"
+      ]
+    },
+    {
+      "table": 4,
+      "row": [
+        "R1 Continuous counts",
+        "7/32",
+        "2.481242",
+        "7.710"
+      ]
+    },
+    {
+      "table": 4,
+      "row": [
+        "R2 Integer counts",
+        "9/32",
+        "1.729137",
+        "7.790"
+      ]
+    },
+    {
+      "table": 5,
+      "row": [
+        "Affine cell box",
+        "5/32",
+        "4.880218",
+        "0.259"
+      ]
+    },
+    {
+      "table": 5,
+      "row": [
+        "Affine transport",
+        "6/32",
+        "3.218251",
+        "0.261"
+      ]
+    },
+    {
+      "table": 5,
+      "row": [
+        "R0 Coupled LP",
+        "10/32",
+        "2.316698",
+        "1.117"
+      ]
+    },
+    {
+      "table": 5,
+      "row": [
+        "R1 Continuous counts",
+        "10/32",
+        "2.316698",
+        "8.517"
+      ]
+    },
+    {
+      "table": 5,
+      "row": [
+        "R2 Integer counts",
+        "13/32",
+        "1.635302",
+        "8.522"
+      ]
+    },
+    {
+      "table": 6,
+      "row": [
+        "Clean",
+        "65.625\\%",
+        "16/20",
+        "0/20",
+        "15"
+      ]
+    },
+    {
+      "table": 6,
+      "row": [
+        "Timing adversarial",
+        "63.000\\%",
+        "17/20",
+        "0/20",
+        "14"
+      ]
+    },
+    {
+      "table": 6,
+      "row": [
+        "Certificate aware",
+        "65.250\\%",
+        "16/20",
+        "0/20",
+        "15"
+      ]
+    }
+  ],
+  "abstract_words": 211,
+  "highlight_lengths": [
+    81,
+    75,
+    80,
+    82,
+    81
+  ],
+  "new_experiments": false,
+  "scope": "File integrity and table consistency only; saved scientific audits are not a new independent review."
+}

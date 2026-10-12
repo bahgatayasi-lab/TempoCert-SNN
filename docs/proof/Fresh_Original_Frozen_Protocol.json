@@ -1,0 +1,68 @@
+{
+  "affine_audit_parent_seconds": 125,
+  "affine_parent_seconds": 125,
+  "affine_producer_seconds": 120,
+  "arms": [
+    "R0",
+    "R1",
+    "R2",
+    "affine_cell_box",
+    "affine_transport"
+  ],
+  "betas": [
+    0.5,
+    1.0
+  ],
+  "classes": 3,
+  "controls_parent_seconds": 120,
+  "epsilons": [
+    1,
+    2
+  ],
+  "events": 4,
+  "expected_cases": 32,
+  "experiment_executed": false,
+  "external_replication": false,
+  "failure_policy": "Stop outcome reporting on invalid bounds or oracle disagreement; preserve artifacts",
+  "generator": "Original SHA256 rejection-sampling construction with new seeds; no model or trajectory filtering",
+  "hidden": 4,
+  "horizons": [
+    7,
+    11
+  ],
+  "invalid_bound_tolerance": 0,
+  "lines": 2,
+  "lp_audit_parent_seconds": 120,
+  "lp_max_calls": 704,
+  "lp_parent_seconds": 185,
+  "lp_producer_seconds": 180,
+  "lp_seconds": 2,
+  "minimum_R2_vs_R1_additional_certificates": 2,
+  "minimum_R2_vs_R1_gap_reduction": 0.1,
+  "minimum_lp_completion": 0.9,
+  "notebook_preparation_complete": false,
+  "official_test": false,
+  "optimized_scrown": false,
+  "positive_policy": "One passed confirmation permits only a fresh-model utility claim within these factors; no population, trained-network or Q1-readiness claim",
+  "protocol_id": "count_obbt_fresh_confirmation_v1",
+  "purpose": "One fresh constructed-model confirmation of the restricted count-rounding mechanism",
+  "repeat_policy": "Exactly one outcome-bearing study; no seed replacement or parameter tuning after outcomes. Technical setup repairs must be disclosed and retain unchanged cases.",
+  "require_full_exact_coverage": true,
+  "scaling": false,
+  "seeds": [
+    91411,
+    91433
+  ],
+  "selection": "Same ceil(T/2) and T prefixes, all hidden neurons",
+  "signed_weights": [
+    false,
+    true
+  ],
+  "source_code_preparation_complete": false,
+  "status": "FROZEN_NOT_EXECUTED",
+  "target": "Exact nominal winner, lowest class index on ties",
+  "timeout_policy": "Retain all cases in denominator 32; classify incomplete run as inconclusive",
+  "training": false,
+  "utility_failure_policy": "Report the failed confirmation and retain previous evidence; do not resample or tune cases",
+  "workflow_parent_ceiling_seconds": 675
+}

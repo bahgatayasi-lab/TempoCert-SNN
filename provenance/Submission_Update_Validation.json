@@ -1,0 +1,29 @@
+{
+  "compiler": "pdfLaTeX / elsarticle 3.5",
+  "compiled_pages": 32,
+  "compile_errors": 0,
+  "undefined_citations_or_references": 0,
+  "overfull_boxes": 0,
+  "visual_review": "All 32 pages inspected in rendered contact sheets; author block, optimized comparison table, declarations and claim matrix checked.",
+  "scientific_validation": {
+    "status": "passed",
+    "table_rows": 34,
+    "original_evidence_hashes": 63,
+    "figures": 5,
+    "figure_source_summaries": 5,
+    "bibliographic_entries": 27,
+    "scholarly_works_including_preprints": 26,
+    "code_repositories": 1,
+    "all_entries_cited": true,
+    "historical_training_arms_crosschecked": 3,
+    "historical_checkpoint_count": 3,
+    "new_training": false,
+    "new_comparator_replay": true,
+    "new_independent_models_in_update": 0,
+    "validation_scope": "Archive integrity and manuscript/figure/source consistency; not an independent mathematical or implementation proof."
+  },
+  "additional_numerical_rows_checked_against_summary": 6,
+  "upstream_checks": "Two unmodified forward-component checks at pinned author-code commit; not full S-CROWN.",
+  "notebook_source_and_manifest_check": "passed",
+  "pending": "Funding, CRediT role allocation, reuse license; full unchanged published-verifier comparison and scaling remain limitations."
+}

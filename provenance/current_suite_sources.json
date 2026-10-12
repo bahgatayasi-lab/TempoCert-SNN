@@ -1,0 +1,70 @@
+[
+  {
+    "suite": "block_a",
+    "source_archive": "New Block A/A2/TempoCert_SNN_BlockA_Source_Results.zip",
+    "source_archive_sha256": "3f7a2029f8585dae460e30671899e822f893fe3f08524607044c7bb71147030b",
+    "extracted_source_archive_sha256": "3f7a2029f8585dae460e30671899e822f893fe3f08524607044c7bb71147030b",
+    "original_notebook_sha256": "20dc5192cf6b21de5964e32115e3d9bcb05ea1074c23ff521de63de0b8193c70",
+    "public_notebook_sha256": "896e0589198951c1c964582ddc3368d3ae88245f072fc32dfd0d6f744b71d6bc",
+    "original_result": "New Block A/A2/colab_block_a_43882ade.zip",
+    "result_sha256": "99791232a265eb23ce61273790326ceed159c68b653eba63b59f32c258e40bc2"
+  },
+  {
+    "suite": "shd_count_cost",
+    "source_archive": "New Block A/A2/TempoCert_SNN_SHD_CountCutCost_Source_Results.zip",
+    "source_archive_sha256": "4b893aa5b632cdfd46de0fca030df3647552059274fee5afeecc69f42bd5282d",
+    "extracted_source_archive_sha256": "4b893aa5b632cdfd46de0fca030df3647552059274fee5afeecc69f42bd5282d",
+    "original_notebook_sha256": "76b43884fb440531f6bed35bccf2a3bb74c895850fd2e617f23577c734753772",
+    "public_notebook_sha256": "3911a399e16424106ebd215a787603a739da0357f050ffe150dfe3dc0e136e19",
+    "original_result": "New Block A/A2/colab_shd_count_cut_cost_e2d3cfbe.zip",
+    "result_sha256": "865ddee754dfcfd9b4a458724670ccc45ae0826bb83ff683f045afc9a473f434"
+  },
+  {
+    "suite": "matched_pilot",
+    "source_archive": "New Block A/A6 -OBBT/TempoCert_SNN_CountOBBT_Package.zip",
+    "source_archive_sha256": "de39bc437a99409927c8b0c662ab9f53614fa588dbe747cbce442e82849082e7",
+    "extracted_source_archive_sha256": "de39bc437a99409927c8b0c662ab9f53614fa588dbe747cbce442e82849082e7",
+    "original_notebook_sha256": "1b7463908ae465e362df0af6f4f495b6c45b9acfabe72d9d5ca6c47cc06e1682",
+    "public_notebook_sha256": "e47561bbfa6e2f87ab4bf7d3d047df08b3dce8080d74520272330aa8c97bf603",
+    "original_result": "New Block A/A6 -OBBT/colab_count_obbt_results.zip",
+    "result_sha256": "0b3fc09e46f902ee302505faefbc586debcfca56542a0bb4767e221c0c8805a4"
+  },
+  {
+    "suite": "internal",
+    "source_archive": "New Block A/A9- Internal Genralizartion Results/TempoCert_SNN_Internal_Generalization_Package.zip",
+    "source_archive_sha256": "34487ece3743ec551346ec11154b474a449481a3be8e825247a496731b010fc0",
+    "extracted_source_archive_sha256": "34487ece3743ec551346ec11154b474a449481a3be8e825247a496731b010fc0",
+    "original_notebook_sha256": "e0baa8d2062ec836b4141a1831b71cc7951f5d61dc0d989c661bc96d14de4a41",
+    "public_notebook_sha256": "1edd57928cd32e197e5386face0ba41c9fee2dd22f492d5945c52ede857e5eb8",
+    "original_result": "New Block A/A9- Internal Genralizartion Results/colab_internal_generalization_results.zip",
+    "result_sha256": "71ac801b730395a8601d853b51224164bbbb6964f083e81083dd8d80f978b7c9"
+  },
+  {
+    "suite": "symbolic",
+    "source_archive": "New Block A/A11- Symbolic Comparision/TempoCert_SNN_Symbolic_Comparison_Package.zip",
+    "source_archive_sha256": "61f8605e607b051033ba4f2e107e7199b074af4f64f5ec6bb1143d681a831c45",
+    "extracted_source_archive_sha256": "0f95a2d446d96c3a289760ec1784a87120bbe682a28454d7bd5e62c3c9d91daf",
+    "original_notebook_sha256": "db7786acf594f5d76b0c38149ddeedd520fdc274cfebe2b4cbe4584c8ec5b9ba",
+    "public_notebook_sha256": "535ec75c8d3eb26e788f5f3f256575636c41e9ae3b117b04c20e5c9308e1d108",
+    "original_result": "New Block A/A11- Symbolic Comparision/TempoCert_SNN_Symbolic_Comparison_Results.zip",
+    "result_sha256": "bdab47770cd46cdfbadc77bf5aa5ca60dd6967d879962560baf4e37434a23347"
+  },
+  {
+    "suite": "affine",
+    "source_archive": "New Block A/A13 - \u0640S-CROWN Adaptation/TempoCert_SNN_SCrown_Adaptation_Package.zip",
+    "source_archive_sha256": "9466ccd0a8dc84af896dd1b150b3a58778b2ee2b26f42009265a13bf758e448b",
+    "extracted_source_archive_sha256": "a50abc4d7ef5f0bb9d996881100da27a8bda4231cf7e1978f39eccdfd4e217e9",
+    "original_notebook_sha256": "36f0d4c7688a297c5f903394dc4f4198fdf18a77825b8fa3e2f6f26f6b77e75d",
+    "public_notebook_sha256": "da04c372bd59567fdf484f65215619f19c9fd74f73ecba020ec99bcee0b8f501",
+    "original_result": "New Block A/A13 - \u0640S-CROWN Adaptation/TempoCert_SNN_SCrown_Adaptation_Results.zip",
+    "result_sha256": "09ee59c21483281b9531c485c9b6249b87d770e27ac43206449f092428522734"
+  },
+  {
+    "suite": "fresh",
+    "source_archive_sha256": "c8b52751d130bd50029793d71bc34c08b6044c75aebab1f96da60ce86c4d563e",
+    "original_notebook_sha256": "ef81b27f24aceb161632ae58ca40bff37bf42c137f676ad053c527224306c68f",
+    "public_notebook_sha256": "c9721f300047798041fc30f95b9feb0122397c43c7527b94a82b150cbad54d03",
+    "result_sha256": "f8e0ec860a78c809400c563e817ea94f73a587611807d7ef557932ddccd8a826",
+    "result_origin": "User-uploaded Colab results; not local execution"
+  }
+]

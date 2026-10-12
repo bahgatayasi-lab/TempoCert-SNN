@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-12",
+  "archive": "All_phases_detl(1).zip",
+  "archive_sha256": "8f6b10af02183d56fe5e6e355a95847cc6f4318d9533a8c934ac27b6bf68b1e7",
+  "file_entries": 197,
+  "result_archives": 59,
+  "results_matching_previous_ledger": 59,
+  "all_nested_zips_valid": true,
+  "new_result_archives": [],
+  "interpretation": "No new Colab result archive in this attachment relative to the prior evidence ledger. Project archives and notes were inventoried, not counted as experiments."
+}

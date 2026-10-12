@@ -1,0 +1,2 @@
+# For the two native upstream forward-component checks only.
+torch==2.11.0

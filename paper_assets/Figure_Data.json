@@ -1,0 +1,257 @@
+{
+  "source_archive": "Supporting_Evidence.zip",
+  "source_sha256": {
+    "BlockA_Uploaded_Summary.json": "0646db58195c2122472ef5269926d4fd26f53ee3758cf27a109a673fe161b43b",
+    "Matched_Pilot_Colab_summary.json": "27baa3519b3ba4611d91385df069135f015a5c31e6d81031d8c1466758ae1d9b",
+    "Internal_Generalization_Summary.json": "6ddbbd21b857cfc9f14d1b53f3a3862db55048a5e9575b0b60028ad5cf4bb9f8",
+    "Fresh_Colab_confirmation_summary.json": "116a5563da386499cfffbc3134c49652e30adeaa709314304f224da4057163ac",
+    "SHD_Training_Summary.json": "dc7e324521fee45889adc9b9184e417195d4d3108cad52328ac02deaa53f8bd8"
+  },
+  "block": {
+    "expected": 64,
+    "recorded": 64,
+    "exact_completed": 64,
+    "all_requested_solves_successful": 56,
+    "completion_rate": 0.875,
+    "exact_strictly_robust": 57,
+    "methods": {
+      "A0": {
+        "certificates": 16,
+        "mean_true_gap": 2.28515625,
+        "mean_verification_seconds": 0.003030554515623951,
+        "false_positives": 0,
+        "improved_over_A2": 0
+      },
+      "A1": {
+        "certificates": 38,
+        "mean_true_gap": 0.9833504027466842,
+        "mean_verification_seconds": 0.01317771359374964,
+        "false_positives": 0,
+        "improved_over_A2": 0
+      },
+      "A2": {
+        "certificates": 45,
+        "mean_true_gap": 0.47412911015115955,
+        "mean_verification_seconds": 0.08141198453125043,
+        "false_positives": 0,
+        "improved_over_A2": 0
+      },
+      "A3": {
+        "certificates": 45,
+        "mean_true_gap": 0.4708497650906334,
+        "mean_verification_seconds": 0.1099784876249994,
+        "false_positives": 0,
+        "improved_over_A2": 7
+      },
+      "A4": {
+        "certificates": 45,
+        "mean_true_gap": 0.4651865113282812,
+        "mean_verification_seconds": 0.10016526501562417,
+        "false_positives": 0,
+        "improved_over_A2": 8
+      }
+    }
+  },
+  "pilot": {
+    "status": "complete",
+    "expected_cases": 32,
+    "recorded_cases": 32,
+    "exact_completed": 32,
+    "all_requested_solves_successful": 32,
+    "completion_rate": 1.0,
+    "methods": {
+      "B0": {
+        "certificates": 11,
+        "mean_true_gap": 2.258571898613065,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.03281665959376312
+      },
+      "B1": {
+        "certificates": 11,
+        "mean_true_gap": 2.258571898613065,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.24159457446879884
+      },
+      "B2": {
+        "certificates": 15,
+        "mean_true_gap": 1.3466376170614358,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.23911324181256077
+      }
+    },
+    "B2_vs_B1_gap_reduction": 0.40376588503187627,
+    "B2_vs_B1_additional_certificates": 4,
+    "B2_improved_over_B1": 32,
+    "B1_improved_over_B0": 3,
+    "decision": "PROVISIONAL_UTILITY_SCREEN_PASS_PENDING_AUDIT",
+    "audit_required": true,
+    "training_performed": false,
+    "independent_replication": false,
+    "publication_ready": false,
+    "timing_note": "B1/B2 standalone costs each include shared setup, B0 root lower-bound fallback work, and the same auxiliary stage. Actual run computes the shared stage once. Oracle and audit are separate; tiny-instance timings are hardware-sensitive."
+  },
+  "internal": {
+    "status": "complete",
+    "expected_cases": 32,
+    "recorded_cases": 32,
+    "exact_completed": 32,
+    "exact_strictly_robust": 25,
+    "all_requested_solves_successful": 32,
+    "completion_rate": 1.0,
+    "methods": {
+      "R0": {
+        "certificates": 7,
+        "mean_true_gap": 2.481242462240676,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.012748917656836056
+      },
+      "R1": {
+        "certificates": 7,
+        "mean_true_gap": 2.481242462240676,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.09668985999996949
+      },
+      "R2": {
+        "certificates": 9,
+        "mean_true_gap": 1.7291371476657145,
+        "false_positives": 0,
+        "mean_standalone_seconds": 0.09649368271925596
+      }
+    },
+    "R2_vs_R1_gap_reduction": 0.3031164128538151,
+    "R2_vs_R1_additional_certificates": 2,
+    "R2_improved_over_R1": 30,
+    "R1_improved_over_R0": 5,
+    "decision": "PROVISIONAL_UTILITY_SCREEN_PASS_PENDING_AUDIT",
+    "audit_required": true,
+    "training_performed": false,
+    "independent_replication": false,
+    "publication_ready": false,
+    "timing_note": "R1/R2 standalone costs each include shared setup, R0 root lower-bound fallback work, and the same auxiliary stage. Actual run computes the shared stage once. Oracle and audit are separate; tiny-instance timings are hardware-sensitive."
+  },
+  "fresh": {
+    "status": "FRESH_CONFIRMATION_UTILITY_PASS",
+    "stages_passed": true,
+    "expected_cases": 32,
+    "new_constructed_models": 32,
+    "external_replication": false,
+    "training": false,
+    "publication_ready": false,
+    "parameter_tuning": false,
+    "workflow_parent_seconds": 136.97491743299997,
+    "full_exact_coverage": true,
+    "validity_checks_passed": true,
+    "utility_screen_passed": true,
+    "exact_robust": 27,
+    "methods": {
+      "box": {
+        "certificates": 5,
+        "mean_true_gap": 4.880218318077126,
+        "total_standalone_seconds": 0.2594137239996144,
+        "invalid_bounds": 0
+      },
+      "transport": {
+        "certificates": 6,
+        "mean_true_gap": 3.2182510363060497,
+        "total_standalone_seconds": 0.26064260899988767,
+        "invalid_bounds": 0
+      },
+      "R0": {
+        "certificates": 10,
+        "mean_true_gap": 2.316697963208897,
+        "total_standalone_seconds": 1.1165545300003714
+      },
+      "R1": {
+        "certificates": 10,
+        "mean_true_gap": 2.316697963208897,
+        "total_standalone_seconds": 8.516628623000997
+      },
+      "R2": {
+        "certificates": 13,
+        "mean_true_gap": 1.63530231549451,
+        "total_standalone_seconds": 8.522446642001114
+      }
+    },
+    "R2_vs_R1_gap_reduction": 0.2941236443142438,
+    "R2_vs_R1_additional_certificates": 3,
+    "lp_completion_rate": 1.0,
+    "lp_calls": 704,
+    "lp_fallbacks": 0,
+    "exact_schedules": 4353,
+    "controls_schedules": 218,
+    "invalid_bounds": 0
+  },
+  "shd_arms": {
+    "clean_continuation": {
+      "training_complete": true,
+      "status": "evaluation_complete",
+      "accuracy": 0.65625,
+      "validation_n": 800,
+      "predicted_classes": 20,
+      "panel_n": 20,
+      "panel_clean_correct": 16,
+      "capacity_completion": 1.0,
+      "certified_epsilon0": 16,
+      "certified_epsilon1": 0,
+      "attack_completed": true,
+      "attack_counterexamples": 15,
+      "attack_surviving_correct": 1,
+      "training_seconds": 32.419396533,
+      "verification_wall_seconds": 151.05141257799892,
+      "model_sha256": "5a7ab971cb3217386324810444fcd68902e2aafc2cbce236b8e5a0f947b38bae"
+    },
+    "timing_adversarial": {
+      "training_complete": true,
+      "status": "evaluation_complete",
+      "accuracy": 0.63,
+      "validation_n": 800,
+      "predicted_classes": 20,
+      "panel_n": 20,
+      "panel_clean_correct": 17,
+      "capacity_completion": 1.0,
+      "certified_epsilon0": 17,
+      "certified_epsilon1": 0,
+      "attack_completed": true,
+      "attack_counterexamples": 14,
+      "attack_surviving_correct": 3,
+      "training_seconds": 448.125689053,
+      "verification_wall_seconds": 158.27901918900147,
+      "model_sha256": "170e8457becece5da39b698e71783642493bd154b75e1d02b2440efd856b4fd5"
+    },
+    "certificate_aware": {
+      "training_complete": true,
+      "status": "evaluation_complete",
+      "accuracy": 0.6525,
+      "validation_n": 800,
+      "predicted_classes": 20,
+      "panel_n": 20,
+      "panel_clean_correct": 16,
+      "capacity_completion": 1.0,
+      "certified_epsilon0": 16,
+      "certified_epsilon1": 0,
+      "attack_completed": true,
+      "attack_counterexamples": 15,
+      "attack_surviving_correct": 1,
+      "training_seconds": 393.8801250560001,
+      "verification_wall_seconds": 148.7327855429994,
+      "model_sha256": "cad8bed518dc91cf681ac39f6f176e72a3630303bed3b2a32d35d645eace898d"
+    }
+  },
+  "new_experiments": false,
+  "schematic": {
+    "horizon": 6,
+    "original": [
+      1,
+      3
+    ],
+    "legal": [
+      0,
+      2
+    ],
+    "illegal_collision": [
+      2,
+      2
+    ],
+    "epsilon": 1
+  }
+}

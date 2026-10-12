@@ -1,0 +1,11 @@
+# Strengthened matched affine comparison
+
+The published author repository is https://github.com/liangling76/certify_snn, pinned to commit `26fc1a8297bf5a06c89a379964cb9797968d48f0` for the compatibility check. The unmodified forward components use strict firing (`>`) and multiplicative reset to zero. TempoCert uses inclusive firing (`>=`) and delayed subtraction. A threshold-equality check and an exact-representable two-step witness demonstrate different outputs. See `provenance/Upstream_Semantics_Audit.json`. These two component checks are not a full published verifier benchmark.
+
+The new matched extension retains the model and threat domain, initializes at the original fixed affine envelopes and performs a single coordinate sweep over valid lower/upper envelope mixtures on {0, 1/2, 1}. Selection uses only the exact affine transport bound; exhaustive outcomes are reserved for audit. The original frozen cohort is already exposed. The protocol and source were frozen before the first optimizer measurement. There are zero new independent models.
+
+On the 32 models, fixed transport certifies 6, slope-searched transport certifies 10, and R2 certifies 13. Mean exact gaps are 3.218251, 2.412378 and 1.635302. All 4,536 candidate evaluations finish, and the selected forms pass exhaustive audit over 4,353 legal schedules. The recorded same-workflow local method times are 0.140967, 5.167054 and 3.256211 seconds, respectively; audits and exhaustive truth are excluded. The baseline improvement narrows the certificate-count difference from seven to three.
+
+This addresses fixed-slope sensitivity. It does not establish global optimality, reproduce full S-CROWN training/certification, or support a superiority claim over the complete published implementation. The exact upstream software was not redistributed; the public download script pins two source hashes.
+
+Run `notebooks/TempoCert_SNN_Optimized_Affine_Colab.ipynb` in Colab. Locally, run `python experiments/optimized_affine/run_comparison.py --output runs/optimized_affine`. For the upstream checks, install CPU PyTorch 2.11.0 and run `python scripts/check_upstream_semantics.py --output runs/upstream_semantics`. The first requires NumPy/SciPy; the second downloads pinned public author code and requires PyTorch.

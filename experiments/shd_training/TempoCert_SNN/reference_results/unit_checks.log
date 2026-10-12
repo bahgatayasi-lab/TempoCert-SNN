@@ -1,0 +1,27 @@
+test_fixed_context_lp_gradient_by_finite_difference (test_corrective_training.CorrectiveTests.test_fixed_context_lp_gradient_by_finite_difference) ... /workspace/scratch/1321b8505bce/TempoCert_SNN_Phase6B_Training/scripts/multiclass_lp.py:95: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  p=assemble(tm,ctx,target,competitor);bounds=p['bounds'];res=linprog(p['c'],A_ub=p['Aub'],b_ub=p['bub'],A_eq=p['Aeq'],b_eq=p['beq'],bounds=bounds,method=solver,options={'primal_feasibility_tolerance':tolerance,'dual_feasibility_tolerance':tolerance,'time_limit':time_limit,'threads':1})
+ok
+test_invalid_lp_competitor_and_trust_box (test_corrective_training.CorrectiveTests.test_invalid_lp_competitor_and_trust_box) ... ok
+test_projection_against_exhaustive_matching (test_corrective_training.CorrectiveTests.test_projection_against_exhaustive_matching) ... ok
+test_training_attack_is_legal_and_retains_nominal_candidate (test_corrective_training.CorrectiveTests.test_training_attack_is_legal_and_retains_nominal_candidate) ... ok
+test_twenty_class_lp_relaxation_and_competitor (test_corrective_training.CorrectiveTests.test_twenty_class_lp_relaxation_and_competitor) ... ok
+test_dense_forward_and_multiclass_gradients (test_phase6b.Phase6BTests.test_dense_forward_and_multiclass_gradients) ... ok
+test_linear_multiclass_exact_matching (test_phase6b.Phase6BTests.test_linear_multiclass_exact_matching) ... ok
+test_multiclass_integer_oracle_against_fraction (test_phase6b.Phase6BTests.test_multiclass_integer_oracle_against_fraction) ... ok
+test_preprocessing_preserves_variable_occupancy (test_phase6b.Phase6BTests.test_preprocessing_preserves_variable_occupancy) ... ok
+test_splits_are_fixed_disjoint_all_class (test_phase6b.Phase6BTests.test_splits_are_fixed_disjoint_all_class) ... ok
+test_ties_thresholds_and_invalid_inputs (test_phase6b.Phase6BTests.test_ties_thresholds_and_invalid_inputs) ... ok
+test_twenty_class_bound_enclosures (test_phase6b.Phase6BTests.test_twenty_class_bound_enclosures) ... ok
+test_beyond_old_event_cap_and_resource_refusal (test_polynomial_transport.PolynomialTests.test_beyond_old_event_cap_and_resource_refusal) ... ok
+test_capacity_improves_independent_event_extrema (test_polynomial_transport.PolynomialTests.test_capacity_improves_independent_event_extrema) ... ok
+test_exact_real_and_float64_threshold_semantics (test_polynomial_transport.PolynomialTests.test_exact_real_and_float64_threshold_semantics) ... ok
+test_filtered_profiles_rational (test_polynomial_transport.PolynomialTests.test_filtered_profiles_rational) ... ok
+test_invalid_request_and_overflow (test_polynomial_transport.PolynomialTests.test_invalid_request_and_overflow) ... ok
+test_random_rational_enclosure (test_polynomial_transport.PolynomialTests.test_random_rational_enclosure) ... ok
+test_signed_support_against_legal_assignments (test_polynomial_transport.PolynomialTests.test_signed_support_against_legal_assignments) ... ok
+test_threshold_equality_and_empty_stream (test_polynomial_transport.PolynomialTests.test_threshold_equality_and_empty_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.684s
+
+OK

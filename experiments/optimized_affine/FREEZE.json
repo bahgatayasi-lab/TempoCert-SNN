@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-10-12T08:55:25.269221+00:00",
+  "source_manifest_sha256": "dee2b3cb3ddcc255b06d2eda8b7b921ede228d5104a28f72b05a80b33885632a",
+  "protocol_sha256": "e9fc18525d91fac5952d56a0b2e87ebee32b9eb043a1d040d7985d0048c99394",
+  "outcomes_not_yet_executed": true,
+  "cohort_previously_exposed": true,
+  "new_independent_models": 0
+}

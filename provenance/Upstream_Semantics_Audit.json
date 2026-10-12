@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "upstream_commit": "26fc1a8297bf5a06c89a379964cb9797968d48f0",
+  "upstream_repository": "https://github.com/liangling76/certify_snn",
+  "source_sha256": {
+    "snn_fire.py": "7e03561d23d457c774e9af8c0a28ba2bb87395aaf7b00973080e2f9d7e665a6b",
+    "snn_bound_layers.py": "e5704f74767b46543d7e4dae6a52d9945440972c0c36259ffc6b4ca6701a6747"
+  },
+  "torch": "2.11.0+cpu",
+  "unmodified_components": [
+    "FireFunc.forward",
+    "BoundMemUpdate.forward"
+  ],
+  "upstream_threshold_equality_spike": 0.0,
+  "tempocert_threshold_equality_spike": 1,
+  "reset_witness_inputs": [
+    0.375,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "upstream_spikes": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "tempocert_spikes": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "upstream_membranes": [
+    0.375,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tempocert_membranes": [
+    0.375,
+    0.15625,
+    0.0390625,
+    0.009765625,
+    0.00244140625,
+    0.0006103515625,
+    0.000152587890625,
+    3.814697265625e-05,
+    9.5367431640625e-06,
+    2.384185791015625e-06
+  ],
+  "full_SCROWN_certification_run": false,
+  "upstream_backsubstitution_requires_cuda": true,
+  "conclusion": "The native upstream model differs in threshold equality and reset recurrence. Its certificates cannot be substituted for those of the frozen TempoCert model without a verified adaptation."
+}

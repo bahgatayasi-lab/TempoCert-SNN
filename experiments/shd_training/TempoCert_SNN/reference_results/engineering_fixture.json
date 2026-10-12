@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "scope": "Synthetic engineering fixture only: 60 examples, 20 classes, T=4, H=3, two continuation epochs.",
+  "training_status": [
+    {
+      "arm": "clean_continuation",
+      "complete": true,
+      "reason": null,
+      "completed_epochs": 2,
+      "updates": 8,
+      "lp_updates": 0,
+      "seconds": 0.01673151599970879,
+      "clean_examples_seen": 80,
+      "adversarial_examples_seen": 0,
+      "certificate_gradient_examples": 0,
+      "calibration_lp_examples": 0,
+      "initial_model_sha256": "d6c415cd594c80932399b4955fc20946207d3a77b04cfe28545d3f6cbcb4547f",
+      "final_model_sha256": "ed02379151886f1b39b617d35c533debe26c8c89ca64fe7e7636b66a94f7bba1"
+    },
+    {
+      "arm": "timing_adversarial",
+      "complete": true,
+      "reason": null,
+      "completed_epochs": 2,
+      "updates": 8,
+      "lp_updates": 0,
+      "seconds": 0.058174311998300254,
+      "clean_examples_seen": 80,
+      "adversarial_examples_seen": 32,
+      "certificate_gradient_examples": 0,
+      "calibration_lp_examples": 0,
+      "initial_model_sha256": "d6c415cd594c80932399b4955fc20946207d3a77b04cfe28545d3f6cbcb4547f",
+      "final_model_sha256": "0c0825ba76a725ecef220ba2b92bbd790f2a5cfd9330787e1514184f0cd9158f"
+    },
+    {
+      "arm": "certificate_aware",
+      "complete": true,
+      "reason": null,
+      "completed_epochs": 2,
+      "updates": 8,
+      "lp_updates": 4,
+      "seconds": 0.05438588900142349,
+      "clean_examples_seen": 80,
+      "adversarial_examples_seen": 0,
+      "certificate_gradient_examples": 4,
+      "calibration_lp_examples": 1,
+      "initial_model_sha256": "d6c415cd594c80932399b4955fc20946207d3a77b04cfe28545d3f6cbcb4547f",
+      "final_model_sha256": "9a26ded3e908464575ae65e1c26ebd3537c1fc2677b6aa0a2f4ea51abf90345f"
+    }
+  ],
+  "audit": {
+    "status": "passed",
+    "validation_exact_queries": 60,
+    "attack_exact_replays": 18,
+    "independent_fraction_witnesses": 0,
+    "independent_fraction_nominal": 6,
+    "complete_capacity_calls": 120,
+    "all_arms_retained": true,
+    "training_validation_disjoint": true,
+    "official_test_evaluated": false,
+    "limitations": "Finite audit; no universal floating-point deployment guarantee, significance or publication-readiness claim."
+  },
+  "full_shd_comparison_run": false
+}

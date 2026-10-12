@@ -1,0 +1,10 @@
+{
+  "scope": "Already exposed development row 0, no parameter update",
+  "frozen_model_sha256": "1faa9df2358121286f7c0665966e15e3a9f532508047cb288b7c75d574c1cc3e",
+  "dual_simplex": "30-second time limit reached",
+  "interior_point_seconds": 3.40450784299901,
+  "interior_point_lp_margin": -83.32056570358714,
+  "hidden_weight_gradient_norm": 108.16175836260238,
+  "lp_variables": 19440,
+  "interpretation": "Engineering choice of solver; not a training outcome or universal runtime estimate"
+}

@@ -1,0 +1,51 @@
+{
+  "phase": "6B corrective training",
+  "revision": 1,
+  "arms": [
+    "clean_continuation",
+    "timing_adversarial",
+    "certificate_aware"
+  ],
+  "epochs": 5,
+  "batch_size": 128,
+  "shuffle_seed": 67001,
+  "attack_seed": 67003,
+  "certificate_selection_seed": 67007,
+  "epsilon": 1,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "hidden_max_step": 0.004,
+  "training_seconds_per_arm": 1200,
+  "attack_batch_size": 32,
+  "attack_steps": 1,
+  "attack_restarts": 2,
+  "adversarial_weight": 0.5,
+  "certificate_every_updates": 4,
+  "certificate_gradient_ratio": 1.0,
+  "certificate_scale_max": 10.0,
+  "lp_trust_radius": 0.005,
+  "lp_solver": "highs-ipm",
+  "lp_tolerance": 1e-08,
+  "lp_time_limit": 30.0,
+  "evaluation_radii": [
+    0,
+    1
+  ],
+  "verification_seconds_per_arm": 900,
+  "worker_seconds": 60,
+  "worker_memory_mib": 2048,
+  "evaluation_attack_restarts": 6,
+  "evaluation_attack_steps": 8,
+  "evaluation_attack_seconds_per_arm": 180,
+  "guard": 1e-09,
+  "gates": {
+    "minimum_accuracy": 0.57,
+    "clean_drop_tolerance": 0.05,
+    "minimum_predicted_classes": 10,
+    "minimum_epsilon1_certified_correct": 2,
+    "minimum_capacity_completion": 0.95,
+    "minimum_attack_surviving_correct": 8
+  },
+  "scope": "One paired corrective development comparison from a shared frozen clean checkpoint; three continuations including an extra-training control. No official-test access, validation checkpoint selection, automatic sweep or general superiority claim."
+}

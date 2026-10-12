@@ -1,0 +1,74 @@
+TempoCert-SNN — Frozen Internal Generalization Protocol v1
+Date: 11 October 2026
+Status: inputs/configuration frozen; no new verification outcomes computed.
+Ownership: the same assistant; INTERNAL validation, not independent replication.
+This protocol replaces the external-ownership wait for internal work only. It does
+not change the external-review request or claim an external reviewer has approved it.
+
+Question
+Does integer prefix-count rounding retain useful benefit when horizon, leak and
+jitter factors change from the matched pilot, under a fixed new case generator?
+
+Locked cases
+32 cases: T={7,11}, beta={0.5,1.0}, epsilon={1,2}, signed/nonnegative weights,
+seeds={91283,91309}; H=4, two lines, four unit events and three classes.
+Weights/biases/readouts use the documented dyadic grids. Targets are exact nominal
+winners, with smallest-index tie breaking. They are not supervised labels.
+No outcomes, nominal targets or exact margins are computed during case generation.
+
+The supplied generator uses SHA-256 counter draws with rejection sampling for
+integer ranges and Fisher-Yates shuffling for input cells. It does not import the
+old NumPy RNG generator. This reduces one shared code path; it does not establish
+research independence or cryptographic randomness. Each case has its own key,
+so draws do not depend on iteration order or a preceding case. The exact frozen
+JSON case list, not a regenerated favorable sample, governs the experiment.
+
+Arms and costs
+R0: base coupled LP; R1: continuous count cuts; R2: integer cuts.
+Use all four neurons, prefixes ceil(T/2),T, and identical auxiliary certificates.
+16 auxiliary plus six final rival solves per case, 704 total planned LP calls.
+R1/R2 retain the same R0 fallback; R2 cannot inherit an R1 final solve.
+Use per-case epsilon from frozen_cases.json. No global epsilon override is valid.
+Record exact objective equality; fail closed if it is not satisfied.
+
+Producer limits
+2 seconds per LP; 704 actual LP calls; 180-second shared producer ceiling checked
+before each case, solve and trajectory. In-flight work and coverage/output
+bookkeeping may finish slightly later. Bootstrap and audit are additional.
+Preserve fallbacks, attempted cases and missing examples in the fixed denominator.
+No new seeds, replacements, budget extensions, branching or training after outcomes.
+
+Validity controls (separate budget, not extra benefit cases)
+Six frozen controls cover empty input, zero jitter, threshold equality, saturated
+capacity, zero leak and a deliberately nonexact readout subtraction.
+For the first five, enumerate all legal schedules and check outer-LP embedding;
+do not spend LP calls or include their certificates in the 32-case denominator.
+Check all rival readout subtractions for the sixth before solves and require
+rejection of the 1.0-0.1 mismatch. Existing RHS/dual tampering checks remain
+engineering evidence. Cap controls at 60 seconds total; incomplete controls make
+validation inconclusive, without extending the producer budget or changing cases.
+
+Audit and acceptance
+After selection/solves, enumerate every legal schedule and compare rational and
+integer-dyadic dynamics. Inspect exact feasibility of base and both cut matrices.
+Reconstruct corrected duals and outward RHS inequalities. Coverage must be complete
+for all 32 cases. Invalid means any rival bound exceeds its exact optimum, whether
+or not the bound is positive. Audit recorded prefixes without calling them complete.
+
+Validity gate: zero invalid bounds, all controls pass, complete exact truth on 32.
+Engineering gate: >=90% cases have all requested solves successful.
+Utility screen: >=10% mean exact-gap reduction R2 vs R1 if R1 gap>0 and >=2 extra
+all-rival certificates. Report both paired case distribution and means. A zero
+R1 gap makes relative reduction undefined, not a passing result.
+Failing validity suspends the affected certificate claim. Incomplete execution
+is inconclusive. Failing utility stops a broader integer-rounding benefit claim
+for this protocol and preserves the negative result. Passing supports internal
+generality across the specified synthetic factors only, not publication readiness.
+
+Next execution
+Implement a runner against the frozen inputs and source hash, use the exact
+per-case epsilon, and prepare an English self-contained Colab notebook. Any
+necessary implementation correction requires a labelled revision before new
+outcomes. This freeze packet itself is not an executable Colab benchmark.
+No user approval or external-review wait is required for internal implementation;
+do not represent it as external replication when reporting its results.

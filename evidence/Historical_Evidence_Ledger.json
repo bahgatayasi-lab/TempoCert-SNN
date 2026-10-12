@@ -1,0 +1,1020 @@
+{
+  "date": "2026-10-11",
+  "scope": "Available original uploaded result ZIPs, available self-contained source notebooks, and selected reviewed evidence. This is not a claim that every historical file exists or every source/result pairing was re-audited today.",
+  "original_result_archives": 60,
+  "source_notebooks": 61,
+  "artifacts": [
+    {
+      "path": "upload/colab_1e_8ce83957.zip",
+      "bytes": 69697,
+      "sha256": "5cc9bb0df305f0d2fce6ad0765d57891508697fc9d8a29f3d079e96751fabb31",
+      "zip_crc_passed": true,
+      "archive_entries": 9
+    },
+    {
+      "path": "upload/colab_1f_d3d2bba1.zip",
+      "bytes": 49878,
+      "sha256": "3f4e1fdf3247c201fca26a2ddb7007c7c7c80136f0d4b876764ec11edc6e92e8",
+      "zip_crc_passed": true,
+      "archive_entries": 5
+    },
+    {
+      "path": "upload/colab_1g_4d3da497.zip",
+      "bytes": 8610,
+      "sha256": "9af2621971a0f86b90d0e587302e6b2780f765daaeba5a1a98339a47a4ecbe22",
+      "zip_crc_passed": true,
+      "archive_entries": 4
+    },
+    {
+      "path": "upload/colab_1h_a59831be.zip",
+      "bytes": 6628,
+      "sha256": "4d037843a9fcaacc4721b395b3e7c1dd29d37bbaff726a79bebd16e14039d548",
+      "zip_crc_passed": true,
+      "archive_entries": 5
+    },
+    {
+      "path": "upload/colab_1i_53ee4199(1).zip",
+      "bytes": 65021,
+      "sha256": "efc689f4eba5ec1eeeb25208c87800a7f308bd59faad36b38b1d4e2ff7c03e27",
+      "zip_crc_passed": true,
+      "archive_entries": 5
+    },
+    {
+      "path": "upload/colab_1j_118a129c.zip",
+      "bytes": 60161,
+      "sha256": "8666fe46c8a283f4a7c1bee278a5357d9632264b1f5f0294e37676a44847272c",
+      "zip_crc_passed": true,
+      "archive_entries": 166
+    },
+    {
+      "path": "upload/colab_2a_b233bd4f.zip",
+      "bytes": 63660,
+      "sha256": "f62cb1579df7ccef3336adb4c02a550b1e184cc6653dd7b02e4cddf2be043d32",
+      "zip_crc_passed": true,
+      "archive_entries": 202
+    },
+    {
+      "path": "upload/colab_2b_d1579150.zip",
+      "bytes": 217609,
+      "sha256": "7a0cd8b1c085ed1c90807e7e06c57ddc01f7a48d5f9fc4cc987e0b38dd7b7431",
+      "zip_crc_passed": true,
+      "archive_entries": 230
+    },
+    {
+      "path": "upload/colab_2c_41705a7f.zip",
+      "bytes": 36934,
+      "sha256": "427154c557c8119bd89cc5e3b1e56ac5f7f3df0d33fcb2d49dfbc0d1612ed060",
+      "zip_crc_passed": true,
+      "archive_entries": 110
+    },
+    {
+      "path": "upload/colab_3a_630479d3.zip",
+      "bytes": 400412,
+      "sha256": "6915829add9cf27064470b13738515da63ec0bb4a78a2a392f52c18817d05bb1",
+      "zip_crc_passed": true,
+      "archive_entries": 39
+    },
+    {
+      "path": "upload/colab_3b_1bf65554.zip",
+      "bytes": 620595,
+      "sha256": "28eac323f838b495c947a16ba39527932eeb04acb87d632814527a8fb295d6ce",
+      "zip_crc_passed": true,
+      "archive_entries": 58
+    },
+    {
+      "path": "upload/colab_3c_f8103aee.zip",
+      "bytes": 422462,
+      "sha256": "29a8d529f919d219062f54f229b8e9baaf6025485d5cadaaa84ffc380b0a4a41",
+      "zip_crc_passed": true,
+      "archive_entries": 150
+    },
+    {
+      "path": "upload/colab_3d_246a2fa9.zip",
+      "bytes": 2028427,
+      "sha256": "200af2c428c03feefd30a0f10907e87018e8e5b1e96377c0ab85ca223ed28f1e",
+      "zip_crc_passed": true,
+      "archive_entries": 1290
+    },
+    {
+      "path": "upload/colab_3e_00eaf12e.zip",
+      "bytes": 2971259,
+      "sha256": "b5e6d266c1f88f36042feb90a6d4ae3c0fc2e92bb359d200731c86e5133563ae",
+      "zip_crc_passed": true,
+      "archive_entries": 2139
+    },
+    {
+      "path": "upload/colab_3f_395c3643.zip",
+      "bytes": 4006643,
+      "sha256": "34fbdb9713354b91f055793e8c46e663e36da134cb7835e0b331714d5af2db7c",
+      "zip_crc_passed": true,
+      "archive_entries": 3961
+    },
+    {
+      "path": "upload/colab_3g_be352b90.zip",
+      "bytes": 355390,
+      "sha256": "e967fd83656403409d7e373d1a89eb92da773561e90f4e60264d12984c88af3a",
+      "zip_crc_passed": true,
+      "archive_entries": 144
+    },
+    {
+      "path": "upload/colab_3h_0c8e05e3.zip",
+      "bytes": 1076770,
+      "sha256": "114326f18afd591a9c5e6dbf06b2c3cf11f8c6dcc3befdc40e66d4b3f580c763",
+      "zip_crc_passed": true,
+      "archive_entries": 710
+    },
+    {
+      "path": "upload/colab_3i_81c4da45.zip",
+      "bytes": 1068987,
+      "sha256": "a3af960e02954aca7c41e0fdff9dac1e4ed945a4808a63af4716db83becfc102",
+      "zip_crc_passed": true,
+      "archive_entries": 510
+    },
+    {
+      "path": "upload/colab_3j_bac0c1a9.zip",
+      "bytes": 1266999,
+      "sha256": "05dbeedb3b758ef2e87a13ee1ade11206ab2d62023b87bf339236ffeec6d6b29",
+      "zip_crc_passed": true,
+      "archive_entries": 772
+    },
+    {
+      "path": "upload/colab_3k_5def8215.zip",
+      "bytes": 2448461,
+      "sha256": "2051742ebde3f8f299c3ad00b6d184fcecdd03a9fc4f2719be6ff110ef8db1fb",
+      "zip_crc_passed": true,
+      "archive_entries": 1573
+    },
+    {
+      "path": "upload/colab_3l_dbc22638.zip",
+      "bytes": 2584597,
+      "sha256": "5c906b4f373863ad9d217b668c1a6425dc0414478fb172e4706894850cb70249",
+      "zip_crc_passed": true,
+      "archive_entries": 1664
+    },
+    {
+      "path": "upload/colab_4_0053fde5.zip",
+      "bytes": 5195910,
+      "sha256": "794c47597445ab4760daa63d03ee1f46f54d8fa8135fef42bcc9a27fe2ef6b7b",
+      "zip_crc_passed": true,
+      "archive_entries": 3565
+    },
+    {
+      "path": "upload/colab_4b_fdb67b9d.zip",
+      "bytes": 275738,
+      "sha256": "543cb81336c52aeaa99198c6846d121027aee9b8d05d0e56f3f64501eeff0f61",
+      "zip_crc_passed": true,
+      "archive_entries": 198
+    },
+    {
+      "path": "upload/colab_4c_30e9156f.zip",
+      "bytes": 890852,
+      "sha256": "504e489d84f4e5e2eb93951e845974b97d72eae44e5f9ba91e957453f167ca90",
+      "zip_crc_passed": true,
+      "archive_entries": 666
+    },
+    {
+      "path": "upload/colab_5a_1fb7146e.zip",
+      "bytes": 1295149,
+      "sha256": "d07b7a37a01cb133682de93a70c4a2bf465edcf2144d4c957b8915e08de8cb7b",
+      "zip_crc_passed": true,
+      "archive_entries": 1324
+    },
+    {
+      "path": "upload/colab_5b_b0997347.zip",
+      "bytes": 2139550,
+      "sha256": "c2bfbfc6c9e0dcd36fa7fe93db81ce1f43fd3d8ba44e73cd35350ce93dd981ec",
+      "zip_crc_passed": true,
+      "archive_entries": 30
+    },
+    {
+      "path": "upload/colab_5c_f95ad78b.zip",
+      "bytes": 3011512,
+      "sha256": "956a1d8a6e1c7d52b132ccb133db174d05cd367b58c5bc8bef4bd838fe945813",
+      "zip_crc_passed": true,
+      "archive_entries": 980
+    },
+    {
+      "path": "upload/colab_5d_ab2d543f.zip",
+      "bytes": 1426905,
+      "sha256": "3087445461c0ad82957a0a231b0532ef317d08edab49e5d90f3d796176f3465c",
+      "zip_crc_passed": true,
+      "archive_entries": 228
+    },
+    {
+      "path": "upload/colab_5e_c5ef9557.zip",
+      "bytes": 3000442,
+      "sha256": "5bef936a40814f19b0d06f9f8991d422443131bf2d0208236199ddb6db59afab",
+      "zip_crc_passed": true,
+      "archive_entries": 789
+    },
+    {
+      "path": "upload/colab_5f_4c473496(1).zip",
+      "bytes": 9417597,
+      "sha256": "b2aae5f3bf2884716f5f378bd3641e675d1ac706bbe67aef9b4c8756869fff20",
+      "zip_crc_passed": true,
+      "archive_entries": 254
+    },
+    {
+      "path": "upload/colab_5f_4c473496.zip",
+      "bytes": 9417597,
+      "sha256": "b2aae5f3bf2884716f5f378bd3641e675d1ac706bbe67aef9b4c8756869fff20",
+      "zip_crc_passed": true,
+      "archive_entries": 254
+    },
+    {
+      "path": "upload/colab_5g_21d19064.zip",
+      "bytes": 9724424,
+      "sha256": "92acd76d07db217dc0d229aa3139cbfec3e938f09ba7e62f462492abf5a832c7",
+      "zip_crc_passed": true,
+      "archive_entries": 1033
+    },
+    {
+      "path": "upload/colab_5h_75162871.zip",
+      "bytes": 1010833,
+      "sha256": "6d7515d4414e1c344ea367144639465e803de02500cc0ecd18489c81eaa63e88",
+      "zip_crc_passed": true,
+      "archive_entries": 419
+    },
+    {
+      "path": "upload/colab_5i_9ff53762.zip",
+      "bytes": 554175,
+      "sha256": "3af9752623a38afc8f84d4d6f7ed1bd23213c8c10f80e85eb8a1a8f8bd216330",
+      "zip_crc_passed": true,
+      "archive_entries": 419
+    },
+    {
+      "path": "upload/colab_5j_c090cb79.zip",
+      "bytes": 883643,
+      "sha256": "869fd42e387469ed81845e6240b76c9af17165d8ffe98624044ba2844c1a428a",
+      "zip_crc_passed": true,
+      "archive_entries": 1026
+    },
+    {
+      "path": "upload/colab_5k_250ae656.zip",
+      "bytes": 838667,
+      "sha256": "4563a44d84b6ddf41e1ab5862843c891cc964720a50f98a6f72c6c54285b8623",
+      "zip_crc_passed": true,
+      "archive_entries": 640
+    },
+    {
+      "path": "upload/colab_5l_71e8d5bb.zip",
+      "bytes": 233854,
+      "sha256": "bdadfc67c994886c4e351e1e84b60028f99c3e98da4b786f8ca9dc91d5564349",
+      "zip_crc_passed": true,
+      "archive_entries": 47
+    },
+    {
+      "path": "upload/colab_5m_c2df299e.zip",
+      "bytes": 234287,
+      "sha256": "28410d97fc10cdeb7b0558bff165520a52c91f0e4901fadaf2fd6eafb6b75373",
+      "zip_crc_passed": true,
+      "archive_entries": 47
+    },
+    {
+      "path": "upload/colab_5n_0d19fdcf.zip",
+      "bytes": 8601180,
+      "sha256": "da6a1737b0461ade6a56422eaa66ad903f7dd8c951a79cf9dd54ae164fccee40",
+      "zip_crc_passed": true,
+      "archive_entries": 228
+    },
+    {
+      "path": "upload/colab_5o_98985ec1.zip",
+      "bytes": 1513668,
+      "sha256": "1c2e4e6a64670a9c4052c973373592714704ba9041350f171ced47df13bea438",
+      "zip_crc_passed": true,
+      "archive_entries": 445
+    },
+    {
+      "path": "upload/colab_5p_44823d01.zip",
+      "bytes": 2210549,
+      "sha256": "4f4380e8a669b9e0d6537343c7f5f1c5b0b2ec677e38d7aebb0d23bcdac227b0",
+      "zip_crc_passed": true,
+      "archive_entries": 658
+    },
+    {
+      "path": "upload/colab_5q_d0decb00.zip",
+      "bytes": 1517086,
+      "sha256": "956af87b71a6b1ad1edd4f9381f170afd640ad87eeda461d7fe72223bc6684b1",
+      "zip_crc_passed": true,
+      "archive_entries": 446
+    },
+    {
+      "path": "upload/colab_5r_fb66a781.zip",
+      "bytes": 3052265,
+      "sha256": "652f7462b1a40e8cae1686dda443f60adb7e037a0b633d9ca4ce4518a55b1a9e",
+      "zip_crc_passed": true,
+      "archive_entries": 911
+    },
+    {
+      "path": "upload/colab_5s_f7265665.zip",
+      "bytes": 712647,
+      "sha256": "3d20be5307dbe0116aba4d9e3f4457e4cdd30a2467ca28395c20034f069a3967",
+      "zip_crc_passed": true,
+      "archive_entries": 868
+    },
+    {
+      "path": "upload/colab_6a_04a40b19.zip",
+      "bytes": 165305,
+      "sha256": "e87c166df8cdda470bfde1ca764498b11e714a519f45b6594df468094f073086",
+      "zip_crc_passed": true,
+      "archive_entries": 51
+    },
+    {
+      "path": "upload/colab_6b_9491a717.zip",
+      "bytes": 1026356,
+      "sha256": "98aeccdd6a0ab24ada293c49aa5173a4cfa616f3918d34fd60a34840ec73c38e",
+      "zip_crc_passed": true,
+      "archive_entries": 634
+    },
+    {
+      "path": "upload/colab_6b_cut_scaling_c433d2f5.zip",
+      "bytes": 402205,
+      "sha256": "68a1881090b0126b423839ec7379d2bb1782097ec881088e5b61efea1632907a",
+      "zip_crc_passed": true,
+      "archive_entries": 179
+    },
+    {
+      "path": "upload/colab_6b_exact_lp_034cde8f.zip",
+      "bytes": 90887,
+      "sha256": "b08e334a262d7c587ff23adba827a35080b82d0d7b8c2e8ab0b7c932bc4b26c8",
+      "zip_crc_passed": true,
+      "archive_entries": 160
+    },
+    {
+      "path": "upload/colab_6b_feasibility_fed07b4a.zip",
+      "bytes": 3209621,
+      "sha256": "883e35caa438e48adf4a3385faa08d79a51ab8e82b7d7e0c9bce39e4139e4040",
+      "zip_crc_passed": true,
+      "archive_entries": 256
+    },
+    {
+      "path": "upload/colab_6b_final_diagnostic_876c2750.zip",
+      "bytes": 3028269,
+      "sha256": "bf49ad4f1b2baac7a428a7d16705a1bdbbfd1e892b3d495b93e3672dabaa8cb9",
+      "zip_crc_passed": true,
+      "archive_entries": 19
+    },
+    {
+      "path": "upload/colab_6b_guarded_training_2c5d42b7.zip",
+      "bytes": 2316007,
+      "sha256": "9279043d81ea20f601ddc300f0faf2e66d2e674fca53e0fbc776a4c07923b6f7",
+      "zip_crc_passed": true,
+      "archive_entries": 28
+    },
+    {
+      "path": "upload/colab_6b_lp_diagnostics_2dd45ecb.zip",
+      "bytes": 627380,
+      "sha256": "3389295c5e973cd739a9e9bee96a4849cea7b41b8fa256e929f8e815d96fcc2b",
+      "zip_crc_passed": true,
+      "archive_entries": 26
+    },
+    {
+      "path": "upload/colab_6b_refreshed_attacks_84497add.zip",
+      "bytes": 3185867,
+      "sha256": "43c9b820e494108ae315397a553da56daddedeca875f0ade5697123a99cdfdc4",
+      "zip_crc_passed": true,
+      "archive_entries": 52
+    },
+    {
+      "path": "upload/colab_6b_rival_coverage_756a784e.zip",
+      "bytes": 5342727,
+      "sha256": "f64bc0a69b72598eeb35ca45d23ea0e17c822e5ffa625a94d30477c2c20349d8",
+      "zip_crc_passed": true,
+      "archive_entries": 279
+    },
+    {
+      "path": "upload/colab_6b_shd_selective_c13727df.zip",
+      "bytes": 2821818,
+      "sha256": "882c291040e54a0f81b3b7ebc30fa360c1144cf5888e419ffe4bef4a172b71e2",
+      "zip_crc_passed": true,
+      "archive_entries": 21
+    },
+    {
+      "path": "upload/colab_6b_shd_uniform_reuse_e19cb20c.zip",
+      "bytes": 2381064,
+      "sha256": "3afef737a8e94918893417b3d6a7f9283a2686acbb91f7668b30a6e5878ed74c",
+      "zip_crc_passed": true,
+      "archive_entries": 25
+    },
+    {
+      "path": "upload/colab_6b_structural_fd416821.zip",
+      "bytes": 72560,
+      "sha256": "1136f1a33905f7a489bb88fa83c3ba2645ea6f2840b042100acdc92bba7ad8ab",
+      "zip_crc_passed": true,
+      "archive_entries": 9
+    },
+    {
+      "path": "upload/colab_6b_training_325e619c.zip",
+      "bytes": 2127277,
+      "sha256": "90b2c759ef8e30de1393fd80d974e4d5ea39489bd15b6219978600b1a5bf0032",
+      "zip_crc_passed": true,
+      "archive_entries": 313
+    },
+    {
+      "path": "upload/colab_6b_uniform_cuts_22b06e4f.zip",
+      "bytes": 130029,
+      "sha256": "6adc59c6da644afa4cfc8abb005abc37a3e06c7a1cc1cd858daba5164d923595",
+      "zip_crc_passed": true,
+      "archive_entries": 112
+    },
+    {
+      "path": "upload/colab_d1cdf835.zip",
+      "bytes": 21447,
+      "sha256": "f51023ded902c7d5a1f652c7cd254608461aa9c9497aa5a32ae91b98ef2c0391",
+      "zip_crc_passed": true,
+      "archive_entries": 5
+    },
+    {
+      "path": "TempoCert_SNN_Phase1D_Colab.ipynb",
+      "bytes": 7245,
+      "sha256": "2e3d72a49f232f53f563ea2120d49cf00961d85ac1896929691dfc5330d2cba3"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1E_Colab.ipynb",
+      "bytes": 8307,
+      "sha256": "c698cebfba811aedb314a170c4fcc91804570d8c264d6cb05fa2a89018e1619c"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1F_Colab.ipynb",
+      "bytes": 7553,
+      "sha256": "89008f9f704af3e298d2bc4411c66c998c654a4ed1972ee836162bc1106e35e3"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1G_Colab.ipynb",
+      "bytes": 6988,
+      "sha256": "16acaa0f3d6db826b5c8fc382a77125f4ebb271cd28440de2d3fe66f05448677"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1H_Colab.ipynb",
+      "bytes": 7153,
+      "sha256": "dba0ec8966523f052c1e44e17e461f9bc31169e7d5362486c4254942d5f4d344"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1I_Colab.ipynb",
+      "bytes": 7331,
+      "sha256": "58e39f7e4e9965ae567c15dda44d67f2bd7fb4a7cae7f430cb50e16e58e33943"
+    },
+    {
+      "path": "TempoCert_SNN_Phase1J_Colab.ipynb",
+      "bytes": 8596,
+      "sha256": "b60666f6c7b817e18ada4a453253d74b14cb01c552508b3ce68cb01a280ae661"
+    },
+    {
+      "path": "TempoCert_SNN_Phase2A_Colab.ipynb",
+      "bytes": 8540,
+      "sha256": "38b28b578cfa3a0f4010440b8a92223ce2bd9b115b238e26edf302fc3733fdc6"
+    },
+    {
+      "path": "TempoCert_SNN_Phase2B_Colab.ipynb",
+      "bytes": 9194,
+      "sha256": "3641ee84cbfe9dd272194732aaff2d57a7a80075e8887564e3d9fe48187749bb"
+    },
+    {
+      "path": "TempoCert_SNN_Phase2C_Colab.ipynb",
+      "bytes": 8870,
+      "sha256": "caffb86946cb043d238499401b10c2c8bd226b85de5a7a948326de808d785c13"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3A_Colab.ipynb",
+      "bytes": 12032,
+      "sha256": "9e48d3495fac54ba219811dae4e87f324ca28ac6904858239ab7f3211e81b5ac"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3B_Colab.ipynb",
+      "bytes": 13709,
+      "sha256": "4752cf2267c30bc58ad32386de751cce8e385bd2091e4bfda2b8f85e385633c8"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3C_Colab.ipynb",
+      "bytes": 13731,
+      "sha256": "b2f9fd8cf43b434068565a7fc6c119d4330f0ff0ac47679d266a8f4dd14073e8"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3D_Colab.ipynb",
+      "bytes": 16700,
+      "sha256": "387c543b8b74271e518257a5eaed441cfa4e04969afa825b7ad5bb62c182f059"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3E_Colab.ipynb",
+      "bytes": 18805,
+      "sha256": "f8c7465237006cae58418e547cc027984614cb396a10a8da2cb8e7bc6ba9ed68"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3F_Colab.ipynb",
+      "bytes": 26696,
+      "sha256": "efd7fa64c0dd88ed82ea33042ca4fe1f4cf30682f85435f6372b19e324844fb3"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3G_Colab.ipynb",
+      "bytes": 15908,
+      "sha256": "2531c402ef462981802fc4e4a57cc4e234cfa83576339fffd660e7a750d897fe"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3H_Colab.ipynb",
+      "bytes": 15196,
+      "sha256": "0d7d3942ac3a48b0cf3a157419935a81b2a4ff4e4af0bf6f902e98d58b5c1b92"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3I_Colab.ipynb",
+      "bytes": 16457,
+      "sha256": "40972f544ad088cd5c1784b61f2afb979c97968ec7cd4d3b4502191db82fe942"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3J_Colab.ipynb",
+      "bytes": 15718,
+      "sha256": "9adef519d6722f44ec9d825c771a715bb8caf501c138fc06d072a6fa26735ecb"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3K_Colab.ipynb",
+      "bytes": 19566,
+      "sha256": "06912c544a11ddbe1d20a30e9b89179ebe182fedc9ad817b0ec43a25da8ad009"
+    },
+    {
+      "path": "TempoCert_SNN_Phase3L_Colab.ipynb",
+      "bytes": 24041,
+      "sha256": "8491b07477f11dbd7481f4433d3f87e3c8b0c900c319a64289189a1ddfb6e2d9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase4B_Colab.ipynb",
+      "bytes": 17991,
+      "sha256": "c6cd6d83b88533eebf99f0a68a76f8132cbeacc02ac702a6f030b1db358c8f44"
+    },
+    {
+      "path": "TempoCert_SNN_Phase4C_Colab.ipynb",
+      "bytes": 19481,
+      "sha256": "9a4bdd02284af453e589364987cd27814ee626faa96fe9be2e09baeb9af384ad"
+    },
+    {
+      "path": "TempoCert_SNN_Phase4_Colab.ipynb",
+      "bytes": 21607,
+      "sha256": "3711bb0d88e51a58da7d029da92db1ddfc5657ad1f835359fdbd5fc907e2cc2a"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5A_Colab.ipynb",
+      "bytes": 11923,
+      "sha256": "8c8efe141ad3c28d4fd7d4922eee2966cedec30a290608adc23349ac5015d8db"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5B_Colab.ipynb",
+      "bytes": 11448,
+      "sha256": "804b63bfe9bc01be2a5f2ebf12b5038f6e6df68d1b7e7c3e9a8e6f8f4809730f"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5C_Colab.ipynb",
+      "bytes": 12821,
+      "sha256": "c53abc3e6c808cca25dfd90ac0d14d34670a54f4b584cdc5ee9177806d398c42"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5D_Colab.ipynb",
+      "bytes": 12803,
+      "sha256": "a4429aeeb13a3db427a5836d9c5204400c5c8f044fed7d4e2cc72841366d89e9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5E_Colab.ipynb",
+      "bytes": 15034,
+      "sha256": "d8ef5091e33a4fea8b5221367ef4787e2494ff3014c414a33f0502d70efe565a"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5F_Colab.ipynb",
+      "bytes": 16830,
+      "sha256": "f9915bcf4fd81a6fbe9fdf74edeb508f74f12b6448d7334b070f11ed2b4522df"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5G_Colab.ipynb",
+      "bytes": 18668,
+      "sha256": "7493cc4cff49a51a047d4a2f29fbba6c49cc59645df92ce26ecae5d5c1846016"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5H_Colab.ipynb",
+      "bytes": 16578,
+      "sha256": "52421ec15cc6edcfa16eddac5e2fd782c65e8a75ffd7559ab6f5b11e8fbbea20"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5I_Colab.ipynb",
+      "bytes": 13715,
+      "sha256": "3cbe46a12fa7be35a9bdcf6554fb79f4fac3ed3f316d98ca886fac433566ccc0"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5J_Colab.ipynb",
+      "bytes": 13669,
+      "sha256": "4dc50ed22006b2979a42a9dfd3264486e9dc6df55bb18ac09280c77749521482"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5K_Colab.ipynb",
+      "bytes": 16951,
+      "sha256": "0246bd2469a89d448d27d1b6e091d0063c3803c308014f5fe0589df80428e99e"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5L_Colab.ipynb",
+      "bytes": 17931,
+      "sha256": "8825c5ad1627415aaf86751d1e3a3832ec3a763b36e4efeb8af358117dcdc976"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5M_Colab.ipynb",
+      "bytes": 19865,
+      "sha256": "040171d91c7685b9a88077f38480e6fd083d26e4413ae0904b86ffe749bcc3b8"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5N_Colab.ipynb",
+      "bytes": 19573,
+      "sha256": "9727237857722a736dad7ec41098c25e0ba911fc9cfcb2095079019e2256f843"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5O_Colab.ipynb",
+      "bytes": 18964,
+      "sha256": "223fbe8b7ee18f70d6c87a694b030c1397cad547a5a139908ca345a362b6d4f7"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5P_Colab.ipynb",
+      "bytes": 18616,
+      "sha256": "9429169a131782e75e8e859dab91111c0b5bba9a6dd0c4ccf9375d830e235189"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5Q_Colab.ipynb",
+      "bytes": 15740,
+      "sha256": "6135188f643a2a8c277620e0e37ff968b8fd46eda84c8af12dd8ba9d4ca75d6f"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5R_Colab.ipynb",
+      "bytes": 19725,
+      "sha256": "2ddea2c486d10ad3d01c708688d3648d763c0e2146aba4833036caca245b9c07"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5S_Colab.ipynb",
+      "bytes": 18168,
+      "sha256": "82cbbd1de85473783012f6fcb15c7ec3618b047b39fb4fb4a85809bf69fc15b9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6A_Colab.ipynb",
+      "bytes": 13870,
+      "sha256": "474a4d77edba13a59e336151dc652162584a012c6f7e8cdb99c38454fb612d29"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Colab.ipynb",
+      "bytes": 16738,
+      "sha256": "ff52cbf1e709014161cef6ca9bd9b2feeb843a1db1b8757230830ea13c46dd7c"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_CutScaling_Colab.ipynb",
+      "bytes": 201693,
+      "sha256": "94f59150546aa50ef6b6beaa42bfbd2ad33a16040a2d3fe324bc8605225e9312"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_ExactLPBenchmark_Colab.ipynb",
+      "bytes": 2520454,
+      "sha256": "8d848d05ef7797d9026f8ad5b48704d36569645f71ce7a829f019c3ea8046ff9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Feasibility_SelfContained_Colab.ipynb",
+      "bytes": 1489768,
+      "sha256": "d0ffa6130ef3dea5655517dca1b26429a601c382ced84647c2f2220a1e0a4422"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_FinalDiagnostic_Colab.ipynb",
+      "bytes": 371296,
+      "sha256": "92086678d4e2f1c97963af1f0eae08e2cbd0e23956a7dd5bdc7f9fcd360da8e8"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_GuardedTraining_Colab.ipynb",
+      "bytes": 309018,
+      "sha256": "dd4c0e30291cdeb9d8d4cdc9b77fc8f4569eab0283d6b7a79d432c473f57fdcf"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_LPDiagnostics_Colab.ipynb",
+      "bytes": 2353589,
+      "sha256": "21eac2b0fc845153cd91d4d96b5f5e9f1370573caf4e50e0e0964c38994658c5"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_RefreshedAttacks_Colab.ipynb",
+      "bytes": 314437,
+      "sha256": "629c4d2cb0e9657be15567e271fc0de117edcaf4141d504ee968761b1903a643"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_RivalCoverage_Colab.ipynb",
+      "bytes": 1592177,
+      "sha256": "7c82829acb724c85ec61d69cdd3018dd7cc369ebf7e3ecdeabab0c12fae48df9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_SHDSelectiveCuts_Colab.ipynb",
+      "bytes": 271717,
+      "sha256": "739f590fb82725566f4fe4cd1143ee13217d02ce1e311ea1ef6b72b8edfd6226"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_SHDUniformReuse_Colab.ipynb",
+      "bytes": 291480,
+      "sha256": "e65932f20ab9840f4da1205ef33554d39a82fb559aa5b86d5e91ab52ce272687"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_StructuralAnalysis_Colab.ipynb",
+      "bytes": 6297559,
+      "sha256": "6315ce1dbb1357592ce081074cde9ede9eccde9344a4e24f0d0f1529b8f9505d"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Training_Colab.ipynb",
+      "bytes": 19658,
+      "sha256": "6ca5ad2434eff65ac3cb265a78e41659607a9460b4948026718773f622d7e1fa"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Training_SelfContained_Colab.ipynb",
+      "bytes": 1469681,
+      "sha256": "f56112be4aea821adc10942be4413c11e84c39c7bb6412f0d11eb930e422ccf9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_UniformCuts_Colab.ipynb",
+      "bytes": 209138,
+      "sha256": "0a95b0fbad7ff28fa413333747cd5deacd4ad66b6f2232fd83f0c1f4b66fb6a6"
+    },
+    {
+      "path": "upload/TempoCert_SNN_Phase5N_Colab.ipynb",
+      "bytes": 19573,
+      "sha256": "9727237857722a736dad7ec41098c25e0ba911fc9cfcb2095079019e2256f843"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_FinalDiagnostic_Source.zip",
+      "bytes": 3305018,
+      "sha256": "d1dbcc95575407f09ca1aca007f0769326759fa1f3143e0c09f5610aaee38830",
+      "zip_crc_passed": true,
+      "archive_entries": 115
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Training_Review_EN.txt",
+      "bytes": 8758,
+      "sha256": "9ee85ddda1a80676bf8b194e9b4e95f021fe7b3f068e58a4ee31f2b29eb5ff07"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_Training_Review/derived_metrics.json",
+      "bytes": 3996,
+      "sha256": "863d743bd9c3c7e1f6d8c0f857b95abeb1567675b9caf3a4c1cfc33f060526cf"
+    },
+    {
+      "path": "uploaded_final_diagnostic_audit.log",
+      "bytes": 456,
+      "sha256": "f5355f6c28388cc251b67d5005ab2caf7c941a0396b1ae2c38ca0e1a5549641c"
+    },
+    {
+      "path": "TempoCert_SNN_Phase5J/docs/PHASE5J_REPORT.md",
+      "bytes": 4139,
+      "sha256": "44ee2828d138d70b3025a63b246544269f04df39745f42f6c377654da9ca31d9"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_ExactLPBenchmark/reference_results/exact_lp/summary.json",
+      "bytes": 672,
+      "sha256": "5514bfddf5038490759edbe2ffa89dab2c571ee659962d863b4cfd5689ba742e"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_ExactLPBenchmark/reference_results/exact_lp/configuration.json",
+      "bytes": 427,
+      "sha256": "926aff015023e216c365ca0d88d83839de79c6a6f9673923f68b8a7f21ef916d"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_ExactLPBenchmark/reference_results/exact_lp/independent_checks.json",
+      "bytes": 388,
+      "sha256": "47c70f201e99970bad01c2a0cee70caa501b5f12c211a577fdbc844e320271d0"
+    },
+    {
+      "path": "TempoCert_SNN_Phase6B_RefreshedAttacks/reference_results/summary.json",
+      "bytes": 2031,
+      "sha256": "9ab4342223eeb71fabc03caff56841459f7714242cafb8313d82f3fe59124536"
+    }
+  ],
+  "findings": {
+    "exact_toy": {
+      "status": "complete",
+      "cases": 24,
+      "schedules": 296,
+      "unique_rasters": 277,
+      "exact_strictly_robust": 18,
+      "baseline_certified": 14,
+      "strengthened_certified": 16,
+      "baseline_mean_true_gap": 0.47268959568570773,
+      "strengthened_mean_true_gap": 0.2447916666666667,
+      "improved_cases": 14,
+      "false_positive_certificates": 0,
+      "shd_training_performed": false,
+      "shd_gate_open": false,
+      "interpretation": "Exact optima and rigorously corrected LP dual bounds on 24 fixed dyadic toy instances. Integer prefix cuts are target-free and use no exact-oracle outcomes. Toy evidence does not establish novelty, SHD robustness, scalable cost or training benefit."
+    },
+    "full_training_review": {
+      "run": "colab_6b_training_325e619c",
+      "review_date": "2026-10-09",
+      "uploaded_archive_sha256": "90b2c759ef8e30de1393fd80d974e4d5ea39489bd15b6219978600b1a5bf0032",
+      "audit_rerun": {
+        "status": "passed",
+        "validation_exact_queries": 2400,
+        "attack_exact_replays": 2646,
+        "independent_fraction_witnesses": 44,
+        "independent_fraction_nominal": 6,
+        "complete_capacity_calls": 120,
+        "all_arms_retained": true,
+        "training_validation_disjoint": true,
+        "official_test_evaluated": false,
+        "limitations": "Finite audit; no universal floating-point deployment guarantee, significance or publication-readiness claim."
+      },
+      "audit_rerun_matches_uploaded": true,
+      "arms": {
+        "clean_continuation": {
+          "training_complete": true,
+          "status": "evaluation_complete",
+          "accuracy": 0.65625,
+          "validation_n": 800,
+          "predicted_classes": 20,
+          "panel_n": 20,
+          "panel_clean_correct": 16,
+          "capacity_completion": 1.0,
+          "certified_epsilon0": 16,
+          "certified_epsilon1": 0,
+          "attack_completed": true,
+          "attack_counterexamples": 15,
+          "attack_surviving_correct": 1,
+          "training_seconds": 32.419396533,
+          "verification_wall_seconds": 151.05141257799892,
+          "model_sha256": "5a7ab971cb3217386324810444fcd68902e2aafc2cbce236b8e5a0f947b38bae",
+          "validation_correct": 525,
+          "true_robust_correct_panel_bounds": [
+            0,
+            1
+          ],
+          "unresolved_correct_indices": [
+            4398
+          ],
+          "attack_queries": 864,
+          "attack_seconds": 27.855221822999965
+        },
+        "timing_adversarial": {
+          "training_complete": true,
+          "status": "evaluation_complete",
+          "accuracy": 0.63,
+          "validation_n": 800,
+          "predicted_classes": 20,
+          "panel_n": 20,
+          "panel_clean_correct": 17,
+          "capacity_completion": 1.0,
+          "certified_epsilon0": 17,
+          "certified_epsilon1": 0,
+          "attack_completed": true,
+          "attack_counterexamples": 14,
+          "attack_surviving_correct": 3,
+          "training_seconds": 448.125689053,
+          "verification_wall_seconds": 158.27901918900147,
+          "model_sha256": "170e8457becece5da39b698e71783642493bd154b75e1d02b2440efd856b4fd5",
+          "validation_correct": 504,
+          "true_robust_correct_panel_bounds": [
+            0,
+            3
+          ],
+          "unresolved_correct_indices": [
+            4398,
+            5028,
+            5137
+          ],
+          "attack_queries": 918,
+          "attack_seconds": 28.793120619999854
+        },
+        "certificate_aware": {
+          "training_complete": true,
+          "status": "evaluation_complete",
+          "accuracy": 0.6525,
+          "validation_n": 800,
+          "predicted_classes": 20,
+          "panel_n": 20,
+          "panel_clean_correct": 16,
+          "capacity_completion": 1.0,
+          "certified_epsilon0": 16,
+          "certified_epsilon1": 0,
+          "attack_completed": true,
+          "attack_counterexamples": 15,
+          "attack_surviving_correct": 1,
+          "training_seconds": 393.8801250560001,
+          "verification_wall_seconds": 148.7327855429994,
+          "model_sha256": "cad8bed518dc91cf681ac39f6f176e72a3630303bed3b2a32d35d645eace898d",
+          "validation_correct": 522,
+          "true_robust_correct_panel_bounds": [
+            0,
+            1
+          ],
+          "unresolved_correct_indices": [
+            4398
+          ],
+          "attack_queries": 864,
+          "attack_seconds": 26.92389218099993
+        }
+      },
+      "decision": "prespecified_gate_failed; no broad scaling or final testing supported",
+      "analysis_status": "posthoc descriptive review, no new optimization or attack search",
+      "certificate_diagnostics": {
+        "distinct_training_recordings": 73,
+        "training_recording_fraction": 0.009923871669385536,
+        "lp_margin_min_median_max": [
+          -162.2859793209155,
+          -88.73433741043014,
+          -58.40453524835017
+        ],
+        "scaled_lp_to_clean_gradient_ratio_min_median_max": [
+          1.312904151886361,
+          1.998095999804831,
+          3.8755360818130904
+        ],
+        "all_hidden_gradients_nonzero": true,
+        "lp_values_are_certificates": false
+      }
+    },
+    "paired_development": {
+      "status": "complete",
+      "initial": {
+        "nominal_accuracy": 1.0,
+        "common_bank_accuracy": 0.0,
+        "common_bank_strict_margin_survival": 0,
+        "mean_common_bank_worst_margin": -1.8591158390045166,
+        "certified": 0,
+        "mean_certificate_lower": -164.63250994682312
+      },
+      "arms": {
+        "frozen": {
+          "nominal_accuracy": 1.0,
+          "common_bank_accuracy": 0.5,
+          "common_bank_strict_margin_survival": 2,
+          "mean_common_bank_worst_margin": -0.7305128574371338,
+          "certified": 0,
+          "mean_certificate_lower": -162.4590916633606,
+          "actual_updates": 12,
+          "logical_attack_queries": 320,
+          "training_seconds": 1.3792235530017933,
+          "attack_seconds": 6.065955038993707
+        },
+        "refreshed": {
+          "nominal_accuracy": 1.0,
+          "common_bank_accuracy": 0.5,
+          "common_bank_strict_margin_survival": 2,
+          "mean_common_bank_worst_margin": -0.6596269607543945,
+          "certified": 0,
+          "mean_certificate_lower": -162.47465300559998,
+          "actual_updates": 12,
+          "logical_attack_queries": 320,
+          "training_seconds": 1.3264348930060805,
+          "attack_seconds": 5.869289093003317
+        }
+      },
+      "refreshed_minus_frozen_mean_bank_margin": 0.07088589668273926,
+      "sampled_planning_signal": false,
+      "actual_attack_queries": 560,
+      "auxiliary_lp_solves": 48,
+      "common_bank_checks": 1275,
+      "full_training_gate_open": false,
+      "interpretation": "Two paired 12-step fitting continuations from the audited guarded-training checkpoint. Same caps, gradient updates and logical checkpoint attack budgets; initial search shared. Search on frozen arm is diagnostic only. Final common bank is the union of all sampled candidates from both arms and shared initialization, including historical attacks. Survival is sampled, not certified robustness. Endpoint certificates are newly built center count cuts for two neurons, with exact all-rival support. Certificates are evaluation only. No held-out data, exhaustive search, training speedup, significance or publication-readiness claim."
+    },
+    "terminal_diagnostic": {
+      "status": "complete",
+      "ids": [
+        4840,
+        4339
+      ],
+      "fixed_model": true,
+      "parameters_updated": false,
+      "training_performed": false,
+      "auxiliary_lp_solves": 64,
+      "all_rival_lp_solves": 38,
+      "total_lp_solves": 102,
+      "baseline_box_certified": 0,
+      "cut_box_certified": 0,
+      "joint_lp_certified": 0,
+      "final_certified": 0,
+      "decision": "STOP_REPEATED_TRAINING_VARIANTS_AND_REASSESS_METHOD",
+      "decision_requires_independent_audit": true,
+      "full_training_gate_open": false,
+      "examples": [
+        {
+          "index": 4840,
+          "prior_sampled_min_margin": "116683/262144",
+          "baseline_box_lower": "-182471081/1048576",
+          "cut_box_lower": "-35070861/262144",
+          "joint_lp_lower": "-54433330098128190047460403075429174346209/680564733841876926926749214863536422912",
+          "final_lower": "-54433330098128190047460403075429174346209/680564733841876926926749214863536422912",
+          "worst_joint_rival": 15,
+          "worst_lp_numerical_margin": -79.98259003349295,
+          "worst_lp_primal_diagnostics": {
+            "fractional_spike_variables": 1992,
+            "fractional_assignment_variables": 484,
+            "numerical_primal_not_exact_witness": true
+          }
+        },
+        {
+          "index": 4339,
+          "prior_sampled_min_margin": "767663/1048576",
+          "baseline_box_lower": "-41108433/262144",
+          "cut_box_lower": "-16192211/131072",
+          "joint_lp_lower": "-6511735625696990122445833001488811897599/85070591730234615865843651857942052864",
+          "final_lower": "-6511735625696990122445833001488811897599/85070591730234615865843651857942052864",
+          "worst_joint_rival": 18,
+          "worst_lp_numerical_margin": -76.5450844205504,
+          "worst_lp_primal_diagnostics": {
+            "fractional_spike_variables": 1617,
+            "fractional_assignment_variables": 357,
+            "numerical_primal_not_exact_witness": true
+          }
+        }
+      ],
+      "interpretation": "One terminal bounded fixed-control diagnostic on two post hoc sampled-bank survivors. Eight target-free neurons and prefixes 64/128; every one of nineteen rivals solved with shared event, capacity, recurrence, spike-hull and integer-count constraints. Exact corrected duals plus exact original-readout correction determine certificates. Numerical fractional LP solutions are diagnostics, not exact adversarial witnesses. Negative bounds do not prove non-robustness or impossibility of a different verifier. No holdout, training, automatic extension, publication-readiness claim or exhaustive SHD attack enumeration."
+    }
+  },
+  "warning": "Archive/notebook counts are not independent experiments. Repeated/duplicate uploads retained for provenance. Negative outcomes retained. No new experiment or comprehensive source rerun performed by this archive operation."
+}

@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "notebook_code_cells_syntax_checked": 5,
+  "cases": [
+    {
+      "case": "renamed_duplicate_filename",
+      "expected_accept": true,
+      "actual_accept": true,
+      "error": null
+    },
+    {
+      "case": "html_disguised_as_zip",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: The upload is not a complete ZIP. Download the Phase 6B corrective training project again."
+    },
+    {
+      "case": "truncated_zip",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: The upload is not a complete ZIP. Download the Phase 6B corrective training project again."
+    },
+    {
+      "case": "wrong_phase_or_missing_entrypoint",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "FileNotFoundError: Wrong project archive: the Phase 6B corrective training entrypoint is missing."
+    },
+    {
+      "case": "missing_manifest",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "FileNotFoundError: The project integrity manifest is missing."
+    },
+    {
+      "case": "altered_config",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: File integrity mismatch: configs/phase6b.json"
+    },
+    {
+      "case": "modified_manifest",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: Notebook and ZIP do not match. Use the matching Phase 6B corrective training pair."
+    },
+    {
+      "case": "unsafe_path",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: Unsafe archive entry."
+    },
+    {
+      "case": "duplicate_member",
+      "expected_accept": false,
+      "actual_accept": false,
+      "error": "ValueError: ZIP has duplicate paths."
+    }
+  ]
+}

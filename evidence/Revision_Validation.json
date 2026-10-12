@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "table_rows": 28,
+  "original_evidence_hashes": 63,
+  "figures": 5,
+  "figure_source_summaries": 5,
+  "bibliographic_entries": 27,
+  "scholarly_works_including_preprints": 26,
+  "code_repositories": 1,
+  "all_entries_cited": true,
+  "historical_training_arms_crosschecked": 3,
+  "historical_checkpoint_count": 3,
+  "new_training_or_verification_experiments": false,
+  "validation_scope": "Archive integrity and manuscript/figure/source consistency; not an independent mathematical or implementation proof."
+}

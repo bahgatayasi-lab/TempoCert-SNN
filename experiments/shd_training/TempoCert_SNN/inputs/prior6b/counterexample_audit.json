@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "independent_fraction_witnesses": 12,
+  "epsilon": 1,
+  "preserved_per_line_counts": true,
+  "all_negative_target_margins": true,
+  "all_prediction_changes_verified": true,
+  "model_unchanged": true,
+  "records": [
+    {
+      "index": 717,
+      "label": 1,
+      "prediction": 19,
+      "exact_margin": "-14562654677/17179869184"
+    },
+    {
+      "index": 6505,
+      "label": 4,
+      "prediction": 1,
+      "exact_margin": "-14109351369/17179869184"
+    },
+    {
+      "index": 6928,
+      "label": 11,
+      "prediction": 15,
+      "exact_margin": "-6976747681/2147483648"
+    },
+    {
+      "index": 2802,
+      "label": 16,
+      "prediction": 2,
+      "exact_margin": "-28914673665/8589934592"
+    },
+    {
+      "index": 6487,
+      "label": 18,
+      "prediction": 8,
+      "exact_margin": "-17436504917/8589934592"
+    },
+    {
+      "index": 108,
+      "label": 3,
+      "prediction": 2,
+      "exact_margin": "-9075968579/8589934592"
+    },
+    {
+      "index": 3243,
+      "label": 5,
+      "prediction": 13,
+      "exact_margin": "-2344604357/4294967296"
+    },
+    {
+      "index": 4936,
+      "label": 6,
+      "prediction": 16,
+      "exact_margin": "-1161301729/8589934592"
+    },
+    {
+      "index": 5028,
+      "label": 13,
+      "prediction": 9,
+      "exact_margin": "-5333105501/8589934592"
+    },
+    {
+      "index": 6714,
+      "label": 10,
+      "prediction": 0,
+      "exact_margin": "-9874906907/17179869184"
+    },
+    {
+      "index": 4289,
+      "label": 12,
+      "prediction": 11,
+      "exact_margin": "-2638145083/8589934592"
+    },
+    {
+      "index": 5137,
+      "label": 15,
+      "prediction": 2,
+      "exact_margin": "-1189415625/2147483648"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "engineering_fixture": false,
+  "validation_examples": 800,
+  "certificate_panel_examples": 20,
+  "complete_calls": 300,
+  "planned_calls": 300,
+  "replay_checks": 2100,
+  "independent_fraction_examples": 2,
+  "observed_violations": 0,
+  "official_test_evaluated": false,
+  "feasibility_passed": false,
+  "limitations": "Finite replay and arithmetic checks do not prove universal soundness or Q1 readiness. Incomplete calls remain uncertified; exact-real guarantees do not cover GPU rounding."
+}

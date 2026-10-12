@@ -1,0 +1,21 @@
+clean_continuation epoch 1 examples 40 CE 2.9999 seconds 0.0
+clean_continuation epoch 2 examples 40 CE 2.998 seconds 0.0
+timing_adversarial epoch 1 examples 40 CE 2.9997 seconds 0.0
+timing_adversarial epoch 2 examples 40 CE 2.998 seconds 0.1
+/workspace/scratch/1321b8505bce/phase6b_training_fixture/project/scripts/multiclass_lp.py:95: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  p=assemble(tm,ctx,target,competitor);bounds=p['bounds'];res=linprog(p['c'],A_ub=p['Aub'],b_ub=p['bub'],A_eq=p['Aeq'],b_eq=p['beq'],bounds=bounds,method=solver,options={'primal_feasibility_tolerance':tolerance,'dual_feasibility_tolerance':tolerance,'time_limit':time_limit,'threads':1})
+certificate_aware epoch 1 examples 40 CE 2.9999 seconds 0.0
+certificate_aware epoch 2 examples 40 CE 2.998 seconds 0.1
+All continuation attempts recorded.
+clean_continuation completed certificate radius 0
+clean_continuation completed certificate radius 1
+clean_continuation {'training_complete': True, 'status': 'evaluation_complete', 'accuracy': 0.05, 'validation_n': 20, 'predicted_classes': 4, 'panel_n': 20, 'panel_clean_correct': 1, 'capacity_completion': 1.0, 'certified_epsilon0': 1, 'certified_epsilon1': 1, 'attack_completed': True, 'attack_counterexamples': 0, 'attack_surviving_correct': 1, 'training_seconds': 0.01673151599970879, 'verification_wall_seconds': 4.638767577002, 'model_sha256': 'ed02379151886f1b39b617d35c533debe26c8c89ca64fe7e7636b66a94f7bba1'}
+timing_adversarial completed certificate radius 0
+timing_adversarial completed certificate radius 1
+timing_adversarial {'training_complete': True, 'status': 'evaluation_complete', 'accuracy': 0.05, 'validation_n': 20, 'predicted_classes': 4, 'panel_n': 20, 'panel_clean_correct': 1, 'capacity_completion': 1.0, 'certified_epsilon0': 1, 'certified_epsilon1': 1, 'attack_completed': True, 'attack_counterexamples': 0, 'attack_surviving_correct': 1, 'training_seconds': 0.058174311998300254, 'verification_wall_seconds': 4.741637574996275, 'model_sha256': '0c0825ba76a725ecef220ba2b92bbd790f2a5cfd9330787e1514184f0cd9158f'}
+certificate_aware completed certificate radius 0
+certificate_aware completed certificate radius 1
+certificate_aware {'training_complete': True, 'status': 'evaluation_complete', 'accuracy': 0.05, 'validation_n': 20, 'predicted_classes': 4, 'panel_n': 20, 'panel_clean_correct': 1, 'capacity_completion': 1.0, 'certified_epsilon0': 1, 'certified_epsilon1': 1, 'attack_completed': True, 'attack_counterexamples': 0, 'attack_surviving_correct': 1, 'training_seconds': 0.05438588900142349, 'verification_wall_seconds': 4.8452777639977285, 'model_sha256': '9a26ded3e908464575ae65e1c26ebd3537c1fc2677b6aa0a2f4ea51abf90345f'}
+All retained arms evaluated.
+{'status': 'passed', 'validation_exact_queries': 60, 'attack_exact_replays': 18, 'independent_fraction_witnesses': 0, 'independent_fraction_nominal': 6, 'complete_capacity_calls': 120, 'all_arms_retained': True, 'training_validation_disjoint': True, 'official_test_evaluated': False, 'limitations': 'Finite audit; no universal floating-point deployment guarantee, significance or publication-readiness claim.'}
+Twenty-class end-to-end engineering fixture passed.

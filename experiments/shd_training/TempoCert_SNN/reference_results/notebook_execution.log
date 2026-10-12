@@ -1,0 +1,11 @@
+timing_adversarial planning gate: NOT PASSED
+Checks: {'all_training_complete': True, 'useful_accuracy': False, 'clean_accuracy_preserved': True, 'nonconstant': False, 'capacity_completion': True, 'nonzero_certified_correct': False, 'more_certificates_than_clean': False, 'adaptive_attack_completed': True, 'sampled_survival': False}
+certificate_aware planning gate: NOT PASSED
+Checks: {'all_training_complete': True, 'useful_accuracy': False, 'clean_accuracy_preserved': True, 'nonconstant': False, 'capacity_completion': True, 'nonzero_certified_correct': False, 'more_certificates_than_clean': False, 'adaptive_attack_completed': True, 'sampled_survival': False}
+Independent audit: passed
+Return all outcomes. No larger experiment has been started.
+Results: phase6b_training_notebook_qa_9c83i3nn.zip Bytes: 2198
+Return this ZIP without editing its contents. Keep failed outcomes too.
+logger passed
+Subprocess deadline reached; preserving partial results.
+Notebook display, export and subprocess checks passed.

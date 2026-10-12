@@ -1,0 +1,49 @@
+TempoCert-SNN — Bounded Follow-up Experiment Plan
+Date: 2026-10-11
+Status: protocol proposal frozen for review; not an executed new experiment.
+
+Objective
+Determine whether dependence lost in event assignments or spike hulls limits verifier tightness, and whether a small sound partition improves the cost/accuracy trade-off beyond integer count cuts. This replaces repetition of the existing training recipe.
+
+Block A — exact mechanism and cost attribution (next implementation target)
+Retain the original 24 cases as a labelled development suite. Generate an additional fixed 64-case factorial suite before outcomes: T in {4,8}, H in {2,4}, events in {2,4}, signed or nonnegative input weights, four fixed seeds {70111,70123,70141,70157}. Use two input lines, three output classes, epsilon=1, dyadic weights, the same delayed soft-reset hard semantics, and zero parameter radius. Generate legal original event positions without outcome-based rejection. Save every model and instance before solving. Do not compare a zero-radius new result directly to the old rho=0.005 record; recompute matched comparators.
+
+Compare on exactly the same model/instance:
+A0: envelope/count support, with no auxiliary LP.
+A1: shared-event coupled margin LP.
+A2: A1 plus integer count cuts at midpoint and final time for all toy neurons.
+A3: A2 plus one event partition into all permitted destination bins.
+A4: A2 plus one uncertain spike partition into s=0/s=1.
+Event selection is descending number of allowed destinations, ties by event index. Spike selection is descending pre-solve interval width among uncertain spike variables, ties by time then neuron. If no candidate exists, report identity/no-op. Do not use exact oracle outcomes to choose branches, cuts, seeds or readouts. Each case retains all rival objectives.
+
+Proof and implementation gates precede data runs: child coverage, parent-bound fallback, exact corrected child duals, outward bounds, threshold equality and empty/collision controls. Every exact legal trajectory must be feasible in its matching child. A numerical infeasibility return cannot prune a branch unless independently proved; otherwise retain the parent bound for that child. For each rival use max(parent lower, min child lower); then minimum over all rivals. Timeouts are abstentions/fallbacks, not dropped cases.
+
+Enumerate every legal schedule for ground truth; ceiling 10,000 schedules per case. More schedules makes the case incomplete, never silently sampled. Retain incomplete cases and count them in completion coverage. Budget ceilings: at most 2,640 LP calls for 88 cases (up to 16 auxiliary plus 2 root, 2 cut, 6 event-child and 4 spike-child calls per case); at most 10 seconds per LP; shared producer ceiling 3,600 seconds. Audit time is separate. No additional depth, seeds or horizon on timeout. Every requested LP and every fallback is logged.
+
+Report exact per-rival minima, global lower bounds, true gaps, robust truth, certificates, false positives, marginal gain over A2, auxiliary/main calls, elapsed time and solver failure rates. Use paired tables, not different favorable subsets. Branch arms have greater work budgets; add a runtime-versus-tightness curve and do not describe them as computation-matched unless a matched budget implementation is actually tested. Fix whether timing includes setup, exact enumeration and audit.
+
+Predefined engineering progression gate (not statistical significance): zero audited invalid bounds or missing legal trajectories; completion at least 90% of the 64 new cases; at least 10% mean true-gap reduction over A2 for an arm when A2's mean gap is nonzero, with mean verification time no more than twice A2. If A2 has zero mean gap, branching has no tightness need and cannot pass by a division-by-zero convention. A minimum of two additional certificates on the 64-case suite is a stronger optional signal. Keep the originally chosen arm-selection rule: among qualifying arms choose the lowest mean time, tie by higher certificate count then event partition. Retain all results. If no arm qualifies, stop that branch and report the result; do not launch Block B for it.
+
+Block B — broader fixed-model development evaluation (conditional on A)
+Freeze one model checkpoint before example selection and all comparison outcomes. Select exactly 20 development examples, one per SHD class, by a fixed hash rule and publish IDs/selection metadata before solving. Do not filter for nominal correctness, attack survival or favorable bounds. All are development data; no generalization claim is permitted. Data access and model architecture must be pinned in the Colab package before implementation.
+
+Use all twenty classes and all nineteen rivals. Compare count support, coupled LP, four-neuron final-count cuts and the single arm selected by A. Rank neurons by envelope uncertainty, tie by index. Reuse one root LP per rival across methods. Branch depth stays one. Maximum 2,060 LP calls if an event has three destinations (103 per example: 8 auxiliary, 19 uncut-root, 19 cut-root and 57 child-margin solves); per-LP ceiling 10 seconds; producer ceiling 5,400 seconds. Count solver/setup cost and all incomplete cases. No automatic extra neurons, depth or examples.
+
+Planning gate: every available independent audit passes, completion at least 90%, and at least two additional certified-correct examples relative to the uncut coupled LP among all twenty selected cases, with mean verification time at most twice the uncut coupled LP. This small exposed panel is still not confirmatory evidence. A failure does not justify a blind training sweep. If no extra certificates but a consistent scalable bound improvement exists, revise the verifier claim explicitly and assess whether the evidence supports a useful methods/limits paper.
+
+Run a finite legal attack bank on the same fixed examples for separation of witnessed failure from unresolved cases. Report legal witnesses, certificates and unresolved cases separately. Never label the unresolved set robust or an upper attack bound a true optimum. Count-linear and temporal-linear retained controls belong in the paper; any new comparative claims require a common preprocessing/threat and an auditable training/evaluation budget.
+
+Block C — conditional confirmation for a submission
+After A and B establish useful feasibility, freeze the final method and a holdout/exposure manifest. The prior 144 official-test IDs and speaker-overlapping development usage must be reconciled from logs. Do not call the whole official test set untouched. A fresh dataset or a demonstrably unexposed evaluation cohort may be required. Selection must precede final outcomes; do not use test feedback to revise the method.
+
+Predeclare at least three independent initialization seeds for model-training comparisons, class/speaker-aware splits, and one additional event dataset if the claim is cross-dataset. Native DVS data cannot silently inherit SHD's 32-line audio preprocessing; its capacity/address convention needs an explicit threat mapping. Final sample sizes and compute are fixed after pilot runtime estimates, not invented now. Report certified-correct accuracy over all examples, clean accuracy, finite attack outcomes, per-class recall, wall time, memory, timeout coverage and paired uncertainty intervals at the recording level. Repeated schedules are not independent samples.
+
+Training integration is optional and requires a distinct supported objective. If restored, match initialization, exposure and compute; log genuine hidden/readout certificate-gradient coverage. Positive certificate evaluation alone is not certificate-aware training. The existing sparse LP-gradient arm and later evaluation-only continuations must remain disclosed.
+
+Paper gate
+A completed submission needs audited mathematical claims, a precise literature distinction, useful controlled evidence and reproducible artifacts. Publication quartile or acceptance cannot be guaranteed. Draft Methods, exact-benchmark results, negative comparisons and Limitations now; defer success claims and the final abstract until the gates are resolved.
+
+Deliverable status
+This document specifies the next experiments; no Block A/B/C run, new Colab notebook or new training result is claimed in this reassessment. The experiment record is preserved separately with checksums and original uploaded bytes.
+
+Implementation clarification: completion requires exact enumeration and every requested LP successful, with no-op partitions allowed. All fallback cases remain in paired metrics and certificate denominators. Verification timing is cumulative standalone time: context/count support + required root solves + count-cut work + relevant partition work; it excludes exact enumeration, audit, dependencies and export. Every method includes context cost. This is an engineering gate; timing on tiny instances is hardware-sensitive, not statistical evidence.

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "C1",
+    "claim": "Restricted retiming certificate is conditionally sound",
+    "status": "Analytic conditional result",
+    "evidence": "Mathematical_Review_EN.txt and Soundness_Draft_EN.txt",
+    "limit": "Exact-real stored coefficients; finite enclosure and matrix correspondence assumptions; no mechanized or external proof review"
+  },
+  {
+    "id": "C2",
+    "claim": "Count cuts strengthen the coupled LP on Block A",
+    "status": "Observed",
+    "evidence": "Block A new_factorial A1/A2",
+    "limit": "64 constructed cases; fallback cases retained; not task accuracy"
+  },
+  {
+    "id": "C3",
+    "claim": "Integer rounding adds benefit over continuous count cuts",
+    "status": "Observed on three distinct internal suites",
+    "evidence": "Matched_Pilot_Colab_summary.json; Internal_Generalization_Summary.json; Fresh_Colab_confirmation_summary.json; corresponding audit records",
+    "limit": "Same assistant; no population significance or independent replication"
+  },
+  {
+    "id": "C4",
+    "claim": "Tested branching is useful",
+    "status": "Not supported",
+    "evidence": "Block A A3/A4 gate failure",
+    "limit": "No additional certificates; no branching expansion"
+  },
+  {
+    "id": "C5",
+    "claim": "The SHD SNN has useful certified robustness",
+    "status": "Not supported",
+    "evidence": "Corrective training and CountCutCost summaries",
+    "limit": "Zero epsilon-one panel certificates; attacks and incomplete count-cost run retained"
+  },
+  {
+    "id": "C6",
+    "claim": "The general OBBT or integer rounding principle is new",
+    "status": "Not claimed",
+    "evidence": "Rossig and Petkovic 2021, Section 5.3",
+    "limit": "Contribution is a problem-specific formulation and audited evaluation"
+  },
+  {
+    "id": "C7",
+    "claim": "The code is externally or formally verified",
+    "status": "Not established",
+    "evidence": "Separate same-assistant arithmetic and finite trajectory checks",
+    "limit": "Python/runtime trust remains; Colab reproduction is not external review"
+  },
+  {
+    "id": "C8",
+    "claim": "The study demonstrates dataset superiority or Q1 readiness",
+    "status": "Not established",
+    "evidence": "All available evidence",
+    "limit": "No official test, independent training seeds, unchanged published-verifier benchmark or journal decision"
+  },
+  {
+    "id": "C9",
+    "claim": "Matched exact SMT resolves all 32 exposed cases",
+    "status": "Observed and internally re-audited",
+    "evidence": "Uploaded symbolic Colab results and Colab review",
+    "limit": "New adapter; not unchanged published code; zero new independent models; no scaling claim"
+  },
+  {
+    "id": "C10",
+    "claim": "Fixed-slope soft-reset affine adaptation certifies fewer cases than R2 on the exposed suite",
+    "status": "Observed in uploaded Colab run and internally re-audited",
+    "evidence": "SCrown_Colab_adapter_audit.json and original uploaded archive",
+    "limit": "32 existing exposed cases; no optimized slopes, unchanged published code, independent samples or scaling claim"
+  },
+  {
+    "id": "C11",
+    "claim": "Fresh confirmation supports the rounding mechanism on 32 additional constructed models",
+    "status": "Observed in uploaded Colab run and internally re-audited",
+    "evidence": "Original_Fresh_Confirmation_Colab_Results.zip and Fresh_Colab_confirmation_summary.json",
+    "limit": "Same factor grid and assistant; no population significance, training or external review; Colab counts as a replay"
+  },
+  {
+    "id": "C12",
+    "claim": "Bounded coordinate slope search improves the matched affine transport adapter from 6 to 10 certificates on the reused confirmation cohort; R2 certifies 13",
+    "status": "Observed in same-workflow local replay",
+    "evidence": "Optimized_Affine_Summary.json; Optimized_Affine_Results.zip; Upstream_Semantics_Audit.json",
+    "limit": "Zero additional models; not global slope optimization, independent replication or full published S-CROWN reproduction"
+  }
+]

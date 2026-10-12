@@ -1,0 +1,13 @@
+{
+  "all_lp_python_sources_unchanged": true,
+  "changes": [
+    "frozen cohort/configuration/provenance",
+    "affine audit expected schedule total read from matched exhaustive reference"
+  ],
+  "external_replication": false,
+  "frozen_at_utc": "2026-10-12T06:09:04.600577+00:00",
+  "method_tuning": false,
+  "new_constructed_models": 32,
+  "source_manifest_sha256": "e3cd5e16c044db712dfe201e5f57ec0b295ca8aac013dcadb13023705ff6a6f0",
+  "status": "SOURCE_AND_INPUTS_FROZEN_BEFORE_FIRST_OUTCOME"
+}

@@ -1,0 +1,55 @@
+{
+  "source": {
+    "url": "https://zenkelab.org/datasets/shd/shd_train.h5.gz",
+    "compressed_md5": "d47c9825dee33347913e8ce0f2be08b0",
+    "compressed_sha256": "e95bdc00c03c36537ff587d85d14efeee14a01b3846e14a70defc7e8a14e387c",
+    "h5_sha256": "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1",
+    "examples": 8156
+  },
+  "splits": {
+    "train": 7356,
+    "validation": 800,
+    "panel": 20
+  },
+  "events_min": 299,
+  "events_median": 810.0,
+  "events_max": 1551,
+  "empty_examples": 0,
+  "failures": 0,
+  "totals": {
+    "raw_spikes": 63993588,
+    "outside_window": 0,
+    "within_window": 63993588,
+    "processed_events": 6706202,
+    "merged_same_band_bin": 57287386,
+    "occupied_lines": 260990
+  },
+  "train_speakers": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "validation_speakers": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "official_test_opened": false,
+  "split_sha256": "6cdc7e0e73a47cf30e8e3083db13832aa6517d00d3fe4d9ce35daf3ba00bb084",
+  "dataset_sha256": "3efe55dfa546ba56e64334691dc492774b217d526e1cc0925c33f35fd60bbd87",
+  "rows_sha256": "74b7ed57c0946d3a92355c0d373c6a140dfe14aa58d8f64300a8be82f97f915e"
+}

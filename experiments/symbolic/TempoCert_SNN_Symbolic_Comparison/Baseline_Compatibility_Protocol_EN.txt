@@ -1,0 +1,100 @@
+TempoCert-SNN — Published-Baseline Compatibility and Next Benchmark Protocol
+Date: 11 October 2026
+Status: source inspection and protocol preparation completed; benchmark not implemented or executed.
+Language: English. Review ownership: internal, same assistant.
+
+1. Are the experiments finished?
+
+The previously frozen internal protocols have completed. Their results, including negative SHD findings and unsuccessful branching, remain final for those protocols. No new training sweep is prescribed here. The paper's comparative evaluation remains incomplete: it does not yet establish superiority over a matched published verifier. Writing a manuscript does not close this evidence gap.
+
+This document completes the next source-compatibility assessment and defines the bounded implementation/run task. It contains no new numerical results. It is not a replacement for the executable benchmark.
+
+2. Primary sources inspected and compatibility
+
+A. Liang et al., NeurIPS 2022, S-IBP / S-CROWN.
+The paper's Equation (3) uses a multiplicative reset-to-zero temporal update. Its spike-input treatment bounds selected uncertain cells; Section 3.2 expressly limits the guarantee to the chosen unstable locations. TempoCert uses delayed threshold-subtraction reset and shared legal event assignments. Thus model operators and input domains require alignment before a numerical comparison.
+The official author repository was located and its repository overview inspected. Its README identifies operation-bound modules. The bound-layer page was retrieved, but a complete commit-pinned implementation audit and execution were not completed. Do not report that code is absent or that the method was reproduced.
+Decision: closest deterministic relaxation candidate, but no plug-in equivalence established. A soft-reset adaptation must be labelled as an adaptation, with its containment proof and operator changes disclosed.
+Paper:
+https://papers.neurips.cc/paper_files/paper/2022/file/42bc612558891859b1b8717051f2c7b0-Paper-Conference.pdf
+Author code:
+https://github.com/liangling76/certify_snn
+
+B. Mukhoty et al., ICLR 2024, CertifiedSNN.
+The official paper describes Bernoulli rate encoding, randomized smoothing and l1-bounded input perturbations. The author repository contains training and certification entry points. This is a statistical guarantee for a randomized classifier, rather than deterministic invariance of a fixed raster under legal count-preserving retiming.
+Decision: related-work comparator; no shared certificate-count ranking without a new common property. Do not equate statistical failure probability with a deterministic exact-real certificate.
+Paper:
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/ca24eb48806df3af49e5ac59d8a46f67-Abstract-Conference.html
+Author code:
+https://github.com/BhaskarMukhoty/CertifiedSNN
+
+C. Banerjee author SMT implementation.
+The inspected advRobustness.py counts Boolean input disagreements with a nominal raster and constrains their total by delta. Its output query compares accumulated output spikes. This observable file therefore needs a different input property and a network/readout adapter for our query. This finding concerns the inspected file, not every variant of the publication.
+The file branches on sat and otherwise prints robustness. Any adaptation must separately handle unsat and unknown: unknown/timeouts cannot become robustness claims.
+Decision: useful exact symbolic baseline family; adapting the encoding is required. It is not an unchanged reproduction.
+Inspected code:
+https://github.com/Soham-Banerjee/SMT-Encoding-for-Spiking-Neural-Network/blob/main/advRobustness.py
+
+D. Seong et al. temporal SMT verification.
+The public repository describes separate rate-coded baseline and S4NN temporal-coded paths. Repository discovery and README inspection do not establish that either path matches the current delayed soft-reset/count-readout network.
+Decision: retain as a candidate for subsequent operator-level audit, not an already eligible numerical baseline. The live repository may contain material newer than the paper; source selection must pin the intended version.
+Author code:
+https://github.com/brseong/SNN-Verification-Optimization
+Paper:
+https://arxiv.org/abs/2408.10900
+
+3. Selected immediate implementation task
+
+Build a matched exact-real symbolic adapter in the SMT verification family, with explicit attribution to the published family and a complete list of adaptations. Its purpose is to check robustness decisions and measure bounded computational cost on identical instances. It does not by itself establish superiority over published S-CROWN or reproduce the authors' original benchmark.
+
+Use the existing 32 internal-generalization cases unchanged. These are exposed development cases, not a fresh prospective confirmation sample. Reuse their exact stored binary64 coefficients as rational constants. Record input hashes and the adapter's source hash before execution. Do not select subsets based on previous successes, change seeds, or count this run as 32 new independent models.
+
+Target semantics:
+- Capacity-one unit events, original input line preserved.
+- One legal integer destination per event in its clipped symmetric jitter window.
+- No insertion, deletion, amplitude changes or added ordering restriction.
+- One hidden layer, zero initial state, delayed soft reset:
+  u[t] = beta*u[t-1] + W*x[t] + b - theta*s[t-1].
+- Inclusive firing s[t] = 1 iff u[t] >= theta.
+- Stored parameters interpreted as exact real numbers.
+- Same count-linear readout and nominal target as the frozen suite.
+- All rival margins strictly positive; a tie is a counterexample to this property.
+
+Encoding:
+Introduce Boolean assignment variables, one-hot per event, with capacity constraints per input line/time. Occupancy is their integer sum. Encode membrane states using exact rational linear arithmetic and firing with an exact if-then-else; do not use the LP firing hull. Encode class margins using exact original readout differences. This construction is a new adapter for our semantics.
+
+4. Validation before performance measurements
+
+Complete six existing boundary controls, including inclusive threshold and zero leak. Fix legal event assignments and compare every hidden state, spike and readout with the Fraction-based hard simulator on all 5,054 existing legal schedules. Compare projected legal schedules, not merely their count: one-hot assignment validity and capacity must agree with the enumerator. These checks are finite evidence, not a universal formal proof.
+
+For each case ask whether any legal schedule has at least one rival margin <= 0.
+- sat: extract event destinations; independently replay with exact rationals and verify the violating margin. Reject unreplayable witnesses.
+- unsat: record symbolic robustness under the stated encoding/runtime assumptions.
+- unknown, timeout, exception: unresolved. Preserve the fixed denominator.
+Any disagreement with the exhaustive result, invalid witness or missing hard embedding stops the comparison and triggers an implementation investigation. Do not repair an instance and silently retain its earlier favorable timing.
+
+5. Bounded performance protocol
+
+After validation, freeze dependencies, solver version/options, host description, case order and source/input hashes. Use one cold recorded run, CPU-only. Cap each symbolic query at 10 seconds and the measurement run at 600 seconds elapsed time, enforced by a parent process with query cancellation. Log construction separately and include it in end-to-end cost. Validation is separate from performance and must have its own logged duration.
+
+Primary query: 32 existential robustness queries, one per case.
+Optional margin task: at most 64 exact minimizations, one per rival, under the same 600-second total measurement ceiling. Use Optimize or a proved finite-count search. Do not treat a feasible objective or an uncertified timeout incumbent as the exact optimum. Omit optional gap results where optimum certification is unavailable.
+
+Reexecute the unchanged TempoCert R0/R1/R2 producer on the same host using its existing frozen LP budget, timing policy and fallbacks. This is a reproduction and performance measurement, not new independent evidence. Report existing historical costs separately; cross-machine timing ratios are prohibited.
+
+Report case-level decisions, exact optimum when available, all unresolved outcomes, witness checks, invalid-bound checks, build/solve/audit/end-to-end costs, and certificate counts over 32. Pair results case by case. An exact solver can settle cases on which a relaxation abstains; that alone is not a surprising superiority result. Do not use the exact solver's decision as evidence of a larger certificate radius.
+
+6. Stopping and publication interpretation
+
+One bounded implementation/validation/run cycle is the immediate remaining experimental task. If semantic validation fails, stop measurement. If performance times out, retain incompleteness without increasing the budget or replacing cases. Negative comparative findings must enter the paper.
+
+A successful symbolic-adapter comparison closes only a restricted exact-decision/cost gap. It does not close the matched published-relaxation benchmark, larger-scale SHD verification, independent replication or full-method novelty questions. The S-CROWN adaptation remains a separate unresolved comparison if the final paper seeks a comparative relaxation-strength claim.
+
+There is no defensible exact count or completion date for all publication work yet. The useful stopping decision is to assess whether the bounded comparison materially supports the restricted verifier paper. If it does not, narrow the claims and publication target instead of starting an open-ended sequence of training experiments.
+
+7. Immediate outputs and next executable deliverable
+
+Completed now: compatibility assessment, candidate selection, exact semantic contract, validation requirements, measurement budget and stopping rules.
+Not completed now: source-pinned symbolic adapter, Colab notebook execution, matched numerical comparison or journal-readiness determination.
+Next executable deliverable: an English-only Colab notebook and source bundle that implements sections 3–5, records actual outputs and clearly labels the adapter provenance.
+

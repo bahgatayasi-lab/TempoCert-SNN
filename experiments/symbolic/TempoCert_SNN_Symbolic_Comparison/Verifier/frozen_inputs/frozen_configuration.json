@@ -1,0 +1,39 @@
+{
+  "additional_controls": "Fixed validity controls are outside the 32-case utility denominator.",
+  "betas": [
+    0.5,
+    1.0
+  ],
+  "classes": 3,
+  "epsilon_rule": "Use each case epsilon; there is no global epsilon override.",
+  "epsilons": [
+    1,
+    2
+  ],
+  "events": 4,
+  "expected_cases": 32,
+  "hidden": 4,
+  "horizons": [
+    7,
+    11
+  ],
+  "incomplete_rule": "Retain missing cases as abstentions in denominator 32; screen inconclusive if exact coverage incomplete.",
+  "independent_replication": false,
+  "lines": 2,
+  "lp_seconds": 2,
+  "max_lp_calls": 704,
+  "max_schedules": 10000,
+  "minimum_additional_certificates": 2,
+  "minimum_completion": 0.9,
+  "minimum_gap_reduction": 0.1,
+  "prefixes_rule": "ceil(T/2) and T, every hidden neuron.",
+  "protocol_id": "internal_count_obbt_v1",
+  "schedule_scope": "Common symmetric per-case jitter windows; capacity one; unit packets.",
+  "seeds": [
+    91283,
+    91309
+  ],
+  "target_rule": "Exact nominal winner; smallest class index on ties.",
+  "total_seconds": 180,
+  "validity_rule": "Every rival lower bound <= its exact optimum, not just zero false positive certificates."
+}

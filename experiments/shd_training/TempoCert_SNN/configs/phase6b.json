@@ -1,0 +1,57 @@
+{
+  "phase": "6B",
+  "revision": 1,
+  "classes": 20,
+  "units": 700,
+  "lines": 32,
+  "horizon": 128,
+  "window_seconds": 1.4,
+  "source": {
+    "url": "https://zenkelab.org/datasets/shd/shd_train.h5.gz",
+    "compressed_md5": "d47c9825dee33347913e8ce0f2be08b0",
+    "compressed_sha256": "e95bdc00c03c36537ff587d85d14efeee14a01b3846e14a70defc7e8a14e387c",
+    "h5_sha256": "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1",
+    "examples": 8156
+  },
+  "split_seed": 64001,
+  "panel_seed": 64003,
+  "validation_per_class": 40,
+  "panel_per_class": 1,
+  "model_seed": 64007,
+  "batch_seed": 64009,
+  "epochs": 20,
+  "batch_size": 128,
+  "hidden": 64,
+  "beta": 0.875,
+  "theta": 1.0,
+  "learning_rate": 0.001,
+  "linear_learning_rate": 0.01,
+  "weight_decay": 0.0001,
+  "temporal_block": 8,
+  "training_seconds": 2400,
+  "verification_seconds": 1800,
+  "worker_seconds": 60,
+  "worker_memory_mib": 2048,
+  "radii": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "raster_ibp",
+    "independent_event_transport",
+    "capacity_transport",
+    "count_linear",
+    "temporal_linear"
+  ],
+  "guard": 1e-09,
+  "max_support_cells": 150000000,
+  "max_count_cells": 10000000,
+  "gates": {
+    "minimum_validation_accuracy": 0.2,
+    "minimum_predicted_classes": 10,
+    "minimum_capacity_completion": 0.95,
+    "minimum_epsilon1_certified_correct": 1
+  },
+  "scope": "Development-only 20-class feasibility; one clean SNN and two linear controls; no certificate-aware training or final-test evaluation; fixed final epoch; post-preprocessing threat only."
+}

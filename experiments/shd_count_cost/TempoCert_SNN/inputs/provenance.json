@@ -1,0 +1,12 @@
+{
+  "source_run": "colab_6b_training_325e619c",
+  "source_archive_sha256": "90b2c759ef8e30de1393fd80d974e4d5ea39489bd15b6219978600b1a5bf0032",
+  "source_model_sha256": "5a7ab971cb3217386324810444fcd68902e2aafc2cbce236b8e5a0f947b38bae",
+  "selection": "All twenty examples in the prior exposed class-balanced development panel; no new filtering by nominal correctness, attack outcomes or verifier bounds.",
+  "model": "Frozen clean-continuation arm selected as control before new cut results.",
+  "exposed_development": true,
+  "holdout": false,
+  "known_prior_clean_correct": 16,
+  "known_prior_counterexamples": 15,
+  "known_robust_correct_upper_bound": 1
+}

@@ -1,0 +1,11 @@
+{
+  "case_inputs_frozen_before_outcomes": true,
+  "date": "2026-10-11",
+  "sha256": {
+    "Evidence_Consistency_Checks.json": "3cfee4675e5852d317bbd85edb242a3d339f8bfd65e530cd742b199431506cfb",
+    "Frozen_Confirmation_Cases.json": "34374e20cf5d234ce14946b78b0cf847d0a0ed26e3d226291eb490046e9c69ec",
+    "Frozen_Confirmation_Protocol.json": "0ce55f11d2b066b14ca4d138f8710f5c70ad530eaf2fecbe2684446fbbbc9cbe",
+    "original_generator_source_sha256": "6109eb441a6f095c2c7ce31f46030c95fd21ef0161a4952f193e68d83d3e8d3b"
+  },
+  "solver_sources_not_yet_frozen_for_this_cohort": true
+}

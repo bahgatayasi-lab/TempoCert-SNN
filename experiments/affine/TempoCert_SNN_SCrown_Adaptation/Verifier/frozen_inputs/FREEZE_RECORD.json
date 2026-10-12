@@ -1,0 +1,21 @@
+{
+  "frozen_at_utc": "2026-10-11T11:44:38.100997+00:00",
+  "status": "FROZEN_INPUTS_NO_OUTCOMES",
+  "protocol_id": "internal_count_obbt_v1",
+  "new_cases": 32,
+  "validity_controls": 6,
+  "independent_replication": false,
+  "external_review_completed": false,
+  "new_lp_solves": 0,
+  "source_and_input_sha256": {
+    "Frozen_Protocol_EN.txt": "f230834da156d7943c26acd72f7b3ca59c2631badf2a22129887e0f7d5e6abe4",
+    "Mathematical_Review_EN.txt": "60e4e77c42926522a4edaf0f56a1ac27ede9fe7743b2e28868323b6ff9860dbd",
+    "Original_Soundness_Draft_EN.txt": "9d7015f3e7ed880855c723fcb868a74b21a6c84dc6dbb34fb5ffa117717f2f1a",
+    "Reference_Verifier_Source_and_Pilot.zip": "de39bc437a99409927c8b0c662ab9f53614fa588dbe747cbce442e82849082e7",
+    "VERIFIER_SOURCE_SHA256.json": "a50ce638800c10b91e23ba28dee33cd59771cf4fb5c16b893d30dfa4cdb624fa",
+    "freeze_internal_retiming_protocol.py": "6109eb441a6f095c2c7ce31f46030c95fd21ef0161a4952f193e68d83d3e8d3b",
+    "frozen_cases.json": "7355c78ccd03b26151d3cefadf4b99622c6850e214138d24c66bba14eb9ca631",
+    "frozen_configuration.json": "8c54f6077a41959182190edf4860651dfaf70ff960226f780880862b389ef196",
+    "frozen_controls.json": "80ba1cf3b0b691864fee249983d1e728d4e8ad093773ac9479f03337b1817ee2"
+  }
+}

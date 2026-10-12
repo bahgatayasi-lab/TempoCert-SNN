@@ -1,0 +1,316 @@
+{
+  "phase": "6B",
+  "status": "evaluation_complete",
+  "validation": {
+    "snn": {
+      "n": 800,
+      "accuracy": 0.62,
+      "predicted_classes": 20,
+      "class_recall": [
+        0.4,
+        0.575,
+        0.85,
+        0.55,
+        0.375,
+        0.575,
+        0.975,
+        0.275,
+        0.75,
+        0.5,
+        0.675,
+        0.575,
+        0.625,
+        0.525,
+        0.475,
+        0.875,
+        0.75,
+        0.8,
+        0.975,
+        0.3
+      ]
+    },
+    "count_linear": {
+      "n": 800,
+      "accuracy": 0.375,
+      "predicted_classes": 20,
+      "class_recall": [
+        0.45,
+        0.3,
+        0.05,
+        0.075,
+        0.35,
+        0.425,
+        0.975,
+        0.15,
+        0.2,
+        0.35,
+        0.375,
+        0.225,
+        0.175,
+        0.325,
+        0.05,
+        0.525,
+        0.725,
+        0.575,
+        0.75,
+        0.45
+      ]
+    },
+    "temporal_linear": {
+      "n": 800,
+      "accuracy": 0.76875,
+      "predicted_classes": 20,
+      "class_recall": [
+        0.825,
+        0.375,
+        0.825,
+        0.7,
+        0.6,
+        0.7,
+        0.925,
+        0.85,
+        0.875,
+        0.8,
+        0.925,
+        0.9,
+        0.95,
+        0.575,
+        0.725,
+        0.7,
+        0.825,
+        0.825,
+        1.0,
+        0.475
+      ]
+    }
+  },
+  "panel": [
+    {
+      "epsilon": 0,
+      "method": "raster_ibp",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 14,
+      "certified_correct_fraction": 0.7,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.76146708999994,
+      "mean_seconds_complete": 0.03759221930000365
+    },
+    {
+      "epsilon": 0,
+      "method": "independent_event_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 14,
+      "certified_correct_fraction": 0.7,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 11.337294991000078,
+      "mean_seconds_complete": 0.3599017141000047
+    },
+    {
+      "epsilon": 0,
+      "method": "capacity_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 14,
+      "certified_correct_fraction": 0.7,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 32.369578559999866,
+      "mean_seconds_complete": 1.4163406165000025
+    },
+    {
+      "epsilon": 0,
+      "method": "count_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 10,
+      "certified_correct_fraction": 0.5,
+      "clean_accuracy": 0.5,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.559699383999771,
+      "mean_seconds_complete": 0.022409825949998206
+    },
+    {
+      "epsilon": 0,
+      "method": "temporal_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 17,
+      "certified_correct_fraction": 0.85,
+      "clean_accuracy": 0.85,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.9636938950001195,
+      "mean_seconds_complete": 0.04095158099999594
+    },
+    {
+      "epsilon": 1,
+      "method": "raster_ibp",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.510860482999931,
+      "mean_seconds_complete": 0.03527580560001127
+    },
+    {
+      "epsilon": 1,
+      "method": "independent_event_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 114.075636245,
+      "mean_seconds_complete": 5.5037939551499875
+    },
+    {
+      "epsilon": 1,
+      "method": "capacity_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 108.25231105200021,
+      "mean_seconds_complete": 5.215852786000011
+    },
+    {
+      "epsilon": 1,
+      "method": "count_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 10,
+      "certified_correct_fraction": 0.5,
+      "clean_accuracy": 0.5,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.459099498000171,
+      "mean_seconds_complete": 0.020313607750011897
+    },
+    {
+      "epsilon": 1,
+      "method": "temporal_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 2,
+      "certified_correct_fraction": 0.1,
+      "clean_accuracy": 0.85,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 11.6788691149996,
+      "mean_seconds_complete": 0.38498335459999283
+    },
+    {
+      "epsilon": 2,
+      "method": "raster_ibp",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.464999815000056,
+      "mean_seconds_complete": 0.03501784014999885
+    },
+    {
+      "epsilon": 2,
+      "method": "independent_event_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 191.83844357300006,
+      "mean_seconds_complete": 9.398142150399996
+    },
+    {
+      "epsilon": 2,
+      "method": "capacity_transport",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.7,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 173.07792585900006,
+      "mean_seconds_complete": 8.442587169249999
+    },
+    {
+      "epsilon": 2,
+      "method": "count_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 10,
+      "certified_correct_fraction": 0.5,
+      "clean_accuracy": 0.5,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 4.617298780999931,
+      "mean_seconds_complete": 0.022019047049991514
+    },
+    {
+      "epsilon": 2,
+      "method": "temporal_linear",
+      "n": 20,
+      "complete": 20,
+      "certified_correct": 0,
+      "certified_correct_fraction": 0.0,
+      "clean_accuracy": 0.85,
+      "status_counts": {
+        "complete": 20
+      },
+      "total_wall_seconds": 11.331858493000482,
+      "mean_seconds_complete": 0.37195903135001346
+    }
+  ],
+  "training": {
+    "complete": true,
+    "completed_epochs": 20,
+    "seconds": 117.310040281
+  },
+  "feasibility_checks": {
+    "fixed_training_complete": true,
+    "useful_clean_accuracy": true,
+    "nonconstant_predictions": true,
+    "capacity_completion": true,
+    "nonzero_certified_correctness": false
+  },
+  "feasibility_passed": false,
+  "decision": "Stop automatic expansion; diagnose the failed gate before any further training.",
+  "official_test_evaluated": false,
+  "publication_readiness_established": false,
+  "interpretation": "One seed; 20 development panel examples. Planning thresholds are not significance or publication criteria. Certificates apply to the exact-real model after preprocessing. Float32 predictions are reported separately."
+}

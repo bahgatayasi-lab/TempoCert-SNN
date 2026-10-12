@@ -1,0 +1,11 @@
+{
+  "protocol_id": "matched_symbolic_v1",
+  "expected_cases": 32,
+  "query_seconds": 10,
+  "measurement_seconds": 600,
+  "validation_seconds": 300,
+  "optional_margin_task": false,
+  "exposed_development_cases": true,
+  "independent_replication": false,
+  "published_implementation_reproduced": false
+}

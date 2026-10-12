@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    70111,
+    70123,
+    70141,
+    70157
+  ],
+  "epsilon": 1,
+  "trust_radius": 0.0,
+  "lp_seconds": 10,
+  "total_seconds": 3600,
+  "max_lp_calls": 2640,
+  "max_schedules": 10000,
+  "new_cases": 64,
+  "legacy_cases": 24,
+  "legacy_seed": 69041,
+  "minimum_completion": 0.9,
+  "minimum_gap_reduction": 0.1,
+  "maximum_time_ratio": 2.0,
+  "scope": "Block A only: original 24 labelled development controls plus 64 fixed-factorial dyadic cases. No training, SHD, holdout or automatic expansion."
+}
