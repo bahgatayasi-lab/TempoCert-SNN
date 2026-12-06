@@ -2,7 +2,7 @@
 
 ## Companion manuscript
 
-Bahgat Ayasi, Ángel M. García-Vico, Mohammad Maree, and Ahmad Ewes. *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. Manuscript prepared for submission to Neural Networks.
+Bahgat Ayasi, Ángel M. García-Vico, Mohammed Maree, and Ahmad Ewais. *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. Manuscript prepared for submission to Neural Networks.
 
 ## Computational evidence
 
