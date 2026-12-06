@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this research software using its immutable commit or release. The companion manuscript is not yet published."
+message: "Please cite the companion manuscript and identify the computational evidence by its immutable commit."
 title: "TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification"
 type: software
 authors:
@@ -12,3 +12,23 @@ authors:
     orcid: "https://orcid.org/0000-0003-1583-2128"
     affiliation: "University of Jaén and DaSCI, Spain"
 repository-code: "https://github.com/bahgatayasi-lab/TempoCert-SNN"
+preferred-citation:
+  type: unpublished
+  title: "TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification"
+  authors:
+    - family-names: Ayasi
+      given-names: Bahgat
+      orcid: "https://orcid.org/0000-0003-3430-9260"
+      affiliation: "Arab American University (AAUP), Palestine"
+    - family-names: García-Vico
+      given-names: Ángel M.
+      orcid: "https://orcid.org/0000-0003-1583-2128"
+      affiliation: "University of Jaén, Spain"
+    - family-names: Maree
+      given-names: Mohammad
+      orcid: "https://orcid.org/0000-0002-6114-4687"
+      affiliation: "Arab American University (AAUP), Palestine"
+    - family-names: Ewes
+      given-names: Ahmad
+      orcid: "https://orcid.org/0000-0003-0035-9374"
+      affiliation: "Arab American University (AAUP), Palestine"

@@ -10,6 +10,12 @@ The contribution is a restricted verification method: shared retiming assignment
 
 The [research data and code for the revised study](evidence/neural-networks-2026-12-06/README.md) include the N-MNIST and DVS Gesture experiments, the complete journal archive, replay instructions and checksums. The [DVS Gesture solver audit](evidence/neural-networks-2026-12-06/preview/solver_audit.json) records the 15 proven decisions and upper bound of 134 on the 230-clip development set. The matched count classifier guarantees 156.
 
+The companion manuscript is by Bahgat Ayasi, Ángel M. García-Vico, Mohammad Maree, and Ahmad Ewes. The [evidence snapshot cited in the manuscript](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) contains `TempoCert_Research_Data_and_Code.zip` in 62 checksummed parts. With Python 3.11 or later, run the following command from a clone of the repository to recreate the journal ZIP.
+
+```shell
+python evidence/neural-networks-2026-12-06/download_evidence.py
+```
+
 ## Quick start
 
 Use Python 3.12 in a fresh virtual environment. The packaging replay uses the environment recorded in `provenance/packaging_validation.json`; the original Colab environments remain in the original results.

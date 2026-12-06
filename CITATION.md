@@ -1,5 +1,11 @@
 # Citation
 
-Bahgat Ayasi and Ángel M. García-Vico. *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. Research software accompanying a manuscript prepared for submission.
+## Companion manuscript
 
-The author order and affiliations were supplied by the corresponding author. No accepted-publication status or DOI is claimed. When citing the eventual public release, record its verified URL, immutable commit and release tag. See `CITATION.cff` for author ORCID identifiers.
+Bahgat Ayasi, Ángel M. García-Vico, Mohammad Maree, and Ahmad Ewes. *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. Manuscript prepared for submission to Neural Networks.
+
+## Computational evidence
+
+Cite the [public evidence snapshot](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) alongside the manuscript when using the computational archive. The evidence commit is `6d71b149af1b163a02cb5ea8f8f266c6f6549622`.
+
+The software authors recorded for the original implementation are Bahgat Ayasi and Ángel M. García-Vico. The preferred manuscript citation and the authors’ ORCID identifiers are in [CITATION.cff](CITATION.cff).

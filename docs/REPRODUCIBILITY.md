@@ -1,5 +1,9 @@
 # Reproduction protocol
 
+## Reproduce the current journal archive
+
+The [version cited in the manuscript](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) contains the constructed and event-camera studies. From the repository root, run `python evidence/neural-networks-2026-12-06/download_evidence.py` using Python 3.11 or later. Open the resulting ZIP and follow its `README.txt` for the study-specific commands. The sections below document the original verifier and training studies.
+
 ## 1. Inspect saved evidence (no data download, no training)
 
 Run `python scripts/verify_artifact.py`. It checks package hashes, preserved source manifests, ZIP CRCs and key recorded numerical outcomes. It does not rerun training or certify proof correctness. The seven original verifier archives and the original SHD training archive preserve original outcomes. Do not overwrite them with reruns.

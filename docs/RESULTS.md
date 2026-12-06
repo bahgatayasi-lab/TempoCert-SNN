@@ -1,5 +1,17 @@
 # Recorded outcomes
 
+## Event-camera results in the Neural Networks submission
+
+| Experiment | Evaluation set | Verified result |
+|---|---|---|
+| N-MNIST, full-width study | 50 recordings | The bounds improved on all 50 recordings. The verifier certified zero decisions. |
+| DVS Gesture, original verifier | 33 windows | The verifier certified zero decisions. |
+| DVS Gesture, separate two-stage classifier | 230 development clips from five performers | For simultaneous one-bin retiming in 1.2 s windows, 15 correct decisions were proved robust for the primary checkpoint. Feasible retimings give an upper bound of 134. The matched invariant count classifier guarantees 156 on the same clips. |
+
+The official gesture test set was reserved. The [public evidence snapshot](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) includes clip-level outputs, saved models, replay instructions and solver records.
+
+## Constructed studies and exploratory SHD diagnostic
+
 These values describe the supplied original runs. A local rerun of the same cases is a replay, not additional evidence.
 
 | Study | Cases | Certificates | Interpretation |

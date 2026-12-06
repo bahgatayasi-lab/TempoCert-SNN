@@ -1,3 +1,8 @@
-Updated 12 October 2026. Authors, order, affiliations, professional contact details and ORCID identifiers are now supplied. The competing-interest statement is confirmed. Funding and allocation of CRediT roles still require author confirmation. The corresponding author has authorized the public repository at https://github.com/bahgatayasi-lab/TempoCert-SNN. The final upload is verified by matching all Git blob hashes to the local artifact. The reuse license is not selected.
+Neural Networks submission materials, 6 December 2026
 
-The fixed-slope sensitivity objection has been partially addressed by a completed bounded slope-search experiment: 6 to 10 affine certificates on 32 reused models, against 13 for R2, with exact exhaustive audit and zero invalid bounds. Two unmodified upstream forward-component checks demonstrate different reset and threshold semantics. This is not a full published-method comparison, a new cohort, or proof of dataset-level robustness. Scaling and a compatible end-to-end external baseline remain scientific limitations. No acceptance or Q1 guarantee is claimed. The paper is not administratively ready for submission unchanged.
+Manuscript authors in submission order: Bahgat Ayasi, Ángel M. García-Vico, Mohammad Maree, and Ahmad Ewes.
+
+The computational data and code are publicly available at the evidence snapshot cited in the manuscript:
+https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06
+
+The snapshot contains the checksummed research ZIP and instructions to reconstruct it. The primary manuscript states data availability and funding, lists author contributions, and includes the competing-interest and AI declarations. The Ministry of Science and Innovation (Spain) supported the work under Project PID2023-149511OB-I00.
