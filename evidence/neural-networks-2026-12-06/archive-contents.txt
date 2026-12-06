@@ -1,0 +1,11 @@
+TempoCert-SNN | Computational data and code
+Supplementary Material 2 for the Neural Networks submission
+
+01_original contains the original constructed cases, symbolic comparison, exploratory SHD inputs and outputs, scripts, notebooks and figure assets. See the supplied requirements for the relevant study.
+02_affine_comparison contains the matched S-CROWN-inspired slope study, original implementation component checks and its frozen numerical records.
+03_event_studies contains the N-MNIST and 300 ms gesture experiments. Each study retains its own directory structure and protocol. Study names distinguish optimization and confirmation cohorts.
+04_duration contains the 300 ms and 1.2 s grouped duration study, its saved and refitted Colab outputs and verification scripts.
+05_two_stage contains the larger gesture model, 230 development recordings as derived rasters, three temporal and three count-only spiking checkpoints, RBF SVM, clip-level predictions, solver results and training and verification scripts. See protocol.json, results/dev_summary.json and results/solver_audit.json. From 05_two_stage run python reproduce.py verify in a CPU environment with NumPy, SciPy, scikit-learn, PyTorch, SpikingJelly 0.0.0.0.14 and OR-Tools 9.15.6755. To retrain, run python reproduce.py train in a working copy. Model training replaces that copy's saved checkpoints. Archived inputs are sufficient for the saved-fit replay. The official gesture test recordings are outside this study.
+06_replay contains the local saved-mode and fresh-training validation of the final experiment. Scores and counts refer to the declared cohorts and threat in the manuscript.
+
+The source archive identifiers identify the historical experiments. SHA256SUMS.txt records the contents of this release. Existing software and data notices remain applicable. Raw recordings are available from the original dataset providers cited in the paper. For the deposited gesture source use https://doi.org/10.5281/zenodo.8060604 .

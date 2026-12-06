@@ -6,6 +6,10 @@ This is a research artifact prepared for journal submission. It is not an accept
 
 The contribution is a restricted verification method: shared retiming assignments, sound prefix-count bounds and integer rounding for delayed subtractive-reset LIF networks. It does not establish successful certified training on SHD or a complete reproduction of published S-CROWN.
 
+## Neural Networks submission evidence
+
+The [research data and code for the revised study](evidence/neural-networks-2026-12-06/README.md) include the N-MNIST and DVS Gesture experiments, the complete journal archive, replay instructions and checksums. The [DVS Gesture solver audit](evidence/neural-networks-2026-12-06/preview/solver_audit.json) records the 15 proven decisions and upper bound of 134 on the 230-clip development set. The matched count classifier guarantees 156.
+
 ## Quick start
 
 Use Python 3.12 in a fresh virtual environment. The packaging replay uses the environment recorded in `provenance/packaging_validation.json`; the original Colab environments remain in the original results.

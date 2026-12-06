@@ -1,0 +1,32 @@
+{
+ "tiny": {
+  "binary_masks": 320,
+  "reachable_rasters": 4860,
+  "unit_intervals": 2400
+ },
+ "endpoint_rasters": 460,
+ "native_logit_vectors": {
+  "count_71001": 690,
+  "count_71003": 690,
+  "count_71009": 690,
+  "temporal_71001": 690,
+  "temporal_71003": 690,
+  "temporal_71009": 690
+ },
+ "train_dev_raster_overlap": 0,
+ "parameters": 175471,
+ "cpu_forward": {
+  "median_ms": 0.5810649999999999,
+  "p95_ms": 0.6667257999999999
+ },
+ "cpu_certificate": {
+  "median_ms": 0.7740955,
+  "p95_ms": 0.8654671499999999
+ },
+ "python": "3.12.16",
+ "torch": "2.8.0+cpu",
+ "numpy": "2.3.5",
+ "native_lif": "0.0.0.0.14",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "affinity_threads": 1
+}

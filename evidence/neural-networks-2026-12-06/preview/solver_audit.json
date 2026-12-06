@@ -1,0 +1,30 @@
+{
+ "ortools": "9.15.6755",
+ "toy_cpsat": {
+  "OPTIMAL": 12,
+  "INFEASIBLE": 4
+ },
+ "solver_status": {
+  "IDENTITY": 11,
+  "UNKNOWN": 18,
+  "INFEASIBLE": 4
+ },
+ "interval_status": {
+  "true": {
+   "INFEASIBLE": 2
+  },
+  "false": {
+   "UNKNOWN": 18,
+   "IDENTITY": 11,
+   "INFEASIBLE": 2
+  }
+ },
+ "panel_both": 4,
+ "all_both": 15,
+ "all_upper": 134,
+ "panel_upper": 20,
+ "new_covered_beyond_svm": 0,
+ "union_need_timing": 0,
+ "nominal_correct_with_endpoint_failure": 8,
+ "panel_nominal_correct_with_endpoint_failure": 2
+}

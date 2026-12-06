@@ -1,0 +1,544 @@
+{
+ "n": 230,
+ "users": {
+  "user02": 54,
+  "user03": 44,
+  "user14": 44,
+  "user16": 44,
+  "user21": 44
+ },
+ "metrics": {
+  "rbf": {
+   "total": 156,
+   "panel": 25,
+   "by_user": {
+    "user02": 36,
+    "user03": 36,
+    "user14": 25,
+    "user16": 32,
+    "user21": 27
+   },
+   "macro": 0.6787878787878788
+  },
+  "count_71001": {
+   "clean": {
+    "total": 140,
+    "panel": 19,
+    "by_user": {
+     "user02": 34,
+     "user03": 33,
+     "user14": 24,
+     "user16": 27,
+     "user21": 22
+    },
+    "macro": 0.6077441077441078
+   },
+   "cert": {
+    "total": 140,
+    "panel": 19,
+    "by_user": {
+     "user02": 34,
+     "user03": 33,
+     "user14": 24,
+     "user16": 27,
+     "user21": 22
+    },
+    "macro": 0.6077441077441078
+   },
+   "off_clean": {
+    "total": 140,
+    "panel": 19,
+    "by_user": {
+     "user02": 34,
+     "user03": 33,
+     "user14": 24,
+     "user16": 27,
+     "user21": 22
+    },
+    "macro": 0.6077441077441078
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 26,
+    "panel": 3,
+    "by_user": {
+     "user02": 6,
+     "user03": 5,
+     "user14": 7,
+     "user16": 2,
+     "user21": 6
+    },
+    "macro": 0.11313131313131315
+   },
+   "loss_svm": {
+    "total": 42,
+    "panel": 9,
+    "by_user": {
+     "user02": 8,
+     "user03": 8,
+     "user14": 8,
+     "user16": 7,
+     "user21": 11
+    },
+    "macro": 0.18417508417508416
+   }
+  },
+  "count_71003": {
+   "clean": {
+    "total": 140,
+    "panel": 21,
+    "by_user": {
+     "user02": 33,
+     "user03": 31,
+     "user14": 23,
+     "user16": 29,
+     "user21": 24
+    },
+    "macro": 0.6085858585858586
+   },
+   "cert": {
+    "total": 140,
+    "panel": 21,
+    "by_user": {
+     "user02": 33,
+     "user03": 31,
+     "user14": 23,
+     "user16": 29,
+     "user21": 24
+    },
+    "macro": 0.6085858585858586
+   },
+   "off_clean": {
+    "total": 140,
+    "panel": 21,
+    "by_user": {
+     "user02": 33,
+     "user03": 31,
+     "user14": 23,
+     "user16": 29,
+     "user21": 24
+    },
+    "macro": 0.6085858585858586
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 24,
+    "panel": 2,
+    "by_user": {
+     "user02": 4,
+     "user03": 3,
+     "user14": 7,
+     "user16": 3,
+     "user21": 7
+    },
+    "macro": 0.10572390572390573
+   },
+   "loss_svm": {
+    "total": 40,
+    "panel": 6,
+    "by_user": {
+     "user02": 7,
+     "user03": 8,
+     "user14": 9,
+     "user16": 6,
+     "user21": 10
+    },
+    "macro": 0.17592592592592593
+   }
+  },
+  "count_71009": {
+   "clean": {
+    "total": 135,
+    "panel": 18,
+    "by_user": {
+     "user02": 32,
+     "user03": 33,
+     "user14": 19,
+     "user16": 30,
+     "user21": 21
+    },
+    "macro": 0.5867003367003367
+   },
+   "cert": {
+    "total": 135,
+    "panel": 18,
+    "by_user": {
+     "user02": 32,
+     "user03": 33,
+     "user14": 19,
+     "user16": 30,
+     "user21": 21
+    },
+    "macro": 0.5867003367003367
+   },
+   "off_clean": {
+    "total": 135,
+    "panel": 18,
+    "by_user": {
+     "user02": 32,
+     "user03": 33,
+     "user14": 19,
+     "user16": 30,
+     "user21": 21
+    },
+    "macro": 0.5867003367003367
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 21,
+    "panel": 2,
+    "by_user": {
+     "user02": 5,
+     "user03": 3,
+     "user14": 4,
+     "user16": 3,
+     "user21": 6
+    },
+    "macro": 0.09124579124579124
+   },
+   "loss_svm": {
+    "total": 42,
+    "panel": 9,
+    "by_user": {
+     "user02": 9,
+     "user03": 6,
+     "user14": 10,
+     "user16": 5,
+     "user21": 12
+    },
+    "macro": 0.18333333333333332
+   }
+  },
+  "temporal_71001": {
+   "clean": {
+    "total": 142,
+    "panel": 22,
+    "by_user": {
+     "user02": 29,
+     "user03": 31,
+     "user14": 25,
+     "user16": 32,
+     "user21": 25
+    },
+    "macro": 0.6210437710437711
+   },
+   "cert": {
+    "total": 13,
+    "panel": 2,
+    "by_user": {
+     "user02": 4,
+     "user03": 4,
+     "user14": 3,
+     "user16": 1,
+     "user21": 1
+    },
+    "macro": 0.05572390572390572
+   },
+   "off_clean": {
+    "total": 139,
+    "panel": 21,
+    "by_user": {
+     "user02": 31,
+     "user03": 29,
+     "user14": 26,
+     "user16": 29,
+     "user21": 24
+    },
+    "macro": 0.6057239057239057
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_svm": {
+    "total": 143,
+    "panel": 23,
+    "by_user": {
+     "user02": 32,
+     "user03": 32,
+     "user14": 22,
+     "user16": 31,
+     "user21": 26
+    },
+    "macro": 0.623063973063973
+   },
+   "gain_count": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_count": {
+    "total": 127,
+    "panel": 17,
+    "by_user": {
+     "user02": 30,
+     "user03": 29,
+     "user14": 21,
+     "user16": 26,
+     "user21": 21
+    },
+    "macro": 0.5520202020202021
+   }
+  },
+  "temporal_71003": {
+   "clean": {
+    "total": 134,
+    "panel": 19,
+    "by_user": {
+     "user02": 28,
+     "user03": 30,
+     "user14": 21,
+     "user16": 29,
+     "user21": 26
+    },
+    "macro": 0.5855218855218854
+   },
+   "cert": {
+    "total": 6,
+    "panel": 1,
+    "by_user": {
+     "user02": 2,
+     "user03": 0,
+     "user14": 2,
+     "user16": 2,
+     "user21": 0
+    },
+    "macro": 0.02558922558922559
+   },
+   "off_clean": {
+    "total": 135,
+    "panel": 19,
+    "by_user": {
+     "user02": 30,
+     "user03": 31,
+     "user14": 21,
+     "user16": 29,
+     "user21": 24
+    },
+    "macro": 0.5883838383838385
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_svm": {
+    "total": 150,
+    "panel": 24,
+    "by_user": {
+     "user02": 34,
+     "user03": 36,
+     "user14": 23,
+     "user16": 30,
+     "user21": 27
+    },
+    "macro": 0.6531986531986532
+   },
+   "gain_count": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_count": {
+    "total": 134,
+    "panel": 20,
+    "by_user": {
+     "user02": 31,
+     "user03": 31,
+     "user14": 21,
+     "user16": 27,
+     "user21": 24
+    },
+    "macro": 0.582996632996633
+   }
+  },
+  "temporal_71009": {
+   "clean": {
+    "total": 138,
+    "panel": 20,
+    "by_user": {
+     "user02": 32,
+     "user03": 31,
+     "user14": 19,
+     "user16": 31,
+     "user21": 25
+    },
+    "macro": 0.6003367003367004
+   },
+   "cert": {
+    "total": 15,
+    "panel": 2,
+    "by_user": {
+     "user02": 5,
+     "user03": 3,
+     "user14": 2,
+     "user16": 4,
+     "user21": 1
+    },
+    "macro": 0.06397306397306397
+   },
+   "off_clean": {
+    "total": 138,
+    "panel": 23,
+    "by_user": {
+     "user02": 34,
+     "user03": 33,
+     "user14": 19,
+     "user16": 27,
+     "user21": 25
+    },
+    "macro": 0.5986531986531987
+   },
+   "timing_required": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "gain_svm": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_svm": {
+    "total": 141,
+    "panel": 23,
+    "by_user": {
+     "user02": 31,
+     "user03": 33,
+     "user14": 23,
+     "user16": 28,
+     "user21": 26
+    },
+    "macro": 0.6148148148148148
+   },
+   "gain_count": {
+    "total": 0,
+    "panel": 0,
+    "by_user": {
+     "user02": 0,
+     "user03": 0,
+     "user14": 0,
+     "user16": 0,
+     "user21": 0
+    },
+    "macro": 0.0
+   },
+   "loss_count": {
+    "total": 120,
+    "panel": 16,
+    "by_user": {
+     "user02": 27,
+     "user03": 30,
+     "user14": 17,
+     "user16": 26,
+     "user21": 20
+    },
+    "macro": 0.5227272727272727
+   }
+  }
+ },
+ "temporal_mean": 0.6023007856341189,
+ "count_mean": 0.601010101010101,
+ "seeds_above_svm": 0,
+ "open_official": false
+}

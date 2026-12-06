@@ -1,0 +1,380 @@
+{
+  "archive": "TempoCert_Research_Data_and_Code.zip",
+  "size": 259452875,
+  "sha256": "64b392a6c3ea28180014e892f43d7d0193196eb15c54563b5d0025ea4998ce65",
+  "files_checked": 3307,
+  "parts": [
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.001",
+      "size": 4194304,
+      "sha256": "797c1f833160d26084b58d29e01ec3c3f3099682bd4aea3d4d4e7795562989f3",
+      "git_sha": "b6a5f78574ea463dce696cb37746dfdcf4607b2f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.002",
+      "size": 4194304,
+      "sha256": "72f8ecac51c4323af049c162b201f4aac85d4ccc32a3c6c798299e419fe41854",
+      "git_sha": "d90329dd154dbf1a15887e0226a8f58b4c8993bb"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.003",
+      "size": 4194304,
+      "sha256": "59b7ef8f9125a060540b19d60a0a496bfee9c47c2edd9c37bc962ed81e54c73a",
+      "git_sha": "4fbc6657653fb5aa05db670bc5571c60fc0f8bf7"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.004",
+      "size": 4194304,
+      "sha256": "6207c45e30d2cf03a364ad1dff2437492de599fe9e623f2684a1a8406f033c4e",
+      "git_sha": "224eaff2b150462a36265868b797aaf0963aeff0"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.005",
+      "size": 4194304,
+      "sha256": "c49fb9d3a00d438acc7dd8966c2f46811d1007149d4ad15c016983308a050357",
+      "git_sha": "3920e70bd372a0ce8d2cbc5b7b014c0a10fb4a59"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.006",
+      "size": 4194304,
+      "sha256": "f6dae6faaa248bc1c2fd15aec1317a59a2ab8df0c9bb696d0ba55969a24ddd8f",
+      "git_sha": "7006e95a8d3a122e682c4190e074a5bcdc3a9d72"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.007",
+      "size": 4194304,
+      "sha256": "fa196eb9503e5ea32e59b8afa1072127f2916f6d793353194e28c86d0c8a137b",
+      "git_sha": "be1bd032567e439c0f2b7195e074d3629bad1e99"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.008",
+      "size": 4194304,
+      "sha256": "00096c4f3f8db07eaaae066573565b587b0de621ab23c0e3ca33793ad39ff207",
+      "git_sha": "0ddff86f2956ea2764aef451a89dc213bbed2c15"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.009",
+      "size": 4194304,
+      "sha256": "031cbf9edb0097e728a99c3cbd79ed62fd0c22595ee0f863f599499a55e64914",
+      "git_sha": "102da4cf84661ee2504f60d942e93b27035f0d36"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.010",
+      "size": 4194304,
+      "sha256": "c9d7abf041e8e63c32bd712fd4f08a0b842284d197c8d5446cdd61fe6d3b69f6",
+      "git_sha": "97f80ba98616932f8a9c9c872b454672a2e8334f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.011",
+      "size": 4194304,
+      "sha256": "3019ebe5b70e98a90a7e7805f94d58f71021f1ddb2b0610e4a16310919ce2cf1",
+      "git_sha": "493ceb4ab51c82b606448b9b78e2fe2f9eab6dc5"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.012",
+      "size": 4194304,
+      "sha256": "ed6d707036f5e63e03a602fe236d13bb94a7857d6db8bd6bf70672104efbd0ca",
+      "git_sha": "71b7a968cf6c99b25884828cc4ae183da8fe0951"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.013",
+      "size": 4194304,
+      "sha256": "4b3e084648a3a904cbe775084bf34ef005b4ee96818d7827b65b821cd95ea936",
+      "git_sha": "44e023d08508a8a9863d3d11dd1d127a11b92ad3"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.014",
+      "size": 4194304,
+      "sha256": "dc9d3309e0403436fc7a0ccb49f78c84f8dc9055115a6448054e7132e31a4873",
+      "git_sha": "e53036e8a4638aa2de96be8246c08127b4b45ed8"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.015",
+      "size": 4194304,
+      "sha256": "40de50804a6c3cd33d57cf38473c6eb4d2db98e3ade59ad593add684a0b2197d",
+      "git_sha": "875527cee4988d5b92edf78b1afda2a9ebf4ed1a"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.016",
+      "size": 4194304,
+      "sha256": "e2fe3a79f8ddee8910c07897d349c30d9d2f09d0714d492b10ca90f5dd22f643",
+      "git_sha": "f3589e56592b49268063ad9a397c545c99d37904"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.017",
+      "size": 4194304,
+      "sha256": "fc4fe9500a7a71dd00a419773a1c8f164a7818e8189640cb7a4d560c2933da8c",
+      "git_sha": "2200d8812128765c577e75dfeca000e1e2ba3472"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.018",
+      "size": 4194304,
+      "sha256": "f3442d21be776e968c0400ba7d75a1dfb1d5db564603678fefcaf384f28ab6d8",
+      "git_sha": "0937ad5e4dc22f634aabdf3633832d2d14d94f2b"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.019",
+      "size": 4194304,
+      "sha256": "82705209873fde95d610239e0afd9475a198131d67d59f0eecfbca51aa1602f8",
+      "git_sha": "15a7cc8d02c53c116c0cb95c23115375ba525291"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.020",
+      "size": 4194304,
+      "sha256": "f8ad9ce266afa20fb0ea43cfa483452d3370e433b7103b66d4a5219c12c249d8",
+      "git_sha": "669659d8de0776d823c393b2da23b6b5103ec503"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.021",
+      "size": 4194304,
+      "sha256": "53dccad5b5034495b2660e534792116bb7d3435a2b31aa29f990707c94cda894",
+      "git_sha": "cbfd0925856f96ad5e4389ce54c3e7d013f5a1da"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.022",
+      "size": 4194304,
+      "sha256": "a1e875f72c98bd09d9b3433e41846b88b40cc248f959aa32529f821dc58f4a8f",
+      "git_sha": "1d519d747cd4304b48135aa4f2325c353aaa070f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.023",
+      "size": 4194304,
+      "sha256": "f573c5bc7cb646b153fda70fa59c1e906565a6e0d81e7cd902f31c499870b0cf",
+      "git_sha": "bd68ac9d2964fd8e4ac4659da9039d3b8a68140a"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.024",
+      "size": 4194304,
+      "sha256": "6bb815212c52f1a2d1f766862d9f9d18df76b14b4431aea88895e621de150f4a",
+      "git_sha": "e927ccc59e7bbb6e1123293740dd147464db42a2"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.025",
+      "size": 4194304,
+      "sha256": "7d279c5a7da65c958bf3aa2b3f3c637c1e4bad961ab3d8f11dd0175680de5315",
+      "git_sha": "1440466aa0806bdda96984f25f52aac2cc6c6170"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.026",
+      "size": 4194304,
+      "sha256": "0e87af9be7ff7763907a633b984754f9575deeb22331c73fbf9a9b6cf40adbe6",
+      "git_sha": "d6625b1f9da9c1c81daffb0b48c9961f3f9fd517"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.027",
+      "size": 4194304,
+      "sha256": "d1cfb93b21a642eef0b30ca41510c205a5a3a4382d27288914a8229df1bc48a4",
+      "git_sha": "b9d4cdbf458f557f3d1e963bc4bea869fe5a2885"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.028",
+      "size": 4194304,
+      "sha256": "1c9fd96e593c35802bcf32af74489dfffb9730d6ce5d4c26746609cdd1f990db",
+      "git_sha": "b079892d60f5ea4445ccebe72583e41f7f69d99f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.029",
+      "size": 4194304,
+      "sha256": "8e1947449f7df0859382b2b75df9b78cc192224b49203bf02b18da8a2bf0282d",
+      "git_sha": "8f2caac3a9233559970dfc1497482a303c24dbc1"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.030",
+      "size": 4194304,
+      "sha256": "41b707941a47037557b0311fddf664396bc06eaaa753fbb4fd1d682ee1e8e579",
+      "git_sha": "25a499a76dae9c9502fea3d466bc8bc2d38b33af"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.031",
+      "size": 4194304,
+      "sha256": "c171514b3cda3c06b64eb09cdf76201d6c81bb119a91982beda1c7efd46e1b5c",
+      "git_sha": "358ba77af5151a9a5c5cfbc1b89520a71929abaa"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.032",
+      "size": 4194304,
+      "sha256": "34b0902769028c7af97e2d792fddab96936af959363379578859b59b0af6736d",
+      "git_sha": "177e773c53416ca67923f89d772cbfea2af991db"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.033",
+      "size": 4194304,
+      "sha256": "3f4772b925f8ef18f378640639f296bea8fb21f75d6504f3e8ca8c9af2f40d71",
+      "git_sha": "c4214203f29dfee666b1f095773accc328fe892a"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.034",
+      "size": 4194304,
+      "sha256": "dc971099d24c214cd77dfe2dbe2e3b247840ec9a577c950091da6a7411b048bd",
+      "git_sha": "7c11a36cd193905b9797e840db83afa9b2b8dc30"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.035",
+      "size": 4194304,
+      "sha256": "77e2c0e34da69e743f8f531c2ed2fa1e7cf839d99817785bdde70f1e181f40c8",
+      "git_sha": "49527b4db814f9b43c3e45aab4323cba46814bee"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.036",
+      "size": 4194304,
+      "sha256": "021bb99654dc85a3de2897631c4f3fb23bc4f0887b594cb6c617b02485aa23af",
+      "git_sha": "bdc2c87bb19b1fd72b2bec21894201b1a6c519f1"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.037",
+      "size": 4194304,
+      "sha256": "6c9d7017e49dedc214d52cf53c3cc55bf35e9f3bd9c9e12ebe810e80decbebfd",
+      "git_sha": "0cc2339fe1724c24e2f6f060034b0f703e96e1e0"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.038",
+      "size": 4194304,
+      "sha256": "0609fd69d4d0118402ee0f94b6897002f3f206d49b0507e6c1d5b270ce53f54b",
+      "git_sha": "6bd315c17cb4b7fb0b25ad3f6b91a1f65f663289"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.039",
+      "size": 4194304,
+      "sha256": "c016134806e1e7678d137ea2c2aca66dc2be2a1b9da53447fbe910ffabefb0a9",
+      "git_sha": "bde0fdab718a1bb11c6aefd66c1fed3b5275c60c"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.040",
+      "size": 4194304,
+      "sha256": "1281fa5970f88238f09fe6a6fad50f421d02090657878eab266e3810b85ce0b9",
+      "git_sha": "a85080887b013adc7b45bde76fd6f50c207c7ab6"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.041",
+      "size": 4194304,
+      "sha256": "0595c2bb2362a08fd817325f1fdf698208e37e05c8b42a952026c85691c2d959",
+      "git_sha": "402e97ce23aa632003d357a94c42122ef64dd27f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.042",
+      "size": 4194304,
+      "sha256": "613f04544638467e579030debacd7276b6b7dce822a0d0de373b0387db5c9e0e",
+      "git_sha": "ebe561e8c82432f49573d95c0f326ed843df8a9f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.043",
+      "size": 4194304,
+      "sha256": "4e5b26c6308f7e36fcecdaf61a3cb081c1e3a7aefa830589d4e2efb85d554b66",
+      "git_sha": "e1fd47edba4ee728e1f4ec0f85cd1e1ac8bcd40b"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.044",
+      "size": 4194304,
+      "sha256": "8720ef43b8a908e234203e62aa6d87f73b86e3b1eefa41fb1a8b94e9d19d73d4",
+      "git_sha": "87f640bb23176e17f2e6e1a7e8baee740d74e097"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.045",
+      "size": 4194304,
+      "sha256": "48d6466fbf042140fe2cc2a00f683c4ba96c862235aa17e0131b6d78529e73b7",
+      "git_sha": "eb26e4c1566aca32b9a5e7699e7bf08267416003"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.046",
+      "size": 4194304,
+      "sha256": "f3c6175a4fcca40ec56d687a26cc125b2d0948581e5c31847ec994fc55a46b68",
+      "git_sha": "630405295cbde209d7e6ce8471cd7f29c8a8194e"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.047",
+      "size": 4194304,
+      "sha256": "ee13b6efb3fa43bc3bee7c2b7f81e2abb99e15ea42dd17d081b0a3dc73993c37",
+      "git_sha": "b196cc1f8a3898bdc057adc0d1def53b0c7b289b"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.048",
+      "size": 4194304,
+      "sha256": "2f8b1f103bae3a6a5749679d5289372f59bb1f54939aea3719afc840f5c79238",
+      "git_sha": "d41e9dddedac94982f81d918f5ab4e105805b4d3"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.049",
+      "size": 4194304,
+      "sha256": "f807411520685180e9c63fe38af060ee8fd59b281f3ea8d283b10fb238b5db22",
+      "git_sha": "72f8035ec0aad22516ced632d3cbed669976fb40"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.050",
+      "size": 4194304,
+      "sha256": "867fd4ddff6b42c04de1e000d6c2fb28fb735ad6c3e43b7530284ec6ebd05878",
+      "git_sha": "229fe9d87fddebf55c45d2329031034d621ab9b4"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.051",
+      "size": 4194304,
+      "sha256": "5213a1e8321963a70152ecbdb3f3de1597b764dd67ad9fe85fa3f735d40b21a1",
+      "git_sha": "98cf79366b3c701c3fd00380dd36f90c7ac2b876"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.052",
+      "size": 4194304,
+      "sha256": "1a1976d1aac61c33f2938a398f6db1e4f9a1e1351941dacbb4300c6ec3d21d3d",
+      "git_sha": "ace2a196702bb0d40c1b5e6a185d68ec5527ddd5"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.053",
+      "size": 4194304,
+      "sha256": "8371fd538308e12cf60144a5ad16481ff1317b753b0daf9b642fcf38892a3515",
+      "git_sha": "d906b7582495e2c9a558db37ae95b486d23eea88"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.054",
+      "size": 4194304,
+      "sha256": "af05ac8431a4f2b03839623b1bfa0d311a2b144ac4a88f5333875b677084bd50",
+      "git_sha": "5884d76b7714532ed233d98774622dcb716042a2"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.055",
+      "size": 4194304,
+      "sha256": "d52e7bad0db503bbe8124005dad06a421e892b4815c1272cde13f182d4e36a8b",
+      "git_sha": "6a3c31dc44f0e30aaa2f22bbe8299d9b9449c119"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.056",
+      "size": 4194304,
+      "sha256": "d6b663dc7ed8d6beb4d245f13748492dfb609da4749fd3c0316e1f5a3d42de21",
+      "git_sha": "f88c66d33c3052425098760c69f4187f15ef651f"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.057",
+      "size": 4194304,
+      "sha256": "9a3c6b7d1fb1dfb68c44129107f1d0b995204e17c9df2036fa0907c9bc075e32",
+      "git_sha": "de68b6a69ab9f4a25f446d2f23502338e4ad4584"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.058",
+      "size": 4194304,
+      "sha256": "8da2133beaea36d6bd5ef404146300742ed7522c3d7ee595d574db1938bf449f",
+      "git_sha": "e4c9bcf2f06c0c7b516cc6f7317d64370cae43e0"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.059",
+      "size": 4194304,
+      "sha256": "a5964ade3e840268c9c90d013f58ab8b89865068a2134b0cf2530e7cfb95fd42",
+      "git_sha": "d95afb1654ae78c3895377ed48824230c7ed0eae"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.060",
+      "size": 4194304,
+      "sha256": "474fe72cc8b80b82b334e1395777d2ba94e696fc17f2d5c868bee4c0ecf6164c",
+      "git_sha": "29471bbf60e8885b2dc23cfc4448ffbe39084aed"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.061",
+      "size": 4194304,
+      "sha256": "c34114f69dbd0f0956b88edb8407c7418e1874f366b4a4f80ac11fd2b2374642",
+      "git_sha": "4b6a3af5aedecef5ba8ed0d4e53e8385395fee37"
+    },
+    {
+      "path": "parts/TempoCert_Research_Data_and_Code.zip.062",
+      "size": 3600331,
+      "sha256": "65707aa07656123279fd86b11091344873ebe4187b8c027e7409b37682a71f06",
+      "git_sha": "e4f03224f83a0b2994581469d4992bb3ec057612"
+    }
+  ]
+}
