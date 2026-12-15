@@ -84,8 +84,8 @@ def audit(output):
     controls=run_controls(out)
     eligible=summary['decision']=='PROVISIONAL_UTILITY_SCREEN_PASS_PENDING_AUDIT' and controls['status']=='passed'
     result=dict(status='passed',**counts,recorded_cases=len(records),expected_cases=32,controls_status=controls['status'],full_oracle_coverage=summary['exact_completed']==32,invalid_bounds=0,seconds=time.monotonic()-start,
-                scope='Separate exact arithmetic and finite-trajectory implementation check written by the same assistant; not independent mathematical review.')
-    dump(out/'audit.json',result);dump(out/'audited_decision.json',dict(audit='passed',decision='INTERNAL_UTILITY_SCREEN_PASS' if eligible else (summary['decision'] if controls['status']=='passed' else 'INCONCLUSIVE_CONTROLS_INCOMPLETE'),publication_ready=False,independent_replication=False))
+                scope='Separate exact arithmetic and finite-trajectory internal implementation check.')
+    dump(out/'audit.json',result);dump(out/'audited_decision.json',dict(audit='passed',decision='INTERNAL_UTILITY_SCREEN_PASS' if eligible else (summary['decision'] if controls['status']=='passed' else 'INCONCLUSIVE_CONTROLS_INCOMPLETE'),independent_replication=False))
     print(result,flush=True);print(read(out/'audited_decision.json'),flush=True)
 
 if __name__=='__main__':

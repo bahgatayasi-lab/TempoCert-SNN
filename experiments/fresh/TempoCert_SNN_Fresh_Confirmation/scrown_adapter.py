@@ -109,7 +109,7 @@ def audit(out,lp):
                           total_standalone_seconds=sum(r['method_seconds'][arm] for r in rows),invalid_bounds=0)
     for arm in ['R0','R1','R2']:
         methods[arm]=dict(certificates=sum(F(r['lower'][arm])>0 for r in reference.values()),mean_true_gap=sum(float(F(r['exact_global'])-F(r['lower'][arm])) for r in reference.values())/32,total_standalone_seconds=sum(r['method_seconds'][arm] for r in reference.values()))
-    result=dict(status='passed',expected_cases=32,recorded_cases=32,exact_schedules=schedules,invalid_bounds=0,seconds=time.monotonic()-start,methods=methods,new_independent_cases=0,new_constructed_models=32,external_replication=False,published_code_reproduction=False,optimized_slopes=False,training_performed=False,publication_ready=False)
+    result=dict(status='passed',expected_cases=32,recorded_cases=32,exact_schedules=schedules,invalid_bounds=0,seconds=time.monotonic()-start,methods=methods,new_independent_cases=0,new_constructed_models=32,external_replication=False,published_code_reproduction=False,optimized_slopes=False,training_performed=False)
     dump(out/'audit.json',result);print(json.dumps(result,indent=2))
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('action',choices=['run','audit']);p.add_argument('--output',required=True);p.add_argument('--lp');a=p.parse_args()

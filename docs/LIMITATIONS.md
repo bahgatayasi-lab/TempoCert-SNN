@@ -1,11 +1,13 @@
 # Scope and limitations
 
-1. The original prefix-count verifier gives its strongest results on constructed networks. The positive DVS Gesture result uses a separate two-stage classifier and a simultaneous one-bin retiming threat in 1.2 s windows. The 230-clip comparison uses five development performers. The official test set was reserved.
-2. The affine baseline is a limited fixed-slope adaptation motivated by S-CROWN, with dynamics aligned to this model. It is not a full reproduction, the new extension performs only bounded finite-grid coordinate search, and neither implementation can establish superiority over the complete published method.
-3. The symbolic adapter is newly implemented. Its exact decisions and LP lower bounds answer related but different computational questions; runtime comparisons must retain startup and audit distinctions.
-4. The supplementary SHD diagnostic is exploratory. Training and validation speakers overlap. The diagnostic uses one common initialization, previously exposed development splits and a small certification panel. It has no official-test or independent training-seed evidence. All three SNN arms have zero nonzero-radius panel certificates.
-5. Controls, proofs, implementation reviews and repeated executions were assisted by the same AI system. They are internal validation, not independent scientific replication.
-6. The utility screen is a prespecified engineering decision rule. Passing it is not statistical significance, acceptance, or publication readiness.
-7. The repository reproduces the experiments supporting the current manuscript. Historical exploratory phases 0–6 are indexed by hash, not all redistributed or revalidated here. Earlier notebooks can contain superseded protocols or broken upload cells. They are not substituted for the current self-contained entrypoints.
-8. Original training environments differ from verification environments. Timings and floating-point training trajectories can vary. Exact arithmetic audits, fallback counts, solver completion and output differences must be retained.
-9. A full run of published S-CROWN under common reset and threshold semantics is the first priority for future comparison. The study reports no hardware energy measurements.
+## Which model is certified?
+
+The original prefix-count verifier applies to a single hidden layer with delayed subtractive reset. It gives its strongest results on constructed networks. The DVS Gesture certificate uses a separate two-stage model and applies to simultaneous one-bin retiming in 1.2 s windows. The comparison covers 230 development clips from five performers. The official test set was reserved. The [threat model](THREAT_MODEL.md) gives the assumptions for the original verifier.
+
+## Baselines and validation
+
+The affine comparison adapts S-CROWN-inspired slopes to the verifier’s dynamics. A bounded grid search measures sensitivity to the slopes. A full evaluation of published S-CROWN under common threshold and reset semantics remains open. The matched symbolic adapter provides exact decisions, while the linear relaxation bounds margins. Runtime comparisons depend on whether setup and auditing time are included.
+
+The SHD diagnostic uses one common initialization and overlapping training and validation speakers. All three continuations yielded zero nonzero-radius certificates on the 20-example panel. This exploratory result concerns the evaluated settings only.
+
+The implementation and proof checks used AI assistance. The recorded reruns provide internal validation of the same inputs. The prespecified utility thresholds apply to the frozen cohorts. Replaying a cohort adds no independent samples. Training trajectories and solver completion can vary across environments, so comparisons should retain fallbacks and incomplete cases. The experiments include no hardware energy measurements.

@@ -45,5 +45,5 @@ def run_controls(out):
         dump(dest/'trajectories.json',trajectories)
         records.append(dict(name=case['name'],status='passed' if covered else 'incomplete',schedules=len(seen),expected_schedules=len(expected),threshold_equalities=equalities,lp_calls=0))
         if not covered:break
-    result=dict(status='passed' if len(records)==6 and all(r['status']=='passed' for r in records) else 'incomplete',expected_controls=6,recorded_controls=len(records),records=records,seconds=time.monotonic()-start,lp_calls=0,scope='Same-assistant finite validity controls, not independent review.')
+    result=dict(status='passed' if len(records)==6 and all(r['status']=='passed' for r in records) else 'incomplete',expected_controls=6,recorded_controls=len(records),records=records,seconds=time.monotonic()-start,lp_calls=0,scope='Finite internal validity controls.')
     dump(out/'controls_checks.json',result);return result

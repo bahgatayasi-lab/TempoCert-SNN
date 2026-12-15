@@ -1,0 +1,21 @@
+{
+  "dataset": "DVS Gesture",
+  "split": "held-out development performers",
+  "development_performers": 5,
+  "development_clips": 230,
+  "window_seconds": 1.2,
+  "bin_milliseconds": 25,
+  "maximum_shift_bins": 1,
+  "primary_checkpoint": 71001,
+  "fast_bound_certificates": 13,
+  "solver_panel_clips": 33,
+  "solver_panel_status_counts": {
+    "IDENTITY": 11,
+    "UNKNOWN": 18,
+    "INFEASIBLE": 4
+  },
+  "certified_by_fast_bound_or_solver": 15,
+  "upper_bound_on_robust_correct": 134,
+  "count_classifier_robust_correct": 156,
+  "official_test_evaluated": false
+}

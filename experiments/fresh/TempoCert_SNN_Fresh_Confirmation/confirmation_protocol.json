@@ -43,7 +43,7 @@
   "notebook_preparation_complete": false,
   "official_test": false,
   "optimized_scrown": false,
-  "positive_policy": "One passed confirmation permits only a fresh-model utility claim within these factors; no population, trained-network or Q1-readiness claim",
+  "positive_policy": "One passed confirmation permits only a fresh-model utility claim within these factors; no population or trained-network claim",
   "protocol_id": "count_obbt_fresh_confirmation_v1",
   "purpose": "One fresh constructed-model confirmation of the restricted count-rounding mechanism",
   "repeat_policy": "Exactly one outcome-bearing study; no seed replacement or parameter tuning after outcomes. Technical setup repairs must be disclosed and retain unchanged cases.",

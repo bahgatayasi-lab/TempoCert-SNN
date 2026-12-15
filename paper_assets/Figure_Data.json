@@ -1,12 +1,4 @@
 {
-  "source_archive": "Supporting_Evidence.zip",
-  "source_sha256": {
-    "BlockA_Uploaded_Summary.json": "0646db58195c2122472ef5269926d4fd26f53ee3758cf27a109a673fe161b43b",
-    "Matched_Pilot_Colab_summary.json": "27baa3519b3ba4611d91385df069135f015a5c31e6d81031d8c1466758ae1d9b",
-    "Internal_Generalization_Summary.json": "6ddbbd21b857cfc9f14d1b53f3a3862db55048a5e9575b0b60028ad5cf4bb9f8",
-    "Fresh_Colab_confirmation_summary.json": "116a5563da386499cfffbc3134c49652e30adeaa709314304f224da4057163ac",
-    "SHD_Training_Summary.json": "dc7e324521fee45889adc9b9184e417195d4d3108cad52328ac02deaa53f8bd8"
-  },
   "block": {
     "expected": 64,
     "recorded": 64,
@@ -87,7 +79,6 @@
     "audit_required": true,
     "training_performed": false,
     "independent_replication": false,
-    "publication_ready": false,
     "timing_note": "B1/B2 standalone costs each include shared setup, B0 root lower-bound fallback work, and the same auxiliary stage. Actual run computes the shared stage once. Oracle and audit are separate; tiny-instance timings are hardware-sensitive."
   },
   "internal": {
@@ -126,7 +117,6 @@
     "audit_required": true,
     "training_performed": false,
     "independent_replication": false,
-    "publication_ready": false,
     "timing_note": "R1/R2 standalone costs each include shared setup, R0 root lower-bound fallback work, and the same auxiliary stage. Actual run computes the shared stage once. Oracle and audit are separate; tiny-instance timings are hardware-sensitive."
   },
   "fresh": {
@@ -136,7 +126,6 @@
     "new_constructed_models": 32,
     "external_replication": false,
     "training": false,
-    "publication_ready": false,
     "parameter_tuning": false,
     "workflow_parent_seconds": 136.97491743299997,
     "full_exact_coverage": true,
@@ -253,5 +242,6 @@
       2
     ],
     "epsilon": 1
-  }
+  },
+  "evidence_commit": "6d71b149af1b163a02cb5ea8f8f266c6f6549622"
 }

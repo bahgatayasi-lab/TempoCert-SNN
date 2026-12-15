@@ -1,7 +1,5 @@
 # Rights and attribution
 
-A repository-wide reuse license has not yet been selected by the project owner. This file does not grant a new MIT, Apache, CC or other license. Please contact the repository owner regarding reuse until a license is added.
+For reuse of original TempoCert-SNN materials, contact the repository owner. A repository-wide reuse license has not been specified.
 
-Original algorithmic adapters in this artifact are limited implementations with the attribution described in the paper and experiment protocols. They are not unchanged copies of the published S-CROWN or symbolic verifier repositories. Existing notices inside source files remain in force. NumPy, SciPy, PyTorch, Z3, h5py and matplotlib are installed separately under their respective licenses.
-
-The SHD raw dataset is not redistributed. The training preparation script downloads the identified official training archive and validates its checksum. Dataset rights are governed by the original dataset provider; this artifact does not relicense them.
+Existing notices in source files apply. The experiment code uses NumPy and SciPy, and the figure generator uses Matplotlib. Those projects have their own licenses. Third-party methods and datasets are credited in the [bibliography](paper_assets/references.bib). Their original terms govern their use.

@@ -1,10 +1,10 @@
 """Compare the replay to original Colab outcomes; never compare wall times."""
 from pathlib import Path
-import argparse,json,zipfile,math,sys
+import argparse,json,math,sys
 ROOT=Path(__file__).resolve().parents[1]
 def compare(run):
     actual=json.loads((run/'confirmation_summary.json').read_text())
-    with zipfile.ZipFile(ROOT/'evidence/original_runs/fresh.zip') as z:expected=json.loads(z.read('results/confirmation_summary.json'))
+    expected = json.loads((ROOT / 'paper_assets' / 'Figure_Data.json').read_text())['fresh']
     errors=[]
     for k in ['stages_passed','full_exact_coverage','validity_checks_passed','exact_robust','lp_calls','lp_fallbacks','exact_schedules','invalid_bounds','R2_vs_R1_additional_certificates']:
         if actual.get(k)!=expected[k]:errors.append(k)

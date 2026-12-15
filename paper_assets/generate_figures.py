@@ -4,8 +4,6 @@ Requires Python, NumPy and Matplotlib. Run from any working directory.
 All scientific plots use saved measurements. Figure 1 is a labeled schematic.
 """
 from pathlib import Path
-from zipfile import ZipFile
-import hashlib
 import json
 import numpy as np
 import matplotlib
@@ -20,23 +18,14 @@ plt.rcParams.update({'font.family':'DejaVu Sans', 'font.size':9,
     'svg.fonttype':'none', 'axes.spines.top':False, 'axes.spines.right':False})
 C = {'base':'#3973a4', 'continuous':'#a1a9b1', 'integer':'#168575',
      'orange':'#d07b30', 'purple':'#8856a7', 'dark':'#263746'}
-z = ZipFile(ROOT/'Supporting_Evidence.zip')
-PREFIX = 'TempoCert_SNN_Manuscript_Revised_Evidence/'
-sources = {}
-def read(name):
-    b = z.read(PREFIX+name)
-    sources[name] = hashlib.sha256(b).hexdigest()
-    return json.loads(b)
-block = read('BlockA_Uploaded_Summary.json')['groups']['new_factorial']
-pilot = read('Matched_Pilot_Colab_summary.json')
-internal = read('Internal_Generalization_Summary.json')
-fresh = read('Fresh_Colab_confirmation_summary.json')
-shd = read('SHD_Training_Summary.json')
-data = {'source_archive':'Supporting_Evidence.zip','source_sha256':sources,
-        'block':block, 'pilot':pilot, 'internal':internal, 'fresh':fresh,
-        'shd_arms':shd['arms'], 'new_experiments':False,
-        'schematic':{'horizon':6,'original':[1,3],'legal':[0,2],
-                     'illegal_collision':[2,2],'epsilon':1}}
+data = json.loads((ROOT / 'Figure_Data.json').read_text(encoding='utf-8'))
+block = data['block']
+pilot = data['pilot']
+internal = data['internal']
+fresh = data['fresh']
+shd = {'arms': data['shd_arms']}
+
+
 def save(fig, name):
     for ext in ('pdf','svg','png'):
         fig.savefig(ROOT/f'{name}.{ext}', dpi=300, bbox_inches='tight',
@@ -177,5 +166,4 @@ axs[1].legend(loc='upper right',frameon=False,fontsize=7.5)
 for ax in axs:ax.grid(axis='y',alpha=.17);ax.set_axisbelow(True)
 fig.subplots_adjust(wspace=.37,bottom=.22,top=.88)
 save(fig,'fig5_shd')
-(ROOT/'Figure_Data.json').write_text(json.dumps(data,indent=2)+'\n')
 print('Generated five figures in PDF, SVG and PNG; data read from five preserved summaries.')

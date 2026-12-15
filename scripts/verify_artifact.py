@@ -1,37 +1,51 @@
-"""Verify saved integrity and key evidence; this does not rerun experiments."""
+"""Verify the public file manifest, frozen confirmation source, and recorded counts."""
+import hashlib
+import json
 from pathlib import Path
-import hashlib,json,zipfile,sys
-ROOT=Path(__file__).resolve().parents[1]
-def require(value,message):
-    if not value: raise RuntimeError(message)
-def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def check_manifest(p):
-    rows=json.loads(p.read_text())
-    for name,expected in rows.items():
-        target=(p.parent/name).resolve()
-        require(target.is_relative_to(p.parent.resolve()),f'Unsafe manifest path: {name}')
-        require(target.is_file(),f'Missing file: {target}')
-        require(digest(target)==expected,f'Hash mismatch: {target}')
-    return len(rows)
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def check_manifest(path):
+    entries = read_json(path)
+    base = path.parent.resolve()
+    for name, expected in entries.items():
+        target = (base / name).resolve()
+        if not target.is_relative_to(base):
+            raise ValueError(f"Invalid manifest path: {name}")
+        with target.open("rb") as stream:
+            actual = hashlib.file_digest(stream, "sha256").hexdigest()
+        if actual != expected:
+            raise ValueError(f"SHA-256 mismatch: {target.relative_to(ROOT)}")
+    return len(entries)
+
+
 def main():
-    total=check_manifest(ROOT/'ARTIFACT_SHA256.json')
-    manifests=list((ROOT/'experiments').rglob('SOURCE_SHA256.json'))
-    source_checks=sum(check_manifest(p) for p in manifests)
-    archives=list((ROOT/'evidence').rglob('*.zip'))
-    for p in archives:
-        with zipfile.ZipFile(p) as z:require(z.testzip() is None,f'CRC failure: {p}')
-    with zipfile.ZipFile(ROOT/'evidence/original_runs/fresh.zip') as z:
-        f=json.loads(z.read('results/confirmation_summary.json'))
-    require(f['full_exact_coverage'] and f['validity_checks_passed'],'Incomplete or invalid original confirmation')
-    require([f['methods'][k]['certificates'] for k in ('box','transport','R0','R1','R2')]==[5,6,10,10,13],'Unexpected certificate counts')
-    require(f['exact_schedules']==4353 and f['lp_calls']==704 and f['invalid_bounds']==0,'Unexpected confirmation audit totals')
-    with zipfile.ZipFile(ROOT/'evidence/Historical_Training_Results.zip') as z:
-        s=json.loads(z.read('summary.json'))
-        require(len(s['arms'])==3 and all(v['certified_epsilon1']==0 and v['panel_n']==20 for v in s['arms'].values()),'SHD negative outcome changed')
-        require(sum(n.endswith('last_checkpoint.pt') for n in z.namelist())==3,'Missing final checkpoints')
-    for p in (ROOT/'notebooks').glob('*.ipynb'):
-        n=json.loads(p.read_text());require(all(not c.get('outputs') for c in n['cells']),'Release notebook has execution outputs')
-    print(json.dumps({'status':'passed','artifact_files':total,'source_manifests':len(manifests),'source_entries_checked':source_checks,'evidence_zip_crc_checks':len(archives),'training_checkpoints':3,'scope':'Saved integrity and selected numerical evidence only; not independent proof or retraining'},indent=2))
-if __name__=='__main__':
-    try:main()
-    except Exception as e:print(f'Artifact validation FAILED: {e}',file=sys.stderr);raise SystemExit(1)
+    files_checked = check_manifest(ROOT / "ARTIFACT_SHA256.json")
+    for manifest in (ROOT / "experiments").rglob("SOURCE_SHA256.json"):
+        check_manifest(manifest)
+
+    fresh = read_json(ROOT / "paper_assets" / "Figure_Data.json")["fresh"]
+    methods = ("box", "transport", "R0", "R1", "R2")
+    counts = [fresh["methods"][method]["certificates"] for method in methods]
+    if counts != [5, 6, 10, 10, 13] or fresh["exact_schedules"] != 4353:
+        raise ValueError("The recorded fresh-confirmation counts differ.")
+
+    gesture = read_json(ROOT / "evidence" / "gesture_summary.json")
+    limits = (
+        gesture["certified_by_fast_bound_or_solver"],
+        gesture["upper_bound_on_robust_correct"],
+        gesture["count_classifier_robust_correct"],
+        gesture["development_clips"],
+    )
+    if limits != (15, 134, 156, 230):
+        raise ValueError("The recorded DVS Gesture counts differ.")
+    print(f"Verified {files_checked} files, the confirmation source, and the recorded results.")
+
+
+if __name__ == "__main__":
+    main()

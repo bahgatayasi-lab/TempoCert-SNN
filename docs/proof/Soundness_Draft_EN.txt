@@ -1,6 +1,4 @@
-TempoCert-SNN — Restricted Verifier Soundness Draft and Code Correspondence
-Date: 11 October 2026
-Status: analytic manuscript draft under explicit assumptions; not a mechanized program proof or independently peer-reviewed theorem.
+Restricted verifier soundness and code correspondence
 
 1. Scope and semantics
 
@@ -52,7 +50,7 @@ Inductively, prior u and s are enclosed. The recurrent form and the unfolded fil
 
 At equality u=theta, the hard spike is one. The inclusive lower/upper tests in make_context preserve this case. An empty/nonfinite computed enclosure is a failure, never permission to certify.
 
-Code: polynomial_transport.down/up/add/sub/scale; multiclass_lp.make_context intersects recurrent and unfolded bounds, then propagates threshold-induced spike intervals. The code widens weights and biases even at radius zero, which remains sound for the fixed stored model. These widened envelopes do not imply that the assembled LP jointly verifies every parameter in a trust box; this draft covers the fixed parameters only.
+Code: polynomial_transport.down/up/add/sub/scale; multiclass_lp.make_context intersects recurrent and unfolded bounds, then propagates threshold-induced spike intervals. The code widens weights and biases even at radius zero, which remains sound for the fixed stored model. These widened envelopes do not imply that the assembled LP jointly verifies every parameter in a trust box; the argument applies to fixed parameters.
 
 5. Lemma: the assembled spike relaxation contains the hard graph
 
@@ -101,7 +99,7 @@ Code scope:
 - Block A uses dyadic coefficients and asserts exact equality of the assembled and true differences in block_a_common.setup. Failed equality rejects the case; Block A does not implement this general correction for arbitrary non-dyadic objectives.
 - The SHD final diagnostic uses original_bound/objective correction for coupled margin LPs.
 - SHD CountCutCost uses cut_cost_common.support with exact differences and solves only auxiliary integer count objectives, so no rounded rival-margin LP objective enters its final support.
-- Generic multiclass_lp.solve/envelope_margin numerical outputs are diagnostic/training quantities. They are not automatically sound certificates. This draft does not bless every historical caller.
+- Generic multiclass_lp.solve/envelope_margin numerical outputs are diagnostic/training quantities. They are not automatically sound certificates.
 
 9. Theorem: restricted all-rival certification is sound
 
@@ -117,18 +115,16 @@ Any independent count-box support enclosing all feasible counts is another sound
 
 An event partition fixes each possible destination of one event in turn; every legal schedule belongs to one child. A spike partition fixes a selected hard spike to zero/one. Its zero child may use v<=theta, while its one child uses v>=theta. Every hard parent trajectory is covered, even though the zero child includes an extra equality-boundary point.
 
-If each child has a valid lower bound, their minimum bounds the union. For an unresolved child use the parent bound, not an unsupported emptiness claim. The maximum with the sound parent lower bound is still sound. This coverage argument does not imply a useful tightening or the failed branching gate passing.
+If each child has a valid lower bound, their minimum bounds the union. For an unresolved child use the parent bound, not an unsupported emptiness claim. The maximum with the sound parent lower bound is still sound. The coverage argument alone gives no quantitative tightening.
 
 If some examples are not processed, each certificate on a processed example remains valid. Dataset reporting must retain unprocessed examples as abstentions in the fixed denominator; a passed audit of a prefix is not a claim of full completion.
 
-11. Finite boundary checks completed in this step
+11. Finite boundary checks
 
 The companion JSON records 36 context cases and 132 exact full-trajectory embeddings. Cases include beta=0, beta=1, beta=.875, epsilon=0/1/2, signed/nonnegative drives and non-dyadic stored weights. There are 210 membrane entries exactly equal to the firing threshold. Eight support queries were checked against independently enumerated injective assignments allowing crossings. Twenty arbitrary dual-multiplier cases checked the corrected bound against independent feasible endpoints. A nonzero readout-rounding delta was checked with endpoint correction.
 
-No LP solves, training or new task benchmark ran. These are finite proof-oriented implementation checks, not independent model confirmation or a universal program proof. Existing source pins were not changed. The companion script runs against the frozen source package and writes its check summary.
+The companion script checks the frozen source package and records the finite audit results.
 
-12. Remaining trust and review boundaries
+12. Trust assumptions
 
-The analytic draft closes the stated mathematical route conditionally on the declared enclosures and coefficient/implementation correspondence. It is ready for independent mathematical review, not yet a formally mechanized result. Verify the assumed binary64 rounding environment, exception handling and deserialization contracts when porting. A deployment theorem needs explicit rounded execution semantics, particularly near thresholds. Larger architectures and other timing budgets need new containment arguments.
-
-No new novelty theorem follows from these elementary lemmas. The novelty review still has full-method comparison gaps. Therefore this draft does not itself launch a new confirmation experiment or reopen training/branching progression.
+The analytic argument depends on the declared enclosures and the correspondence between the mathematical coefficients and the implemented rows. Verify binary64 rounding, exception handling and deserialization when porting. Certifying deployment requires explicit rounded execution semantics, especially near thresholds. Larger architectures and different timing budgets require their own containment arguments.

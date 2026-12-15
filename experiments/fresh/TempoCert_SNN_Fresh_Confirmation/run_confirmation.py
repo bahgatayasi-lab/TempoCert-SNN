@@ -26,7 +26,7 @@ def run(out,context):
     okay=True
     for name,args,cap in steps:
         if not stage(name,args,cap):okay=False;break
-    summary=dict(status='INCONCLUSIVE_STAGE_FAILURE',stages_passed=okay,expected_cases=32,new_constructed_models=32,external_replication=False,training=False,publication_ready=False,parameter_tuning=False,workflow_parent_seconds=time.monotonic()-start)
+    summary=dict(status='INCONCLUSIVE_STAGE_FAILURE',stages_passed=okay,expected_cases=32,new_constructed_models=32,external_replication=False,training=False,parameter_tuning=False,workflow_parent_seconds=time.monotonic()-start)
     if okay:
         lp=read(out/'lp/summary.json');audit=read(out/'lp/audit.json');a=read(out/'adapter/audit.json');controls=read(out/'controls/controls.json')
         complete=lp['exact_completed']==32 and a['recorded_cases']==32

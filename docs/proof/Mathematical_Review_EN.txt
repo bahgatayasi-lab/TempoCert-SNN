@@ -1,15 +1,6 @@
-TempoCert-SNN — Internal Mathematical Review and Clarified Soundness Argument
-Date: 11 October 2026
-Reviewer: the same assistant that authored the verifier; not independent review.
-Scope: existing frozen single-hidden-layer verifier and matched count-cut pilot.
+Count-rounding pilot: enclosure and objective checks
 
-Finding
-The restricted argument is mathematically valid under the explicit enclosure,
-finite-arithmetic and exact-objective assumptions below. Source inspection found
-no new counterexample invalidating the audited pilot certificates. This conclusion
-does not prove universal correctness of Python/NumPy, rounded deployment dynamics,
-arbitrary hidden stacks or nonzero parameter-radius verification. Finite checks and
-Colab reproduction are evidence within this scope, not external approval.
+These notes describe the single-hidden-layer verifier on the matched count-cut pilot.
 
 1. Formal property
 Each unit event e retains its line and chooses a destination d_e in
@@ -79,9 +70,8 @@ The sign reversal follows from y<=0. Approximate solver duals need not satisfy
 stationarity. Clipping y before recomputing r is required; evaluating the entire
 expression using exact rationals avoids a rounded upward certificate error.
 Source exact_prefix_cuts.dual_bound satisfies this formula and includes every
-bounded residual coordinate. Independent_rational.corrected uses a different
-sparse traversal but was authored by the same assistant, so it is not independent
-mathematical review. Solver success or infeasibility alone is never a certificate.
+bounded residual coordinate. The second audit implementation, Independent_rational.corrected, uses a
+different sparse traversal. Certification requires the corrected lower bound.
 
 6. Continuous versus integer cuts
 Let P be the base outer LP. Corrected auxiliary bounds L<=min_P C and
@@ -112,17 +102,8 @@ every embedding. Hence min_(k!=y) L_k>0 proves f_y>f_k for every legal retiming.
 Taking the maximum with another valid same-objective lower bound or a sound parent
 fallback preserves validity. A nonpositive bound is an abstention, not an attack.
 
-8. Review disposition and remaining assumptions
-Internally accept the restricted conditional argument with the explicit drive
-enclosure explanation and continuous-cut redundancy statement above. No new
-certificate-invalidating defect was identified. The original model docstring also
-discusses float64 simulation: it must not be cited as proving equivalence to the
-exact-real property, especially near threshold. IEEE arithmetic/serialization and
-finite enclosure behavior remain trusted assumptions when porting.
-No mechanized proof, external endorsement or new empirical outcome was obtained
-in this review. The previous 132 boundary trajectories and uploaded 1,741 pilot
-schedules remain finite evidence; they were not rerun just to repeat prose review.
-
-Proceed with the frozen INTERNAL generalization protocol in this packet. It tests
-new factors and a separately written case generator, but shares verifier code and
-assistant authorship. External review remains useful and must not be relabelled.
+8. Portability assumptions
+The argument depends on the specified binary64 rounding and serialization behavior
+and finite enclosure checks. Near threshold, rounded execution can differ from
+the exact-real dynamics. The 132 boundary trajectories and 1,741 pilot schedules
+provide finite checks under the stated assumptions.

@@ -1,11 +1,15 @@
-# Numerical and threat-model contract
+# Threat model and numerical assumptions
 
-The verified model has one hidden layer of delayed subtractive-reset LIF neurons:
+## Model and input
 
-`u[t] = beta*u[t-1] + W*x[t] + b - theta*s[t-1]`, with `s[t] = 1[u[t] >= theta]`, zero initialization, `0 <= beta <= 1`, and `theta > 0`. The readout is based on spike counts.
+The original verifier supports one hidden layer of leaky integrate-and-fire neurons with delayed subtractive reset. The hidden update is `u[t] = beta*u[t-1] + W*x[t] + b - theta*s[t-1]`, with `s[t] = 1[u[t] >= theta]`, zero initial state, `0 <= beta <= 1` and `theta > 0`. The output layer reads spike counts.
 
-Each input event stays on its original line and moves within a symmetric integer radius epsilon, clipped to the finite horizon. Per-line event counts are preserved. Binary cell capacity is one. No additional ordering constraint is imposed. The network coefficients stored as finite binary64 numbers are interpreted as exact real numbers.
+Each event stays on its original input line. It may shift forward or backward by up to a specified integer number of bins within the observation window. At most one event may occupy a given line and bin. Each line's count is preserved. Event labels impose no further ordering constraint. This model applies to the binary raster after preprocessing.
 
-The LP uses shared transport assignments. Continuous prefix-count bounds alone are redundant on the same uncut relaxation; sound ceil/floor operations exploit count integrality. Approximate dual solutions are corrected using rational arithmetic and residual box bounds. A timeout or fallback is not a certificate. Strictly positive certified margins are required for strict nominal-winner invariance.
+## Meaning of a certificate
 
-This contract does not establish GPU floating-point deployment robustness, robustness to event deletion/addition, raw-spike changes before binning, deeper networks, other reset conventions, or label accuracy. See the proof records under `docs/proof/` and the evidence archive for the actual assumptions and conditional argument. Internal exact enumeration and tests are not a mechanized proof or external review.
+The LP uses shared event assignments across neurons. Rounding valid cumulative spike-count lower bounds up and upper bounds down retains all feasible spiking trajectories while potentially excluding fractional solutions. Approximate dual solutions are corrected using rational arithmetic and bounds on every residual coordinate.
+
+A strictly positive certified margin against every rival proves that the target class remains the unique winner for every legal retiming. If that target is the true class, the result also proves robust correctness. A nonpositive lower bound alone leaves the case unresolved. A legal retiming that changes the predicted class demonstrates failure of invariance.
+
+The proof treats the finite binary64 network coefficients as exact real numbers. Rounded GPU execution, changes to raw events before binning, event insertion or deletion, other reset rules and additional hidden layers require separate analyses. See the [soundness argument and code correspondence](proof/Soundness_Draft_EN.txt) and the [enclosure and objective checks](proof/Mathematical_Review_EN.txt). DVS Gesture’s [two-stage result](RESULTS.md) uses its own certificate.

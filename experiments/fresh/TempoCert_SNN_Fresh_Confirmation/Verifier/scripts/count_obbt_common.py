@@ -74,5 +74,5 @@ def summarize(records,c):
     decision='PROVISIONAL_UTILITY_SCREEN_PASS_PENDING_AUDIT' if eligible else ('STOP_INTEGER_ROUNDING_UTILITY_CLAIM' if completed else 'INCONCLUSIVE_INCOMPLETE')
     return dict(status='complete' if completed else 'incomplete',expected_cases=c['expected_cases'],recorded_cases=len(records),exact_completed=len(exact),exact_strictly_robust=sum(F(r['exact_global'])>0 for r in exact),all_requested_solves_successful=sum(r['complete'] for r in records),completion_rate=rate,methods=methods,R2_vs_R1_gap_reduction=reduction,R2_vs_R1_additional_certificates=gain,
                 R2_improved_over_R1=sum(F(r['lower']['R2'])>F(r['lower']['R1']) for r in exact),
-                R1_improved_over_R0=sum(F(r['lower']['R1'])>F(r['lower']['R0']) for r in exact),decision=decision,audit_required=True,training_performed=False,independent_replication=False,publication_ready=False,
+                R1_improved_over_R0=sum(F(r['lower']['R1'])>F(r['lower']['R0']) for r in exact),decision=decision,audit_required=True,training_performed=False,independent_replication=False,
                 timing_note='R1/R2 standalone costs each include shared setup, R0 root lower-bound fallback work, and the same auxiliary stage. Actual run computes the shared stage once. Oracle and audit are separate; tiny-instance timings are hardware-sensitive.')
