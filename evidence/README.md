@@ -1,4 +1,8 @@
-# Computational evidence
+# Manuscript evidence
+
+The [archived research data and code](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) accompany *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. The manuscript links to this directory at commit `6d71b149af1b`. GitHub displays the folder name and commit message from 6 December 2026, when the evidence was packaged.
+
+## Study records
 
 | Study | Public record |
 | --- | --- |
@@ -6,4 +10,14 @@
 | Fresh 32-model confirmation | [Frozen cases](../experiments/fresh/TempoCert_SNN_Fresh_Confirmation/Verifier/frozen_inputs/frozen_cases.json) and [replay instructions](../docs/REPRODUCIBILITY.md) |
 | Two-stage DVS Gesture classifier | [Development-set results and solver outcomes](gesture_summary.json) |
 
-For the full set of historical experiments, use the [immutable snapshot cited in the manuscript](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622). Its `evidence/` directory provides the original download instructions, checksums, code, derived inputs and per-recording records.
+The [archive contents](https://github.com/bahgatayasi-lab/TempoCert-SNN/blob/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06/archive-contents.txt) list the code, derived inputs, fitted models, per-recording outputs and replay instructions for the full set of experiments.
+
+## Download the cited version
+
+Save the [download script](https://github.com/bahgatayasi-lab/TempoCert-SNN/blob/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06/download_evidence.py) and [archive manifest](https://github.com/bahgatayasi-lab/TempoCert-SNN/blob/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06/archive-manifest.json) in the same directory using GitHub’s **Download raw file** button. From that directory, run the following command with Python 3.11 or later.
+
+```sh
+python download_evidence.py --ref 6d71b149af1b163a02cb5ea8f8f266c6f6549622
+```
+
+The script checks each of the 62 parts and assembles `TempoCert_Research_Data_and_Code.zip`. The complete file is 259,452,875 bytes and has SHA-256 digest `64b392a6c3ea28180014e892f43d7d0193196eb15c54563b5d0025ea4998ce65`.

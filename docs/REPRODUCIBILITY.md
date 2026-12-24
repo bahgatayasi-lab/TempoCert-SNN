@@ -26,4 +26,4 @@ The script generates five figures in PDF, SVG and PNG from [the saved numerical 
 
 ## Reproduce the event-camera and training studies
 
-The [cited evidence snapshot](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622) provides the original code, models, derived inputs and Colab notebooks for those studies. Open its `evidence/` directory and follow the archive's README to reassemble the checksummed download. The [current evidence index](../evidence/README.md) links to the aggregate results.
+The [archive cited in the manuscript](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) contains the original code, models, derived inputs and Colab notebooks for these studies. Follow the [version-specific download instructions](../evidence/README.md#download-the-cited-version) to retrieve the archived files and verify their checksum. The [study records](../evidence/README.md#study-records) link to results you can inspect individually.
