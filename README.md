@@ -6,7 +6,7 @@ TempoCert-SNN verifies whether a spiking classifier keeps its prediction when in
 
 ## Manuscript evidence
 
-The [research data and code archive](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) is the snapshot cited in the submitted manuscript (commit `6d71b149af1b`, 6 December 2026). The folder name and commit description on that page date from when the archive was prepared. The [evidence guide](evidence/README.md) lists the study records and explains how to download that exact version.
+The [research data and code archive](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) is the snapshot cited in the submitted manuscript (commit `6d71b149af1b`, 6 December 2026). “Neural Networks” in the archived folder name and commit message refers to an earlier submission. The same archived code, data and results support the manuscript submitted to *Information and Computation*. The [evidence guide](evidence/README.md) lists the study records and explains how to download that exact version.
 
 ## Reproduce the 32-model confirmation
 

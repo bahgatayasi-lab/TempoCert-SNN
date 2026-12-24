@@ -1,6 +1,8 @@
 # Manuscript evidence
 
-The [archived research data and code](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) accompany *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. The manuscript links to this directory at commit `6d71b149af1b`. GitHub displays the folder name and commit message from 6 December 2026, when the evidence was packaged.
+> “Neural Networks” in the archived folder name and commit message refers to an earlier submission. The same archived code, data and results support the manuscript submitted to *Information and Computation*.
+
+The [archived research data and code](https://github.com/bahgatayasi-lab/TempoCert-SNN/tree/6d71b149af1b163a02cb5ea8f8f266c6f6549622/evidence/neural-networks-2026-12-06) accompany *TempoCert-SNN: Integer Prefix-Count Bounds for Count-Preserving Spike-Retiming Verification*. The manuscript links to this directory at commit `6d71b149af1b`.
 
 ## Study records
 
